@@ -94758,5 +94758,74 @@
     "language": "HTML",
     "forks_count": 70,
     "open_issues_count": 1
+  },
+  {
+    "id": 1404840859,
+    "name": "nectarlink",
+    "owner": {
+      "id": 302257494,
+      "url": "https://api.github.com/users/thtbee",
+      "html_url": "https://github.com/thtbee",
+      "avatar_url": "https://avatars.githubusercontent.com/u/302257494?v=4"
+    },
+    "html_url": "https://github.com/thtbee/nectarlink",
+    "description": "Your Android phone and your PC, working as one. Windows and Linux. Local-first, end-to-end encrypted, no account.",
+    "created_at": "2026-10-04T21:12:31Z",
+    "updated_at": "2026-11-27T20:21:42Z",
+    "pushed_at": "2026-11-27T20:36:54Z",
+    "git_url": "git://github.com/thtbee/nectarlink.git",
+    "homepage": "",
+    "size": 33384,
+    "stargazers_count": 7292,
+    "watchers_count": 7292,
+    "language": "Rust",
+    "forks_count": 589,
+    "open_issues_count": 91
+  },
+  {
+    "id": 1454389076,
+    "name": "ai-texture-forge",
+    "owner": {
+      "id": 353259982,
+      "url": "https://api.github.com/users/linknimiball1974",
+      "html_url": "https://github.com/linknimiball1974",
+      "avatar_url": "https://avatars.githubusercontent.com/u/353259982?v=4"
+    },
+    "html_url": "https://github.com/linknimiball1974/ai-texture-forge",
+    "description": "An AI-powered texture forge for Blender — turn text prompts into seamless PBR materials, concept art and scene-wide projections with local or cloud diffusion models, straight inside the 3D viewport on Windows. · dream textures · dream textures blender · dream textures addon · dream textures ai �� dream textures seamless · dream textures pbr",
+    "created_at": "2026-11-11T19:09:18Z",
+    "updated_at": "2026-11-22T15:44:22Z",
+    "pushed_at": "2026-11-15T13:26:27Z",
+    "git_url": "git://github.com/linknimiball1974/ai-texture-forge.git",
+    "homepage": null,
+    "size": 9,
+    "stargazers_count": 686,
+    "watchers_count": 686,
+    "language": null,
+    "forks_count": 31,
+    "open_issues_count": 48
+  },
+  {
+    "id": 1471014568,
+    "name": "ZVE10-Plugin",
+    "owner": {
+      "id": 344297919,
+      "url": "https://api.github.com/users/nolan2628",
+      "html_url": "https://github.com/nolan2628",
+      "avatar_url": "https://avatars.githubusercontent.com/u/344297919?v=4"
+    },
+    "html_url": "https://github.com/nolan2628/ZVE10-Plugin",
+    "description": null,
+    "created_at": "2026-11-25T00:13:56Z",
+    "updated_at": "2026-11-28T06:47:45Z",
+    "pushed_at": "2026-11-27T13:31:46Z",
+    "git_url": "git://github.com/nolan2628/ZVE10-Plugin.git",
+    "homepage": null,
+    "size": 2307,
+    "stargazers_count": 61,
+    "watchers_count": 61,
+    "language": "C",
+    "forks_count": 5,
+    "open_issues_count": 8
   }
 ]
