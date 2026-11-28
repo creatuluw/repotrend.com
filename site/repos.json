@@ -94689,5 +94689,74 @@
     "language": "JavaScript",
     "forks_count": 3,
     "open_issues_count": 0
+  },
+  {
+    "id": 1435672472,
+    "name": "floorplan",
+    "owner": {
+      "id": 348570593,
+      "url": "https://api.github.com/users/haydenschmitty",
+      "html_url": "https://github.com/haydenschmitty",
+      "avatar_url": "https://avatars.githubusercontent.com/u/348570593?v=4"
+    },
+    "html_url": "https://github.com/haydenschmitty/floorplan",
+    "description": "See how your app actually fits together. An interactive, plain-English map of your codebase, drawn by Claude or Codex.",
+    "created_at": "2026-10-27T12:03:01Z",
+    "updated_at": "2026-11-28T06:54:49Z",
+    "pushed_at": "2026-11-16T16:57:59Z",
+    "git_url": "git://github.com/haydenschmitty/floorplan.git",
+    "homepage": "https://haydenschmitty.github.io/floorplan-demo/",
+    "size": 7263,
+    "stargazers_count": 7054,
+    "watchers_count": 7054,
+    "language": "JavaScript",
+    "forks_count": 654,
+    "open_issues_count": 97
+  },
+  {
+    "id": 1437914719,
+    "name": "video-to-game",
+    "owner": {
+      "id": 158358668,
+      "url": "https://api.github.com/users/lovisdotio",
+      "html_url": "https://github.com/lovisdotio",
+      "avatar_url": "https://avatars.githubusercontent.com/u/158358668?v=4"
+    },
+    "html_url": "https://github.com/lovisdotio/video-to-game",
+    "description": null,
+    "created_at": "2026-10-29T03:46:38Z",
+    "updated_at": "2026-11-27T08:52:02Z",
+    "pushed_at": "2026-10-29T03:46:55Z",
+    "git_url": "git://github.com/lovisdotio/video-to-game.git",
+    "homepage": null,
+    "size": 25306,
+    "stargazers_count": 750,
+    "watchers_count": 750,
+    "language": "HTML",
+    "forks_count": 102,
+    "open_issues_count": 1
+  },
+  {
+    "id": 1470975048,
+    "name": "CS2-cheats",
+    "owner": {
+      "id": 360889969,
+      "url": "https://api.github.com/users/afsfasfafsewf",
+      "html_url": "https://github.com/afsfasfafsewf",
+      "avatar_url": "https://avatars.githubusercontent.com/u/360889969?v=4"
+    },
+    "html_url": "https://github.com/afsfasfafsewf/CS2-cheats",
+    "description": "CS 2 cheats for Counter-Strike 2 — cs2 aim control, WH, ESP, radar overlay, external loader, hash list, config profiles and VAC notes, Win 10/11",
+    "created_at": "2026-11-24T23:17:32Z",
+    "updated_at": "2026-11-24T23:34:35Z",
+    "pushed_at": "2026-11-24T23:17:48Z",
+    "git_url": "git://github.com/afsfasfafsewf/CS2-cheats.git",
+    "homepage": "",
+    "size": 252,
+    "stargazers_count": 68,
+    "watchers_count": 68,
+    "language": "HTML",
+    "forks_count": 70,
+    "open_issues_count": 1
   }
 ]
