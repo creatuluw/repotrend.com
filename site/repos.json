@@ -94873,5 +94873,51 @@
     "language": "Python",
     "forks_count": 4,
     "open_issues_count": 0
+  },
+  {
+    "id": 1446575402,
+    "name": "hermes-voice",
+    "owner": {
+      "id": 308845393,
+      "url": "https://api.github.com/users/majorminorlabs",
+      "html_url": "https://github.com/majorminorlabs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/308845393?v=4"
+    },
+    "html_url": "https://github.com/majorminorlabs/hermes-voice",
+    "description": "Talk to a Hermes Agent profile through Home Assistant Assist",
+    "created_at": "2026-11-05T05:28:37Z",
+    "updated_at": "2026-11-28T23:36:50Z",
+    "pushed_at": "2026-11-11T22:18:49Z",
+    "git_url": "git://github.com/majorminorlabs/hermes-voice.git",
+    "homepage": null,
+    "size": 888,
+    "stargazers_count": 760,
+    "watchers_count": 760,
+    "language": "Python",
+    "forks_count": 47,
+    "open_issues_count": 15
+  },
+  {
+    "id": 1471712005,
+    "name": "PaperFox",
+    "owner": {
+      "id": 182903991,
+      "url": "https://api.github.com/users/ezalbxx",
+      "html_url": "https://github.com/ezalbxx",
+      "avatar_url": "https://avatars.githubusercontent.com/u/182903991?v=4"
+    },
+    "html_url": "https://github.com/ezalbxx/PaperFox",
+    "description": "纸狐 PaperFox · 用指导书与实验数据生成报告，在 Windows 桌面阅读、改稿和导出 PDF",
+    "created_at": "2026-11-25T11:55:55Z",
+    "updated_at": "2026-11-27T18:44:29Z",
+    "pushed_at": "2026-11-26T12:34:54Z",
+    "git_url": "git://github.com/ezalbxx/PaperFox.git",
+    "homepage": "https://ezalbxx.github.io/PaperFox/",
+    "size": 7582,
+    "stargazers_count": 65,
+    "watchers_count": 65,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 1
   }
 ]
