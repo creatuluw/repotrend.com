@@ -94919,5 +94919,51 @@
     "language": "Python",
     "forks_count": 0,
     "open_issues_count": 1
+  },
+  {
+    "id": 1464795219,
+    "name": "agentic-attack-detections",
+    "owner": {
+      "id": 260813551,
+      "url": "https://api.github.com/users/ThreatDefence",
+      "html_url": "https://github.com/ThreatDefence",
+      "avatar_url": "https://avatars.githubusercontent.com/u/260813551?v=4"
+    },
+    "html_url": "https://github.com/ThreatDefence/agentic-attack-detections",
+    "description": "Detection rules and IOCs for AI agent attack frameworks: ARTEX, Cairn, PentAGI, HexStrike, CyberStrikeAI, Strix, Hermes Agent, Agent Zero, RedAmon, Xalgorix, Pentest Swarm AI. KQL hunts for Microsoft Sentinel and Defender XDR, Sigma, Suricata, Zeek, YARA, Splunk, Elastic, STIX 2.1.",
+    "created_at": "2026-11-20T00:06:24Z",
+    "updated_at": "2026-11-29T05:53:34Z",
+    "pushed_at": "2026-11-26T11:52:00Z",
+    "git_url": "git://github.com/ThreatDefence/agentic-attack-detections.git",
+    "homepage": "https://threatdefence.com/article/artex-agentic-attack-framework-detection-hunting",
+    "size": 10388,
+    "stargazers_count": 823,
+    "watchers_count": 823,
+    "language": "Python",
+    "forks_count": 172,
+    "open_issues_count": 3
+  },
+  {
+    "id": 1473975498,
+    "name": "phone-connector-for-claude",
+    "owner": {
+      "id": 142483523,
+      "url": "https://api.github.com/users/Emirborovac",
+      "html_url": "https://github.com/Emirborovac",
+      "avatar_url": "https://avatars.githubusercontent.com/u/142483523?v=4"
+    },
+    "html_url": "https://github.com/Emirborovac/phone-connector-for-claude",
+    "description": "Give your Claude a phone: one-command Android emulator setup and a Claude Code skill to operate any app, with you in control.",
+    "created_at": "2026-11-27T04:31:27Z",
+    "updated_at": "2026-11-28T22:06:04Z",
+    "pushed_at": "2026-11-27T05:27:19Z",
+    "git_url": "git://github.com/Emirborovac/phone-connector-for-claude.git",
+    "homepage": null,
+    "size": 7783,
+    "stargazers_count": 93,
+    "watchers_count": 93,
+    "language": "Python",
+    "forks_count": 1,
+    "open_issues_count": 0
   }
 ]
