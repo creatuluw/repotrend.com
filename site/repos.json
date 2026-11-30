@@ -95011,5 +95011,51 @@
     "language": "HTML",
     "forks_count": 12,
     "open_issues_count": 0
+  },
+  {
+    "id": 1457605310,
+    "name": "antialgorithm",
+    "owner": {
+      "id": 220589404,
+      "url": "https://api.github.com/users/mankidev",
+      "html_url": "https://github.com/mankidev",
+      "avatar_url": "https://avatars.githubusercontent.com/u/220589404?v=4"
+    },
+    "html_url": "https://github.com/mankidev/antialgorithm",
+    "description": "Agent skill that steers the model away from its first, most average pick in creative work: names, ideas, logo, posters, UI.",
+    "created_at": "2026-11-14T09:48:23Z",
+    "updated_at": "2026-11-28T19:32:02Z",
+    "pushed_at": "2026-11-26T08:55:26Z",
+    "git_url": "git://github.com/mankidev/antialgorithm.git",
+    "homepage": null,
+    "size": 2355,
+    "stargazers_count": 947,
+    "watchers_count": 947,
+    "language": "Python",
+    "forks_count": 60,
+    "open_issues_count": 0
+  },
+  {
+    "id": 1472559095,
+    "name": "Dark-Victory-RX6600-I714700KF-VI",
+    "owner": {
+      "id": 46917756,
+      "url": "https://api.github.com/users/darksidexc",
+      "html_url": "https://github.com/darksidexc",
+      "avatar_url": "https://avatars.githubusercontent.com/u/46917756?v=4"
+    },
+    "html_url": "https://github.com/darksidexc/Dark-Victory-RX6600-I714700KF-VI",
+    "description": "dark vi victory fork",
+    "created_at": "2026-11-26T02:10:20Z",
+    "updated_at": "2026-11-28T17:13:47Z",
+    "pushed_at": "2026-11-28T16:53:36Z",
+    "git_url": "git://github.com/darksidexc/Dark-Victory-RX6600-I714700KF-VI.git",
+    "homepage": null,
+    "size": 2272,
+    "stargazers_count": 57,
+    "watchers_count": 57,
+    "language": "Rust",
+    "forks_count": 21,
+    "open_issues_count": 0
   }
 ]
