@@ -95126,5 +95126,51 @@
     "language": "Rust",
     "forks_count": 0,
     "open_issues_count": 0
+  },
+  {
+    "id": 1454392563,
+    "name": "relax",
+    "owner": {
+      "id": 20386338,
+      "url": "https://api.github.com/users/makepad",
+      "html_url": "https://github.com/makepad",
+      "avatar_url": "https://avatars.githubusercontent.com/u/20386338?v=4"
+    },
+    "html_url": "https://github.com/makepad/relax",
+    "description": "Relax Rust JIT",
+    "created_at": "2026-11-11T19:12:58Z",
+    "updated_at": "2026-11-30T06:55:16Z",
+    "pushed_at": "2026-11-30T06:22:43Z",
+    "git_url": "git://github.com/makepad/relax.git",
+    "homepage": null,
+    "size": 593156,
+    "stargazers_count": 691,
+    "watchers_count": 691,
+    "language": "Rust",
+    "forks_count": 41,
+    "open_issues_count": 16
+  },
+  {
+    "id": 1477074639,
+    "name": "anti-overengineering",
+    "owner": {
+      "id": 115023083,
+      "url": "https://api.github.com/users/LeoSasion",
+      "html_url": "https://github.com/LeoSasion",
+      "avatar_url": "https://avatars.githubusercontent.com/u/115023083?v=4"
+    },
+    "html_url": "https://github.com/LeoSasion/anti-overengineering",
+    "description": null,
+    "created_at": "2026-11-29T21:25:33Z",
+    "updated_at": "2026-12-01T00:22:27Z",
+    "pushed_at": "2026-11-29T22:18:47Z",
+    "git_url": "git://github.com/LeoSasion/anti-overengineering.git",
+    "homepage": null,
+    "size": 77,
+    "stargazers_count": 56,
+    "watchers_count": 56,
+    "language": null,
+    "forks_count": 0,
+    "open_issues_count": 0
   }
 ]
