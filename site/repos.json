@@ -95241,5 +95241,51 @@
     "language": null,
     "forks_count": 10,
     "open_issues_count": 0
+  },
+  {
+    "id": 1465854668,
+    "name": "Hookshot",
+    "owner": {
+      "id": 300290919,
+      "url": "https://api.github.com/users/ItsNotRexed",
+      "html_url": "https://github.com/ItsNotRexed",
+      "avatar_url": "https://avatars.githubusercontent.com/u/300290919?v=4"
+    },
+    "html_url": "https://github.com/ItsNotRexed/Hookshot",
+    "description": "Hookshot Is A Native PC Recompilation Of The Switch 2 Ocarina Of Time Remake",
+    "created_at": "2026-11-20T20:06:20Z",
+    "updated_at": "2026-12-01T01:16:12Z",
+    "pushed_at": "2026-11-27T23:45:35Z",
+    "git_url": "git://github.com/ItsNotRexed/Hookshot.git",
+    "homepage": "",
+    "size": 99155,
+    "stargazers_count": 815,
+    "watchers_count": 815,
+    "language": "C++",
+    "forks_count": 50,
+    "open_issues_count": 21
+  },
+  {
+    "id": 1477540448,
+    "name": "3dnew-world",
+    "owner": {
+      "id": 347583672,
+      "url": "https://api.github.com/users/gminustwo",
+      "html_url": "https://github.com/gminustwo",
+      "avatar_url": "https://avatars.githubusercontent.com/u/347583672?v=4"
+    },
+    "html_url": "https://github.com/gminustwo/3dnew-world",
+    "description": "Super Mario 3D World + Bowser's Fury, statically recompiled for Windows and Linux (Steam Deck). Bring your own game files.",
+    "created_at": "2026-11-30T07:57:26Z",
+    "updated_at": "2026-12-02T01:05:44Z",
+    "pushed_at": "2026-11-30T19:15:42Z",
+    "git_url": "git://github.com/gminustwo/3dnew-world.git",
+    "homepage": null,
+    "size": 4094,
+    "stargazers_count": 85,
+    "watchers_count": 85,
+    "language": "C",
+    "forks_count": 0,
+    "open_issues_count": 5
   }
 ]
