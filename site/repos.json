@@ -95402,5 +95402,51 @@
     "language": null,
     "forks_count": 0,
     "open_issues_count": 0
+  },
+  {
+    "id": 1455515238,
+    "name": "sakurai-skill",
+    "owner": {
+      "id": 94905118,
+      "url": "https://api.github.com/users/kociden",
+      "html_url": "https://github.com/kociden",
+      "avatar_url": "https://avatars.githubusercontent.com/u/94905118?v=4"
+    },
+    "html_url": "https://github.com/kociden/sakurai-skill",
+    "description": "桜井政博のゲーム作るには 全本編257本の字幕から作ったゲーム制作の Agent Skill（非公式・日本語）",
+    "created_at": "2026-11-12T15:54:56Z",
+    "updated_at": "2026-12-04T13:39:07Z",
+    "pushed_at": "2026-11-12T21:41:59Z",
+    "git_url": "git://github.com/kociden/sakurai-skill.git",
+    "homepage": null,
+    "size": 1108,
+    "stargazers_count": 820,
+    "watchers_count": 820,
+    "language": "Python",
+    "forks_count": 73,
+    "open_issues_count": 0
+  },
+  {
+    "id": 1478087963,
+    "name": "OpenDsPlayer",
+    "owner": {
+      "id": 49803097,
+      "url": "https://api.github.com/users/hjdhnx",
+      "html_url": "https://github.com/hjdhnx",
+      "avatar_url": "https://avatars.githubusercontent.com/u/49803097?v=4"
+    },
+    "html_url": "https://github.com/hjdhnx/OpenDsPlayer",
+    "description": "跨平台规则聚合与运行环境管理工具（Flutter）｜GPL-3.0",
+    "created_at": "2026-11-30T16:00:02Z",
+    "updated_at": "2026-12-01T23:03:54Z",
+    "pushed_at": "2026-12-01T03:27:26Z",
+    "git_url": "git://github.com/hjdhnx/OpenDsPlayer.git",
+    "homepage": null,
+    "size": 85410,
+    "stargazers_count": 89,
+    "watchers_count": 89,
+    "language": "Dart",
+    "forks_count": 65,
+    "open_issues_count": 0
   }
 ]
