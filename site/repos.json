@@ -95448,5 +95448,74 @@
     "language": "Dart",
     "forks_count": 65,
     "open_issues_count": 0
+  },
+  {
+    "id": 1387586059,
+    "name": "nod",
+    "owner": {
+      "id": 45487711,
+      "url": "https://api.github.com/users/n8n-io",
+      "html_url": "https://github.com/n8n-io",
+      "avatar_url": "https://avatars.githubusercontent.com/u/45487711?v=4"
+    },
+    "html_url": "https://github.com/n8n-io/nod",
+    "description": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
+    "created_at": "2026-09-25T13:46:42Z",
+    "updated_at": "2026-12-05T06:34:35Z",
+    "pushed_at": "2026-12-04T21:15:00Z",
+    "git_url": "git://github.com/n8n-io/nod.git",
+    "homepage": "https://nod.n8n.io/",
+    "size": 159325,
+    "stargazers_count": 6803,
+    "watchers_count": 6803,
+    "language": "TypeScript",
+    "forks_count": 979,
+    "open_issues_count": 203
+  },
+  {
+    "id": 1465456485,
+    "name": "OpenHC",
+    "owner": {
+      "id": 257098124,
+      "url": "https://api.github.com/users/GGBondLab",
+      "html_url": "https://github.com/GGBondLab",
+      "avatar_url": "https://avatars.githubusercontent.com/u/257098124?v=4"
+    },
+    "html_url": "https://github.com/GGBondLab/OpenHC",
+    "description": "兼容 HICAR 安卓车机接收端",
+    "created_at": "2026-11-20T13:21:21Z",
+    "updated_at": "2026-12-05T05:34:28Z",
+    "pushed_at": "2026-11-26T08:54:44Z",
+    "git_url": "git://github.com/GGBondLab/OpenHC.git",
+    "homepage": "",
+    "size": 1417,
+    "stargazers_count": 726,
+    "watchers_count": 726,
+    "language": "Kotlin",
+    "forks_count": 160,
+    "open_issues_count": 90
+  },
+  {
+    "id": 1482295266,
+    "name": "rob-run-cheat",
+    "owner": {
+      "id": 361778612,
+      "url": "https://api.github.com/users/Skinandevastate",
+      "html_url": "https://github.com/Skinandevastate",
+      "avatar_url": "https://avatars.githubusercontent.com/u/361778612?v=4"
+    },
+    "html_url": "https://github.com/Skinandevastate/rob-run-cheat",
+    "description": "Rob Run Trainer Cheat, Rob Run Trainer Trainer, Cheat, Trainer, Cheat Menu, Rob Run Trainer, rob run cheat, Rob Run Trainer Windows, Rob Run Trainer x64, Rob Run Trainer 2026, Rob Run Trainer Portable",
+    "created_at": "2026-12-03T15:04:07Z",
+    "updated_at": "2026-12-04T11:40:25Z",
+    "pushed_at": "2026-12-04T19:02:31Z",
+    "git_url": "git://github.com/Skinandevastate/rob-run-cheat.git",
+    "homepage": "",
+    "size": 36,
+    "stargazers_count": 63,
+    "watchers_count": 63,
+    "language": "C++",
+    "forks_count": 25,
+    "open_issues_count": 0
   }
 ]
