@@ -95517,5 +95517,74 @@
     "language": "C++",
     "forks_count": 25,
     "open_issues_count": 0
+  },
+  {
+    "id": 1362562155,
+    "name": "Veyra-NRVideo",
+    "owner": {
+      "id": 243683505,
+      "url": "https://api.github.com/users/Likely7",
+      "html_url": "https://github.com/Likely7",
+      "avatar_url": "https://avatars.githubusercontent.com/u/243683505?v=4"
+    },
+    "html_url": "https://github.com/Likely7/Veyra-NRVideo",
+    "description": "Bring PS5 GTA6 to 120FPS with DLSS 5. An advanced Windows video player and capture enhancement tool featuring real-time preview for videos, images, and capture card sources. Combine AI-powered Super Resolution, DLSS5 image enhancement, and Frame Generation to deliver a next-generation visual experience.",
+    "created_at": "2026-09-09T10:58:42Z",
+    "updated_at": "2026-12-05T19:43:51Z",
+    "pushed_at": "2026-12-05T14:36:43Z",
+    "git_url": "git://github.com/Likely7/Veyra-NRVideo.git",
+    "homepage": "",
+    "size": 121872,
+    "stargazers_count": 6881,
+    "watchers_count": 6881,
+    "language": "C++",
+    "forks_count": 511,
+    "open_issues_count": 167
+  },
+  {
+    "id": 1448424893,
+    "name": "nukerat",
+    "owner": {
+      "id": 281322426,
+      "url": "https://api.github.com/users/nukeratframework",
+      "html_url": "https://github.com/nukeratframework",
+      "avatar_url": "https://avatars.githubusercontent.com/u/281322426?v=4"
+    },
+    "html_url": "https://github.com/nukeratframework/nukerat",
+    "description": "A post exploitation framework / C2 for advanced Red Team operations",
+    "created_at": "2026-11-06T15:26:42Z",
+    "updated_at": "2026-12-03T05:14:39Z",
+    "pushed_at": "2026-11-30T00:23:24Z",
+    "git_url": "git://github.com/nukeratframework/nukerat.git",
+    "homepage": "https://nukerat.com",
+    "size": 20518,
+    "stargazers_count": 625,
+    "watchers_count": 625,
+    "language": "TypeScript",
+    "forks_count": 157,
+    "open_issues_count": 2
+  },
+  {
+    "id": 1480352319,
+    "name": "undroid",
+    "owner": {
+      "id": 1215063,
+      "url": "https://api.github.com/users/PycKamil",
+      "html_url": "https://github.com/PycKamil",
+      "avatar_url": "https://avatars.githubusercontent.com/u/1215063?v=4"
+    },
+    "html_url": "https://github.com/PycKamil/undroid",
+    "description": "Android 13, LineageOS 20, on a Linux kernel compiled to WebAssembly.",
+    "created_at": "2026-12-02T06:57:20Z",
+    "updated_at": "2026-12-05T09:55:18Z",
+    "pushed_at": "2026-12-02T07:36:04Z",
+    "git_url": "git://github.com/PycKamil/undroid.git",
+    "homepage": "undroid.dev",
+    "size": 290,
+    "stargazers_count": 67,
+    "watchers_count": 67,
+    "language": "Shell",
+    "forks_count": 9,
+    "open_issues_count": 0
   }
 ]
