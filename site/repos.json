@@ -95586,5 +95586,51 @@
     "language": "Shell",
     "forks_count": 9,
     "open_issues_count": 0
+  },
+  {
+    "id": 1476982138,
+    "name": "openaeo",
+    "owner": {
+      "id": 227276087,
+      "url": "https://api.github.com/users/wespreadjam",
+      "html_url": "https://github.com/wespreadjam",
+      "avatar_url": "https://avatars.githubusercontent.com/u/227276087?v=4"
+    },
+    "html_url": "https://github.com/wespreadjam/openaeo",
+    "description": null,
+    "created_at": "2026-11-29T19:24:32Z",
+    "updated_at": "2026-12-05T19:38:33Z",
+    "pushed_at": "2026-12-01T08:18:23Z",
+    "git_url": "git://github.com/wespreadjam/openaeo.git",
+    "homepage": null,
+    "size": 167,
+    "stargazers_count": 941,
+    "watchers_count": 941,
+    "language": "Python",
+    "forks_count": 103,
+    "open_issues_count": 5
+  },
+  {
+    "id": 1482277486,
+    "name": "genshin-x64-mod-menu",
+    "owner": {
+      "id": 362085631,
+      "url": "https://api.github.com/users/SensationBeatPlan",
+      "html_url": "https://github.com/SensationBeatPlan",
+      "avatar_url": "https://avatars.githubusercontent.com/u/362085631?v=4"
+    },
+    "html_url": "https://github.com/SensationBeatPlan/genshin-x64-mod-menu",
+    "description": "Genshin Impact Mod Menu Cheat, Genshin Impact Mod Menu Trainer, Cheat, Trainer, Cheat Menu, Genshin Impact Mod Menu, genshin x64 mod menu, Genshin Impact Mod Menu Windows, Genshin Impact Mod Menu x64, Genshin Impact Mod Menu 2026, Genshin Impact Mod Menu Portable, External Menu, Overlay, Mod Menu, x64 Menu",
+    "created_at": "2026-12-03T14:49:49Z",
+    "updated_at": "2026-12-04T11:40:23Z",
+    "pushed_at": "2026-12-04T19:03:02Z",
+    "git_url": "git://github.com/SensationBeatPlan/genshin-x64-mod-menu.git",
+    "homepage": "",
+    "size": 38,
+    "stargazers_count": 63,
+    "watchers_count": 63,
+    "language": "C++",
+    "forks_count": 0,
+    "open_issues_count": 0
   }
 ]
