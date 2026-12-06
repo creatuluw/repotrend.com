@@ -95632,5 +95632,74 @@
     "language": "C++",
     "forks_count": 0,
     "open_issues_count": 0
+  },
+  {
+    "id": 1481116531,
+    "name": "forma",
+    "owner": {
+      "id": 263823322,
+      "url": "https://api.github.com/users/wrong-nebula",
+      "html_url": "https://github.com/wrong-nebula",
+      "avatar_url": "https://avatars.githubusercontent.com/u/263823322?v=4"
+    },
+    "html_url": "https://github.com/wrong-nebula/forma",
+    "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+    "created_at": "2026-12-02T18:09:07Z",
+    "updated_at": "2026-12-05T20:03:41Z",
+    "pushed_at": "2026-12-05T18:21:20Z",
+    "git_url": "git://github.com/wrong-nebula/forma.git",
+    "homepage": null,
+    "size": 10686,
+    "stargazers_count": 9458,
+    "watchers_count": 9458,
+    "language": "Rust",
+    "forks_count": 762,
+    "open_issues_count": 129
+  },
+  {
+    "id": 1453296880,
+    "name": "OpenScreens",
+    "owner": {
+      "id": 2009851,
+      "url": "https://api.github.com/users/burakgon",
+      "html_url": "https://github.com/burakgon",
+      "avatar_url": "https://avatars.githubusercontent.com/u/2009851?v=4"
+    },
+    "html_url": "https://github.com/burakgon/OpenScreens",
+    "description": "Remote desktop for Mac, iPhone and iPad. Free and open source. Controls Macs with Apple's High Performance screen sharing, Windows over Remote Desktop, and Linux and Raspberry Pi over VNC. SSH tunnels and Tailscale built in.",
+    "created_at": "2026-11-10T23:18:14Z",
+    "updated_at": "2026-12-06T02:57:42Z",
+    "pushed_at": "2026-12-05T14:27:03Z",
+    "git_url": "git://github.com/burakgon/OpenScreens.git",
+    "homepage": "https://github.com/burakgon/OpenScreens/releases/latest",
+    "size": 16441,
+    "stargazers_count": 712,
+    "watchers_count": 712,
+    "language": "Swift",
+    "forks_count": 65,
+    "open_issues_count": 2
+  },
+  {
+    "id": 1479772570,
+    "name": "blackbebec",
+    "owner": {
+      "id": 36782933,
+      "url": "https://api.github.com/users/fxceless",
+      "html_url": "https://github.com/fxceless",
+      "avatar_url": "https://avatars.githubusercontent.com/u/36782933?v=4"
+    },
+    "html_url": "https://github.com/fxceless/blackbebec",
+    "description": "BBC (blackbebec): a recompilation-style translation layer for running a console title on a Windows PC, with its launcher BBL (blackbebelauncher). Work in progress. No game files.",
+    "created_at": "2026-12-01T19:17:02Z",
+    "updated_at": "2026-12-04T13:21:57Z",
+    "pushed_at": "2026-12-01T19:44:36Z",
+    "git_url": "git://github.com/fxceless/blackbebec.git",
+    "homepage": null,
+    "size": 2476,
+    "stargazers_count": 68,
+    "watchers_count": 68,
+    "language": "Rust",
+    "forks_count": 6,
+    "open_issues_count": 0
   }
 ]
