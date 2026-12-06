@@ -95701,5 +95701,74 @@
     "language": "Rust",
     "forks_count": 6,
     "open_issues_count": 0
+  },
+  {
+    "id": 1474889702,
+    "name": "nvdriver",
+    "owner": {
+      "id": 364642596,
+      "url": "https://api.github.com/users/nvdriver",
+      "html_url": "https://github.com/nvdriver",
+      "avatar_url": "https://avatars.githubusercontent.com/u/364642596?v=4"
+    },
+    "html_url": "https://github.com/nvdriver/nvdriver",
+    "description": null,
+    "created_at": "2026-11-27T20:42:34Z",
+    "updated_at": "2026-12-05T20:03:49Z",
+    "pushed_at": "2026-12-05T19:49:46Z",
+    "git_url": "git://github.com/nvdriver/nvdriver.git",
+    "homepage": null,
+    "size": 72052,
+    "stargazers_count": 6954,
+    "watchers_count": 6954,
+    "language": "Rust",
+    "forks_count": 904,
+    "open_issues_count": 115
+  },
+  {
+    "id": 1452176895,
+    "name": "CarUp",
+    "owner": {
+      "id": 1543098,
+      "url": "https://api.github.com/users/nobcdz",
+      "html_url": "https://github.com/nobcdz",
+      "avatar_url": "https://avatars.githubusercontent.com/u/1543098?v=4"
+    },
+    "html_url": "https://github.com/nobcdz/CarUp",
+    "description": null,
+    "created_at": "2026-11-10T03:52:42Z",
+    "updated_at": "2026-12-06T05:51:05Z",
+    "pushed_at": "2026-11-15T05:55:07Z",
+    "git_url": "git://github.com/nobcdz/CarUp.git",
+    "homepage": null,
+    "size": 774,
+    "stargazers_count": 638,
+    "watchers_count": 638,
+    "language": null,
+    "forks_count": 22,
+    "open_issues_count": 10
+  },
+  {
+    "id": 1483087185,
+    "name": "audio-extractor",
+    "owner": {
+      "id": 362675748,
+      "url": "https://api.github.com/users/ojytebuwolakoru",
+      "html_url": "https://github.com/ojytebuwolakoru",
+      "avatar_url": "https://avatars.githubusercontent.com/u/362675748?v=4"
+    },
+    "html_url": "https://github.com/ojytebuwolakoru/audio-extractor",
+    "description": "Audio extractor for Chrome. Save sound from local videos as MP3, WAV or M4A, choose a time range, and process files offline.",
+    "created_at": "2026-12-04T05:53:27Z",
+    "updated_at": "2026-12-04T15:26:57Z",
+    "pushed_at": "2026-12-04T06:07:17Z",
+    "git_url": "git://github.com/ojytebuwolakoru/audio-extractor.git",
+    "homepage": "https://chromewebstore.google.com/detail/audio-extractor-from-vide/gihfgfnkcmnlcockcjnackjddblpocjk?utm_source=github",
+    "size": 16,
+    "stargazers_count": 92,
+    "watchers_count": 92,
+    "language": "HTML",
+    "forks_count": 93,
+    "open_issues_count": 0
   }
 ]
