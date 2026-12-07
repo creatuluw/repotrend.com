@@ -95839,5 +95839,51 @@
     "language": "JavaScript",
     "forks_count": 5,
     "open_issues_count": 0
+  },
+  {
+    "id": 1453297286,
+    "name": "pine",
+    "owner": {
+      "id": 356398334,
+      "url": "https://api.github.com/users/pmndre",
+      "html_url": "https://github.com/pmndre",
+      "avatar_url": "https://avatars.githubusercontent.com/u/356398334?v=4"
+    },
+    "html_url": "https://github.com/pmndre/pine",
+    "description": "a reactive harness for agents",
+    "created_at": "2026-11-10T23:18:48Z",
+    "updated_at": "2026-12-06T19:15:11Z",
+    "pushed_at": "2026-12-06T23:00:13Z",
+    "git_url": "git://github.com/pmndre/pine.git",
+    "homepage": "https://pine.pmnd.re",
+    "size": 39899,
+    "stargazers_count": 790,
+    "watchers_count": 790,
+    "language": "TypeScript",
+    "forks_count": 49,
+    "open_issues_count": 9
+  },
+  {
+    "id": 1485231045,
+    "name": "Electron-Roblox-Executor",
+    "owner": {
+      "id": 342812535,
+      "url": "https://api.github.com/users/WantSailmaker",
+      "html_url": "https://github.com/WantSailmaker",
+      "avatar_url": "https://avatars.githubusercontent.com/u/342812535?v=4"
+    },
+    "html_url": "https://github.com/WantSailmaker/Electron-Roblox-Executor",
+    "description": "Electron Roblox Executor is a portable Windows x64 utility for Roblox and Luau users, with local configuration, optional overlay controls, and runtime attachment.",
+    "created_at": "2026-12-06T00:07:27Z",
+    "updated_at": "2026-12-06T20:03:07Z",
+    "pushed_at": "2026-12-06T00:07:54Z",
+    "git_url": "git://github.com/WantSailmaker/Electron-Roblox-Executor.git",
+    "homepage": null,
+    "size": 2,
+    "stargazers_count": 86,
+    "watchers_count": 86,
+    "language": null,
+    "forks_count": 0,
+    "open_issues_count": 0
   }
 ]
