@@ -96092,5 +96092,51 @@
     "language": "HTML",
     "forks_count": 0,
     "open_issues_count": 0
+  },
+  {
+    "id": 1459776570,
+    "name": "colab-playground",
+    "owner": {
+      "id": 50803289,
+      "url": "https://api.github.com/users/scarletkc",
+      "html_url": "https://github.com/scarletkc",
+      "avatar_url": "https://avatars.githubusercontent.com/u/50803289?v=4"
+    },
+    "html_url": "https://github.com/scarletkc/colab-playground",
+    "description": "A desktop app for the Google Colab CLI: accounts, GPU sessions with cost guards, port forwarding and plugins.",
+    "created_at": "2026-11-16T09:03:25Z",
+    "updated_at": "2026-12-09T16:52:28Z",
+    "pushed_at": "2026-12-09T13:49:42Z",
+    "git_url": "git://github.com/scarletkc/colab-playground.git",
+    "homepage": null,
+    "size": 2033,
+    "stargazers_count": 683,
+    "watchers_count": 683,
+    "language": "Rust",
+    "forks_count": 56,
+    "open_issues_count": 11
+  },
+  {
+    "id": 1487113523,
+    "name": "helldivers-2-cheat",
+    "owner": {
+      "id": 363499180,
+      "url": "https://api.github.com/users/randall528",
+      "html_url": "https://github.com/randall528",
+      "avatar_url": "https://avatars.githubusercontent.com/u/363499180?v=4"
+    },
+    "html_url": "https://github.com/randall528/helldivers-2-cheat",
+    "description": "Helldivers 2 Cheat — External Helldivers 2 Cheat ESP, Radar & Overlay (Windows 10/11 x64)",
+    "created_at": "2026-12-07T13:52:13Z",
+    "updated_at": "2026-12-08T17:36:28Z",
+    "pushed_at": "2026-12-08T11:12:01Z",
+    "git_url": "git://github.com/randall528/helldivers-2-cheat.git",
+    "homepage": "https://theabctribe.com/r/helldivers-2-cheat",
+    "size": 18,
+    "stargazers_count": 92,
+    "watchers_count": 92,
+    "language": "C++",
+    "forks_count": 18,
+    "open_issues_count": 0
   }
 ]
