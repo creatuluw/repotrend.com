@@ -96138,5 +96138,74 @@
     "language": "C++",
     "forks_count": 18,
     "open_issues_count": 0
+  },
+  {
+    "id": 1461163610,
+    "name": "FreeHand",
+    "owner": {
+      "id": 6154722,
+      "url": "https://api.github.com/users/microsoft",
+      "html_url": "https://github.com/microsoft",
+      "avatar_url": "https://avatars.githubusercontent.com/u/6154722?v=4"
+    },
+    "html_url": "https://github.com/microsoft/FreeHand",
+    "description": "An agent harness that leaves the decisions to the model: one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time. Preset workflows help weaker models but hold frontier ones back; with frontier models, Freehand is better, cheaper and faster than mainstream harnesses.",
+    "created_at": "2026-11-17T09:07:41Z",
+    "updated_at": "2026-12-09T20:12:39Z",
+    "pushed_at": "2026-12-09T15:11:41Z",
+    "git_url": "git://github.com/microsoft/FreeHand.git",
+    "homepage": "https://microsoft.github.io/FreeHand/",
+    "size": 13626,
+    "stargazers_count": 9197,
+    "watchers_count": 9197,
+    "language": "Python",
+    "forks_count": 660,
+    "open_issues_count": 259
+  },
+  {
+    "id": 1452032578,
+    "name": "go-framework",
+    "owner": {
+      "id": 958072,
+      "url": "https://api.github.com/users/laravel",
+      "html_url": "https://github.com/laravel",
+      "avatar_url": "https://avatars.githubusercontent.com/u/958072?v=4"
+    },
+    "html_url": "https://github.com/laravel/go-framework",
+    "description": "Laravel Go is a web application framework for building ambitious applications.",
+    "created_at": "2026-11-10T00:29:21Z",
+    "updated_at": "2026-12-08T17:49:15Z",
+    "pushed_at": "2026-12-08T04:03:51Z",
+    "git_url": "git://github.com/laravel/go-framework.git",
+    "homepage": "",
+    "size": 9100,
+    "stargazers_count": 659,
+    "watchers_count": 659,
+    "language": "Go",
+    "forks_count": 131,
+    "open_issues_count": 111
+  },
+  {
+    "id": 1484185783,
+    "name": "PS3-TO-PS5-RECOMPILER-STUDIO",
+    "owner": {
+      "id": 197989904,
+      "url": "https://api.github.com/users/Michele-M-Media",
+      "html_url": "https://github.com/Michele-M-Media",
+      "avatar_url": "https://avatars.githubusercontent.com/u/197989904?v=4"
+    },
+    "html_url": "https://github.com/Michele-M-Media/PS3-TO-PS5-RECOMPILER-STUDIO",
+    "description": "PS3 to PS5 Recompiler Studio | Windows game preparation tool by Michele Media, powered by the PS3 to PS5 LLVM RPCS3 Recompiler core.",
+    "created_at": "2026-12-05T01:27:40Z",
+    "updated_at": "2026-12-07T04:42:47Z",
+    "pushed_at": "2026-12-05T01:38:42Z",
+    "git_url": "git://github.com/Michele-M-Media/PS3-TO-PS5-RECOMPILER-STUDIO.git",
+    "homepage": "https://github.com/Michele-M-Media/PS3-TO-PS5-LLVM-RPCS3-RECOMPILER",
+    "size": 2725,
+    "stargazers_count": 76,
+    "watchers_count": 76,
+    "language": "C",
+    "forks_count": 6,
+    "open_issues_count": 3
   }
 ]
