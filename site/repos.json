@@ -96207,5 +96207,74 @@
     "language": "C",
     "forks_count": 6,
     "open_issues_count": 3
+  },
+  {
+    "id": 1466635339,
+    "name": "fast-anything",
+    "owner": {
+      "id": 215285446,
+      "url": "https://api.github.com/users/EL4CTEO",
+      "html_url": "https://github.com/EL4CTEO",
+      "avatar_url": "https://avatars.githubusercontent.com/u/215285446?v=4"
+    },
+    "html_url": "https://github.com/EL4CTEO/fast-anything",
+    "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.",
+    "created_at": "2026-11-21T14:40:27Z",
+    "updated_at": "2026-12-08T17:39:13Z",
+    "pushed_at": "2026-12-07T15:30:09Z",
+    "git_url": "git://github.com/EL4CTEO/fast-anything.git",
+    "homepage": "https://fastanything.com",
+    "size": 2359,
+    "stargazers_count": 7036,
+    "watchers_count": 7036,
+    "language": "Rust",
+    "forks_count": 561,
+    "open_issues_count": 4
+  },
+  {
+    "id": 1459897054,
+    "name": "WMPFWorkbench-go",
+    "owner": {
+      "id": 62894366,
+      "url": "https://api.github.com/users/yiyihuohuo",
+      "html_url": "https://github.com/yiyihuohuo",
+      "avatar_url": "https://avatars.githubusercontent.com/u/62894366?v=4"
+    },
+    "html_url": "https://github.com/yiyihuohuo/WMPFWorkbench-go",
+    "description": "脱离微信独立运行、支持 MCP 的小程序工作台",
+    "created_at": "2026-11-16T10:58:44Z",
+    "updated_at": "2026-12-10T12:40:30Z",
+    "pushed_at": "2026-12-08T15:07:19Z",
+    "git_url": "git://github.com/yiyihuohuo/WMPFWorkbench-go.git",
+    "homepage": null,
+    "size": 4183,
+    "stargazers_count": 902,
+    "watchers_count": 902,
+    "language": "Go",
+    "forks_count": 458,
+    "open_issues_count": 3
+  },
+  {
+    "id": 1483161468,
+    "name": "terminal-app",
+    "owner": {
+      "id": 374634,
+      "url": "https://api.github.com/users/frkcn",
+      "html_url": "https://github.com/frkcn",
+      "avatar_url": "https://avatars.githubusercontent.com/u/374634?v=4"
+    },
+    "html_url": "https://github.com/frkcn/terminal-app",
+    "description": "Run native macOS apps inside a terminal pane",
+    "created_at": "2026-12-04T07:15:53Z",
+    "updated_at": "2026-12-07T02:40:35Z",
+    "pushed_at": "2026-12-05T14:25:36Z",
+    "git_url": "git://github.com/frkcn/terminal-app.git",
+    "homepage": null,
+    "size": 3513,
+    "stargazers_count": 51,
+    "watchers_count": 51,
+    "language": "Swift",
+    "forks_count": 3,
+    "open_issues_count": 1
   }
 ]
