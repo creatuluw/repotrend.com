@@ -96322,5 +96322,74 @@
     "language": "HTML",
     "forks_count": 0,
     "open_issues_count": 0
+  },
+  {
+    "id": 1413906275,
+    "name": "Hentai-Park",
+    "owner": {
+      "id": 96719161,
+      "url": "https://api.github.com/users/twobirdsfly",
+      "html_url": "https://github.com/twobirdsfly",
+      "avatar_url": "https://avatars.githubusercontent.com/u/96719161?v=4"
+    },
+    "html_url": "https://github.com/twobirdsfly/Hentai-Park",
+    "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+    "created_at": "2026-10-11T04:00:54Z",
+    "updated_at": "2026-12-12T05:27:30Z",
+    "pushed_at": "2026-12-12T05:02:24Z",
+    "git_url": "git://github.com/twobirdsfly/Hentai-Park.git",
+    "homepage": "",
+    "size": 29291,
+    "stargazers_count": 8466,
+    "watchers_count": 8466,
+    "language": "TypeScript",
+    "forks_count": 865,
+    "open_issues_count": 31
+  },
+  {
+    "id": 1475866464,
+    "name": "Leila",
+    "owner": {
+      "id": 159044754,
+      "url": "https://api.github.com/users/tshadofr",
+      "html_url": "https://github.com/tshadofr",
+      "avatar_url": "https://avatars.githubusercontent.com/u/159044754?v=4"
+    },
+    "html_url": "https://github.com/tshadofr/Leila",
+    "description": "VI on PC with one click. All the public port work merged with my own, in one launcher.",
+    "created_at": "2026-11-28T18:09:03Z",
+    "updated_at": "2026-12-11T05:36:53Z",
+    "pushed_at": "2026-12-10T22:52:32Z",
+    "git_url": "git://github.com/tshadofr/Leila.git",
+    "homepage": "https://discord.gg/5TTPDJ26z",
+    "size": 7012,
+    "stargazers_count": 815,
+    "watchers_count": 815,
+    "language": "Rust",
+    "forks_count": 91,
+    "open_issues_count": 0
+  },
+  {
+    "id": 1487795833,
+    "name": "dress-to-impress-script-gui",
+    "owner": {
+      "id": 297527569,
+      "url": "https://api.github.com/users/nioxGit",
+      "html_url": "https://github.com/nioxGit",
+      "avatar_url": "https://avatars.githubusercontent.com/u/297527569?v=4"
+    },
+    "html_url": "https://github.com/nioxGit/dress-to-impress-script-gui",
+    "description": "Play Dress To Impress with a GUI for quick tips and on-screen info.",
+    "created_at": "2026-12-08T01:12:31Z",
+    "updated_at": "2026-12-08T02:00:01Z",
+    "pushed_at": "2026-12-11T06:19:12Z",
+    "git_url": "git://github.com/nioxGit/dress-to-impress-script-gui.git",
+    "homepage": null,
+    "size": 565,
+    "stargazers_count": 77,
+    "watchers_count": 77,
+    "language": "HTML",
+    "forks_count": 0,
+    "open_issues_count": 0
   }
 ]
