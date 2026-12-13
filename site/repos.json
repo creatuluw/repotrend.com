@@ -96460,5 +96460,74 @@
     "language": "CSS",
     "forks_count": 0,
     "open_issues_count": 0
+  },
+  {
+    "id": 1426842914,
+    "name": "demolab",
+    "owner": {
+      "id": 161781182,
+      "url": "https://api.github.com/users/google-gemini",
+      "html_url": "https://github.com/google-gemini",
+      "avatar_url": "https://avatars.githubusercontent.com/u/161781182?v=4"
+    },
+    "html_url": "https://github.com/google-gemini/demolab",
+    "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+    "created_at": "2026-10-20T10:05:59Z",
+    "updated_at": "2026-12-13T12:10:58Z",
+    "pushed_at": "2026-12-08T16:46:51Z",
+    "git_url": "git://github.com/google-gemini/demolab.git",
+    "homepage": null,
+    "size": 63,
+    "stargazers_count": 7522,
+    "watchers_count": 7522,
+    "language": "JavaScript",
+    "forks_count": 478,
+    "open_issues_count": 4
+  },
+  {
+    "id": 1487328807,
+    "name": "atlas",
+    "owner": {
+      "id": 5195414,
+      "url": "https://api.github.com/users/papapitufo",
+      "html_url": "https://github.com/papapitufo",
+      "avatar_url": "https://avatars.githubusercontent.com/u/5195414?v=4"
+    },
+    "html_url": "https://github.com/papapitufo/atlas",
+    "description": "Claude Code plugin: see a codebase as nested boxes, and what changed",
+    "created_at": "2026-12-07T16:42:54Z",
+    "updated_at": "2026-12-12T21:24:32Z",
+    "pushed_at": "2026-12-12T03:12:51Z",
+    "git_url": "git://github.com/papapitufo/atlas.git",
+    "homepage": null,
+    "size": 5299,
+    "stargazers_count": 684,
+    "watchers_count": 684,
+    "language": "JavaScript",
+    "forks_count": 48,
+    "open_issues_count": 0
+  },
+  {
+    "id": 1492385157,
+    "name": "project-zomboid-skill-tracker",
+    "owner": {
+      "id": 351399429,
+      "url": "https://api.github.com/users/PeltOctopusIntroduce",
+      "html_url": "https://github.com/PeltOctopusIntroduce",
+      "avatar_url": "https://avatars.githubusercontent.com/u/351399429?v=4"
+    },
+    "html_url": "https://github.com/PeltOctopusIntroduce/project-zomboid-skill-tracker",
+    "description": "Lightweight Windows board for Project Zomboid progress — runs, counters and loot notes written to local files before you alt-tab",
+    "created_at": "2026-12-11T08:19:18Z",
+    "updated_at": "2026-12-12T12:52:19Z",
+    "pushed_at": "2026-12-11T12:08:05Z",
+    "git_url": "git://github.com/PeltOctopusIntroduce/project-zomboid-skill-tracker.git",
+    "homepage": "https://peltoctopusintroduce.github.io/project-zomboid-skill-tracker/",
+    "size": 8236,
+    "stargazers_count": 84,
+    "watchers_count": 84,
+    "language": "CSS",
+    "forks_count": 0,
+    "open_issues_count": 0
   }
 ]
