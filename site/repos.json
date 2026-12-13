@@ -96391,5 +96391,74 @@
     "language": "HTML",
     "forks_count": 0,
     "open_issues_count": 0
+  },
+  {
+    "id": 1453604719,
+    "name": "TelemetryCleaner",
+    "owner": {
+      "id": 73703990,
+      "url": "https://api.github.com/users/Eynnzerr",
+      "html_url": "https://github.com/Eynnzerr",
+      "avatar_url": "https://avatars.githubusercontent.com/u/73703990?v=4"
+    },
+    "html_url": "https://github.com/Eynnzerr/TelemetryCleaner",
+    "description": "基于 Shizuku 免 Root 清除国产安卓 SystemHelper、RegService 等系统预装隐私数据收集模块",
+    "created_at": "2026-11-11T06:25:10Z",
+    "updated_at": "2026-12-12T21:46:37Z",
+    "pushed_at": "2026-12-08T05:35:32Z",
+    "git_url": "git://github.com/Eynnzerr/TelemetryCleaner.git",
+    "homepage": "",
+    "size": 1138,
+    "stargazers_count": 8586,
+    "watchers_count": 8586,
+    "language": "Kotlin",
+    "forks_count": 536,
+    "open_issues_count": 8
+  },
+  {
+    "id": 1472914762,
+    "name": "Cabbird",
+    "owner": {
+      "id": 361463358,
+      "url": "https://api.github.com/users/CabbirdAP",
+      "html_url": "https://github.com/CabbirdAP",
+      "avatar_url": "https://avatars.githubusercontent.com/u/361463358?v=4"
+    },
+    "html_url": "https://github.com/CabbirdAP/Cabbird",
+    "description": "《蓝色星原: 旅谣》插件平台 | AzurPromilia plugin platform",
+    "created_at": "2026-11-26T09:03:30Z",
+    "updated_at": "2026-12-11T08:39:16Z",
+    "pushed_at": "2026-12-10T15:16:50Z",
+    "git_url": "git://github.com/CabbirdAP/Cabbird.git",
+    "homepage": "https://cabbird.com",
+    "size": 19812,
+    "stargazers_count": 687,
+    "watchers_count": 687,
+    "language": "C++",
+    "forks_count": 119,
+    "open_issues_count": 58
+  },
+  {
+    "id": 1490233042,
+    "name": "dragon-quest-monsters-4-save-editor",
+    "owner": {
+      "id": 351359032,
+      "url": "https://api.github.com/users/FangWaspVoyage",
+      "html_url": "https://github.com/FangWaspVoyage",
+      "avatar_url": "https://avatars.githubusercontent.com/u/351359032?v=4"
+    },
+    "html_url": "https://github.com/FangWaspVoyage/dragon-quest-monsters-4-save-editor",
+    "description": "Dragon Quest Monsters 4 Save Editor: lightweight Windows board for Dragon Quest Monsters 4 Save Editor progress — runs, counters and loot notes written to",
+    "created_at": "2026-12-09T17:30:30Z",
+    "updated_at": "2026-12-10T09:25:20Z",
+    "pushed_at": "2026-12-10T13:02:10Z",
+    "git_url": "git://github.com/FangWaspVoyage/dragon-quest-monsters-4-save-editor.git",
+    "homepage": "https://fangwaspvoyage.github.io/dragon-quest-monsters-4-save-editor/",
+    "size": 19,
+    "stargazers_count": 88,
+    "watchers_count": 88,
+    "language": "CSS",
+    "forks_count": 0,
+    "open_issues_count": 0
   }
 ]
