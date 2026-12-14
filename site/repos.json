@@ -96529,5 +96529,74 @@
     "language": "CSS",
     "forks_count": 0,
     "open_issues_count": 0
+  },
+  {
+    "id": 1436894722,
+    "name": "Luna-Translator",
+    "owner": {
+      "id": 274213344,
+      "url": "https://api.github.com/users/VUILabsAI",
+      "html_url": "https://github.com/VUILabsAI",
+      "avatar_url": "https://avatars.githubusercontent.com/u/274213344?v=4"
+    },
+    "html_url": "https://github.com/VUILabsAI/Luna-Translator",
+    "description": "The world's fastest real-time speech-to-speech simultaneous interpreting product & open-source solution — fastest, most accurate, most scenario-ready across Web, iOS, macOS & Android (Luna API, OpenAI Realtime, Gemini Live).",
+    "created_at": "2026-10-28T09:55:27Z",
+    "updated_at": "2026-12-13T11:42:45Z",
+    "pushed_at": "2026-12-13T11:02:39Z",
+    "git_url": "git://github.com/VUILabsAI/Luna-Translator.git",
+    "homepage": "https://simultrans.vuilabs.ai/welcome/en/?utm_source=github",
+    "size": 12151,
+    "stargazers_count": 7799,
+    "watchers_count": 7799,
+    "language": "TypeScript",
+    "forks_count": 85,
+    "open_issues_count": 24
+  },
+  {
+    "id": 1493205784,
+    "name": "awesome-chatgpt-trading",
+    "owner": {
+      "id": 360441996,
+      "url": "https://api.github.com/users/51bodila",
+      "html_url": "https://github.com/51bodila",
+      "avatar_url": "https://avatars.githubusercontent.com/u/360441996?v=4"
+    },
+    "html_url": "https://github.com/51bodila/awesome-chatgpt-trading",
+    "description": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.",
+    "created_at": "2026-12-11T21:31:11Z",
+    "updated_at": "2026-12-13T12:22:41Z",
+    "pushed_at": "2026-12-12T11:46:44Z",
+    "git_url": "git://github.com/51bodila/awesome-chatgpt-trading.git",
+    "homepage": null,
+    "size": 6767,
+    "stargazers_count": 948,
+    "watchers_count": 948,
+    "language": "Python",
+    "forks_count": 104,
+    "open_issues_count": 1
+  },
+  {
+    "id": 1492383347,
+    "name": "trollheim-gnomes-save-editor",
+    "owner": {
+      "id": 351397082,
+      "url": "https://api.github.com/users/BandHeartDisplay",
+      "html_url": "https://github.com/BandHeartDisplay",
+      "avatar_url": "https://avatars.githubusercontent.com/u/351397082?v=4"
+    },
+    "html_url": "https://github.com/BandHeartDisplay/trollheim-gnomes-save-editor",
+    "description": "Small offline Windows panel for Trollheim Gnomes profiles — edit, back up and restore values in plain local files, no account needed",
+    "created_at": "2026-12-11T08:17:27Z",
+    "updated_at": "2026-12-12T12:52:18Z",
+    "pushed_at": "2026-12-13T13:26:36Z",
+    "git_url": "git://github.com/BandHeartDisplay/trollheim-gnomes-save-editor.git",
+    "homepage": "https://bandheartdisplay.github.io/trollheim-gnomes-save-editor/",
+    "size": 9496,
+    "stargazers_count": 84,
+    "watchers_count": 84,
+    "language": "CSS",
+    "forks_count": 0,
+    "open_issues_count": 0
   }
 ]
