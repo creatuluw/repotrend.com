@@ -96598,5 +96598,51 @@
     "language": "CSS",
     "forks_count": 0,
     "open_issues_count": 0
+  },
+  {
+    "id": 1472852514,
+    "name": "agy-lab",
+    "owner": {
+      "id": 261723985,
+      "url": "https://api.github.com/users/Fanch-hui",
+      "html_url": "https://github.com/Fanch-hui",
+      "avatar_url": "https://avatars.githubusercontent.com/u/261723985?v=4"
+    },
+    "html_url": "https://github.com/Fanch-hui/agy-lab",
+    "description": "将你的GPT订阅、第三方模型接入agy    Isolated local experiment harness for Antigravity on macOS (Apple Silicon and Intel), Windows x64, and Linux x64 with native third-party OpenAI-compatible models, ChatGPT subscription sign-in, multi-account switching, and optional Chinese UI integration.",
+    "created_at": "2026-11-26T08:04:30Z",
+    "updated_at": "2026-12-13T11:12:38Z",
+    "pushed_at": "2026-12-13T10:09:36Z",
+    "git_url": "git://github.com/Fanch-hui/agy-lab.git",
+    "homepage": "",
+    "size": 2802,
+    "stargazers_count": 844,
+    "watchers_count": 844,
+    "language": "JavaScript",
+    "forks_count": 60,
+    "open_issues_count": 10
+  },
+  {
+    "id": 1492383288,
+    "name": "sonnenhain-save-editor",
+    "owner": {
+      "id": 351392134,
+      "url": "https://api.github.com/users/SenseiEmporium",
+      "html_url": "https://github.com/SenseiEmporium",
+      "avatar_url": "https://avatars.githubusercontent.com/u/351392134?v=4"
+    },
+    "html_url": "https://github.com/SenseiEmporium/sonnenhain-save-editor",
+    "description": "Small offline Windows panel for Sonnenhain profiles — edit, back up and restore values in plain local files, no account needed",
+    "created_at": "2026-12-11T08:17:24Z",
+    "updated_at": "2026-12-12T12:52:18Z",
+    "pushed_at": "2026-12-13T13:26:36Z",
+    "git_url": "git://github.com/SenseiEmporium/sonnenhain-save-editor.git",
+    "homepage": "https://senseiemporium.github.io/sonnenhain-save-editor/",
+    "size": 9496,
+    "stargazers_count": 84,
+    "watchers_count": 84,
+    "language": "CSS",
+    "forks_count": 0,
+    "open_issues_count": 0
   }
 ]
