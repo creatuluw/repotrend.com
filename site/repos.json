@@ -96644,5 +96644,74 @@
     "language": "CSS",
     "forks_count": 0,
     "open_issues_count": 0
+  },
+  {
+    "id": 1489890511,
+    "name": "iDroid",
+    "owner": {
+      "id": 4233744,
+      "url": "https://api.github.com/users/tiann",
+      "html_url": "https://github.com/tiann",
+      "avatar_url": "https://avatars.githubusercontent.com/u/4233744?v=4"
+    },
+    "html_url": "https://github.com/tiann/iDroid",
+    "description": "Open an app. You're in iOS.",
+    "created_at": "2026-12-09T12:52:57Z",
+    "updated_at": "2026-12-15T09:43:36Z",
+    "pushed_at": "2026-12-15T07:40:35Z",
+    "git_url": "git://github.com/tiann/iDroid.git",
+    "homepage": "https://idroid.run/",
+    "size": 6271,
+    "stargazers_count": 13474,
+    "watchers_count": 13474,
+    "language": "C++",
+    "forks_count": 1474,
+    "open_issues_count": 405
+  },
+  {
+    "id": 1464126198,
+    "name": "FastUnlock",
+    "owner": {
+      "id": 291905677,
+      "url": "https://api.github.com/users/MSNightmare",
+      "html_url": "https://github.com/MSNightmare",
+      "avatar_url": "https://avatars.githubusercontent.com/u/291905677?v=4"
+    },
+    "html_url": "https://github.com/MSNightmare/FastUnlock",
+    "description": "FastUnlock : Windows Narrator LockScreen Bypass 0day Vulnerability",
+    "created_at": "2026-11-19T12:37:51Z",
+    "updated_at": "2026-12-14T00:11:43Z",
+    "pushed_at": "2026-11-21T05:18:41Z",
+    "git_url": "git://github.com/MSNightmare/FastUnlock.git",
+    "homepage": null,
+    "size": 11,
+    "stargazers_count": 896,
+    "watchers_count": 896,
+    "language": null,
+    "forks_count": 158,
+    "open_issues_count": 7
+  },
+  {
+    "id": 1491806227,
+    "name": "rip-usage-limits",
+    "owner": {
+      "id": 267911600,
+      "url": "https://api.github.com/users/Carm1ne6",
+      "html_url": "https://github.com/Carm1ne6",
+      "avatar_url": "https://avatars.githubusercontent.com/u/267911600?v=4"
+    },
+    "html_url": "https://github.com/Carm1ne6/rip-usage-limits",
+    "description": "Your agent hits 100%? It goes uncensored. Claude Code, Codex, Antigravity & Grok Bot switch to an uncensored model on your own computer 🪦",
+    "created_at": "2026-12-10T20:20:29Z",
+    "updated_at": "2026-12-13T06:01:25Z",
+    "pushed_at": "2026-12-10T21:13:50Z",
+    "git_url": "git://github.com/Carm1ne6/rip-usage-limits.git",
+    "homepage": "https://nolimitai.app",
+    "size": 1334,
+    "stargazers_count": 97,
+    "watchers_count": 97,
+    "language": "Shell",
+    "forks_count": 7,
+    "open_issues_count": 0
   }
 ]
