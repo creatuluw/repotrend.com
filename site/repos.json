@@ -96713,5 +96713,74 @@
     "language": "Shell",
     "forks_count": 7,
     "open_issues_count": 0
+  },
+  {
+    "id": 1480643791,
+    "name": "tailremote",
+    "owner": {
+      "id": 9100561,
+      "url": "https://api.github.com/users/LewisOrton",
+      "html_url": "https://github.com/LewisOrton",
+      "avatar_url": "https://avatars.githubusercontent.com/u/9100561?v=4"
+    },
+    "html_url": "https://github.com/LewisOrton/tailremote",
+    "description": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tailscale & LAN.",
+    "created_at": "2026-12-02T11:33:28Z",
+    "updated_at": "2026-12-16T05:42:20Z",
+    "pushed_at": "2026-12-15T11:45:50Z",
+    "git_url": "git://github.com/LewisOrton/tailremote.git",
+    "homepage": "https://tailremote.com",
+    "size": 2086,
+    "stargazers_count": 7742,
+    "watchers_count": 7742,
+    "language": "C",
+    "forks_count": 648,
+    "open_issues_count": 52
+  },
+  {
+    "id": 1463549410,
+    "name": "MicMask",
+    "owner": {
+      "id": 60217493,
+      "url": "https://api.github.com/users/Taocrypt",
+      "html_url": "https://github.com/Taocrypt",
+      "avatar_url": "https://avatars.githubusercontent.com/u/60217493?v=4"
+    },
+    "html_url": "https://github.com/Taocrypt/MicMask",
+    "description": "安卓端真正的原生实时 AI 变声：无需 Root、无需虚拟机，本地 RVC 推理，低延迟（约 300ms），开源免费 | Real-time on-device AI voice changer for Android",
+    "created_at": "2026-11-19T01:55:10Z",
+    "updated_at": "2026-12-16T05:30:17Z",
+    "pushed_at": "2026-12-16T05:36:43Z",
+    "git_url": "git://github.com/Taocrypt/MicMask.git",
+    "homepage": "https://micmask.taocrypt.com",
+    "size": 32815,
+    "stargazers_count": 760,
+    "watchers_count": 760,
+    "language": "Kotlin",
+    "forks_count": 64,
+    "open_issues_count": 8
+  },
+  {
+    "id": 1494591547,
+    "name": "myob",
+    "owner": {
+      "id": 366897025,
+      "url": "https://api.github.com/users/F0rgeApi",
+      "html_url": "https://github.com/F0rgeApi",
+      "avatar_url": "https://avatars.githubusercontent.com/u/366897025?v=4"
+    },
+    "html_url": "https://github.com/F0rgeApi/myob",
+    "description": "For dental practices, Myob is the Windows app that manages patient records, scheduling, billing, and treatment plans in one place.",
+    "created_at": "2026-12-13T03:21:11Z",
+    "updated_at": "2026-12-15T09:08:23Z",
+    "pushed_at": "2026-12-13T03:26:20Z",
+    "git_url": "git://github.com/F0rgeApi/myob.git",
+    "homepage": "https://f0rgeapi.github.io/myob/",
+    "size": 672,
+    "stargazers_count": 69,
+    "watchers_count": 69,
+    "language": "Rust",
+    "forks_count": 0,
+    "open_issues_count": 0
   }
 ]
