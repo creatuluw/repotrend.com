@@ -96782,5 +96782,74 @@
     "language": "Rust",
     "forks_count": 0,
     "open_issues_count": 0
+  },
+  {
+    "id": 1473500322,
+    "name": "f-ck_data_brokers",
+    "owner": {
+      "id": 61893883,
+      "url": "https://api.github.com/users/gary23w",
+      "html_url": "https://github.com/gary23w",
+      "avatar_url": "https://avatars.githubusercontent.com/u/61893883?v=4"
+    },
+    "html_url": "https://github.com/gary23w/f-ck_data_brokers",
+    "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+    "created_at": "2026-11-26T17:53:07Z",
+    "updated_at": "2026-12-15T09:44:54Z",
+    "pushed_at": "2026-12-15T01:22:43Z",
+    "git_url": "git://github.com/gary23w/f-ck_data_brokers.git",
+    "homepage": "https://agent.garrettstimpson.ca/remove",
+    "size": 1226,
+    "stargazers_count": 8195,
+    "watchers_count": 8195,
+    "language": "Python",
+    "forks_count": 657,
+    "open_issues_count": 12
+  },
+  {
+    "id": 1469563197,
+    "name": "BioSignal-Guided-LLM-Reinforcement-Learning",
+    "owner": {
+      "id": 360476253,
+      "url": "https://api.github.com/users/brainintelli",
+      "html_url": "https://github.com/brainintelli",
+      "avatar_url": "https://avatars.githubusercontent.com/u/360476253?v=4"
+    },
+    "html_url": "https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
+    "description": "Biosignal-guided reinforcement learning for LLM agents: offline organoid neural recordings as policy inputs in a Godot survival game, with paired evaluation.",
+    "created_at": "2026-11-24T02:39:01Z",
+    "updated_at": "2026-12-15T06:57:23Z",
+    "pushed_at": "2026-12-10T05:20:12Z",
+    "git_url": "git://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning.git",
+    "homepage": "https://www.biorxiv.org/content/10.64898/2026.11.26.769443v1",
+    "size": 20805,
+    "stargazers_count": 801,
+    "watchers_count": 801,
+    "language": "Python",
+    "forks_count": 157,
+    "open_issues_count": 0
+  },
+  {
+    "id": 1494575873,
+    "name": "mango",
+    "owner": {
+      "id": 366899211,
+      "url": "https://api.github.com/users/foxbitteam81",
+      "html_url": "https://github.com/foxbitteam81",
+      "avatar_url": "https://avatars.githubusercontent.com/u/366899211?v=4"
+    },
+    "html_url": "https://github.com/foxbitteam81/mango",
+    "description": "Imports, annotates and exports reference libraries with citation graph tools in the Windows desktop app Mango.",
+    "created_at": "2026-12-13T02:55:12Z",
+    "updated_at": "2026-12-15T09:37:56Z",
+    "pushed_at": "2026-12-13T03:00:39Z",
+    "git_url": "git://github.com/foxbitteam81/mango.git",
+    "homepage": "https://foxbitteam81.github.io/mango/",
+    "size": 616,
+    "stargazers_count": 69,
+    "watchers_count": 69,
+    "language": "Rust",
+    "forks_count": 0,
+    "open_issues_count": 0
   }
 ]
