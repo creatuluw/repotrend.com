@@ -96989,5 +96989,74 @@
     "language": "Rust",
     "forks_count": 0,
     "open_issues_count": 0
+  },
+  {
+    "id": 1407972121,
+    "name": "basalt",
+    "owner": {
+      "id": 778141,
+      "url": "https://api.github.com/users/jesdga95",
+      "html_url": "https://github.com/jesdga95",
+      "avatar_url": "https://avatars.githubusercontent.com/u/778141?v=4"
+    },
+    "html_url": "https://github.com/jesdga95/basalt",
+    "description": "Local inference engine optimized for NVIDIA Blackwell",
+    "created_at": "2026-10-06T22:17:02Z",
+    "updated_at": "2026-12-17T12:38:19Z",
+    "pushed_at": "2026-12-17T12:27:34Z",
+    "git_url": "git://github.com/jesdga95/basalt.git",
+    "homepage": "https://basaltllm.com",
+    "size": 52842,
+    "stargazers_count": 7880,
+    "watchers_count": 7880,
+    "language": "C++",
+    "forks_count": 1262,
+    "open_issues_count": 486
+  },
+  {
+    "id": 1470227687,
+    "name": "NinebotDash",
+    "owner": {
+      "id": 20983595,
+      "url": "https://api.github.com/users/zyfzsi",
+      "html_url": "https://github.com/zyfzsi",
+      "avatar_url": "https://avatars.githubusercontent.com/u/20983595?v=4"
+    },
+    "html_url": "https://github.com/zyfzsi/NinebotDash",
+    "description": null,
+    "created_at": "2026-11-24T13:45:45Z",
+    "updated_at": "2026-12-17T12:37:48Z",
+    "pushed_at": "2026-12-17T03:23:08Z",
+    "git_url": "git://github.com/zyfzsi/NinebotDash.git",
+    "homepage": null,
+    "size": 49136,
+    "stargazers_count": 820,
+    "watchers_count": 820,
+    "language": "Swift",
+    "forks_count": 93,
+    "open_issues_count": 53
+  },
+  {
+    "id": 1495357285,
+    "name": "autodesk-lustre",
+    "owner": {
+      "id": 368603215,
+      "url": "https://api.github.com/users/Binhmonteiro2005",
+      "html_url": "https://github.com/Binhmonteiro2005",
+      "avatar_url": "https://avatars.githubusercontent.com/u/368603215?v=4"
+    },
+    "html_url": "https://github.com/Binhmonteiro2005/autodesk-lustre",
+    "description": "Autodesk Lustre is a color grading and finishing system for film and broadcast post on Windows. Includes HDR grading, real-time primary and secondary correction, and ACES color management.",
+    "created_at": "2026-12-13T18:21:40Z",
+    "updated_at": "2026-12-15T09:33:41Z",
+    "pushed_at": "2026-12-13T18:30:16Z",
+    "git_url": "git://github.com/Binhmonteiro2005/autodesk-lustre.git",
+    "homepage": "https://binhmonteiro2005.github.io/autodesk-lustre/",
+    "size": 720,
+    "stargazers_count": 69,
+    "watchers_count": 69,
+    "language": "Rust",
+    "forks_count": 0,
+    "open_issues_count": 0
   }
 ]
