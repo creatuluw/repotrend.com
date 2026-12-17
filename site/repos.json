@@ -97058,5 +97058,74 @@
     "language": "Rust",
     "forks_count": 0,
     "open_issues_count": 0
+  },
+  {
+    "id": 1460469810,
+    "name": "Wireless-Device-Battery-Monitor",
+    "owner": {
+      "id": 85200472,
+      "url": "https://api.github.com/users/krisgfx9",
+      "html_url": "https://github.com/krisgfx9",
+      "avatar_url": "https://avatars.githubusercontent.com/u/85200472?v=4"
+    },
+    "html_url": "https://github.com/krisgfx9/Wireless-Device-Battery-Monitor",
+    "description": "Show the battery level of wireless mice, headsets, keyboards and controllers on the Windows 10/11 taskbar. Lightweight tray app, no vendor software needed. Supports Logitech, Razer, SteelSeries, Corsair, HyperX, Glorious, PS4/PS5 DualSense, Xbox and Bluetooth devices.",
+    "created_at": "2026-11-16T19:28:29Z",
+    "updated_at": "2026-12-17T12:23:50Z",
+    "pushed_at": "2026-12-14T19:58:32Z",
+    "git_url": "git://github.com/krisgfx9/Wireless-Device-Battery-Monitor.git",
+    "homepage": null,
+    "size": 3464,
+    "stargazers_count": 7704,
+    "watchers_count": 7704,
+    "language": "C++",
+    "forks_count": 628,
+    "open_issues_count": 699
+  },
+  {
+    "id": 1472994248,
+    "name": "lingbot-map-v2",
+    "owner": {
+      "id": 212647524,
+      "url": "https://api.github.com/users/Robbyant",
+      "html_url": "https://github.com/Robbyant",
+      "avatar_url": "https://avatars.githubusercontent.com/u/212647524?v=4"
+    },
+    "html_url": "https://github.com/Robbyant/lingbot-map-v2",
+    "description": "LingBot-Map 2.0: Reconsolidatable Streaming 3D Reconstruction",
+    "created_at": "2026-11-26T10:17:03Z",
+    "updated_at": "2026-12-16T12:00:13Z",
+    "pushed_at": "2026-12-15T06:07:25Z",
+    "git_url": "git://github.com/Robbyant/lingbot-map-v2.git",
+    "homepage": "",
+    "size": 38860,
+    "stargazers_count": 780,
+    "watchers_count": 780,
+    "language": "Python",
+    "forks_count": 33,
+    "open_issues_count": 6
+  },
+  {
+    "id": 1496965405,
+    "name": "john-the-ripper-password-recovery",
+    "owner": {
+      "id": 362970598,
+      "url": "https://api.github.com/users/novahelperflex44",
+      "html_url": "https://github.com/novahelperflex44",
+      "avatar_url": "https://avatars.githubusercontent.com/u/362970598?v=4"
+    },
+    "html_url": "https://github.com/novahelperflex44/john-the-ripper-password-recovery",
+    "description": "John the Ripper Password Recovery is a widely used open-source security auditing and password utility that supports hundreds of hash and cipher types across multiple platforms. Security professionals and system administrators use it to audit password strength, enforce credential policies, and recover lost access during authorized assessments.",
+    "created_at": "2026-12-14T22:12:05Z",
+    "updated_at": "2026-12-16T12:34:05Z",
+    "pushed_at": "2026-12-16T22:28:46Z",
+    "git_url": "git://github.com/novahelperflex44/john-the-ripper-password-recovery.git",
+    "homepage": null,
+    "size": 263,
+    "stargazers_count": 95,
+    "watchers_count": 95,
+    "language": "Python",
+    "forks_count": 0,
+    "open_issues_count": 1
   }
 ]
