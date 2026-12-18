@@ -97127,5 +97127,74 @@
     "language": "Python",
     "forks_count": 0,
     "open_issues_count": 1
+  },
+  {
+    "id": 1497050842,
+    "name": "freefall",
+    "owner": {
+      "id": 72222865,
+      "url": "https://api.github.com/users/walidboulanouar",
+      "html_url": "https://github.com/walidboulanouar",
+      "avatar_url": "https://avatars.githubusercontent.com/u/72222865?v=4"
+    },
+    "html_url": "https://github.com/walidboulanouar/freefall",
+    "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+    "created_at": "2026-12-15T00:03:35Z",
+    "updated_at": "2026-12-16T23:51:51Z",
+    "pushed_at": "2026-12-16T21:40:52Z",
+    "git_url": "git://github.com/walidboulanouar/freefall.git",
+    "homepage": "freefall.run",
+    "size": 10356,
+    "stargazers_count": 18152,
+    "watchers_count": 18152,
+    "language": "Python",
+    "forks_count": 3263,
+    "open_issues_count": 1297
+  },
+  {
+    "id": 1469638984,
+    "name": "MuseLink",
+    "owner": {
+      "id": 308692497,
+      "url": "https://api.github.com/users/Aenvo",
+      "html_url": "https://github.com/Aenvo",
+      "avatar_url": "https://avatars.githubusercontent.com/u/308692497?v=4"
+    },
+    "html_url": "https://github.com/Aenvo/MuseLink",
+    "description": "MuseLink extends what Muse can do on your own computers: dispatch tasks to local coding agents with approval and Git-evidence review, run sandboxed commands, and manage multiple devices — through Muse's official connector, without ever touching your account. UI & docs in 简体中文 · English · 日本語 · 한국어.",
+    "created_at": "2026-11-24T04:17:14Z",
+    "updated_at": "2026-12-17T20:25:00Z",
+    "pushed_at": "2026-12-17T04:32:28Z",
+    "git_url": "git://github.com/Aenvo/MuseLink.git",
+    "homepage": "https://github.com/Aenvo/MuseLink/releases/latest",
+    "size": 25619,
+    "stargazers_count": 797,
+    "watchers_count": 797,
+    "language": "Rust",
+    "forks_count": 149,
+    "open_issues_count": 4
+  },
+  {
+    "id": 1498328987,
+    "name": "algo-trade-automation-bot",
+    "owner": {
+      "id": 362974291,
+      "url": "https://api.github.com/users/LieutenantSteeple",
+      "html_url": "https://github.com/LieutenantSteeple",
+      "avatar_url": "https://avatars.githubusercontent.com/u/362974291?v=4"
+    },
+    "html_url": "https://github.com/LieutenantSteeple/algo-trade-automation-bot",
+    "description": "Algo Trade Automation Bot is an automated trading application that monitors market data, evaluates rule-based or algorithmic strategies, and executes orders via broker or exchange APIs. Quantitative traders and developers use it to backtest strategies, enforce risk limits, and automate order execution across markets.",
+    "created_at": "2026-12-15T20:31:37Z",
+    "updated_at": "2026-12-16T20:20:02Z",
+    "pushed_at": "2026-12-16T22:31:10Z",
+    "git_url": "git://github.com/LieutenantSteeple/algo-trade-automation-bot.git",
+    "homepage": null,
+    "size": 727,
+    "stargazers_count": 71,
+    "watchers_count": 71,
+    "language": "Rust",
+    "forks_count": 0,
+    "open_issues_count": 0
   }
 ]
