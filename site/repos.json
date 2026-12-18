@@ -97265,5 +97265,74 @@
     "language": "Python",
     "forks_count": 0,
     "open_issues_count": 0
+  },
+  {
+    "id": 1485412935,
+    "name": "Game-Anything",
+    "owner": {
+      "id": 118165258,
+      "url": "https://api.github.com/users/HKUDS",
+      "html_url": "https://github.com/HKUDS",
+      "avatar_url": "https://avatars.githubusercontent.com/u/118165258?v=4"
+    },
+    "html_url": "https://github.com/HKUDS/Game-Anything",
+    "description": "Game-Anything: Play Games. Learn Anything",
+    "created_at": "2026-12-06T05:12:35Z",
+    "updated_at": "2026-12-16T23:22:34Z",
+    "pushed_at": "2026-12-16T18:43:34Z",
+    "git_url": "git://github.com/HKUDS/Game-Anything.git",
+    "homepage": "https://agx.cool",
+    "size": 399214,
+    "stargazers_count": 8028,
+    "watchers_count": 8028,
+    "language": "JavaScript",
+    "forks_count": 764,
+    "open_issues_count": 13
+  },
+  {
+    "id": 1461076894,
+    "name": "DSH-projects",
+    "owner": {
+      "id": 357714111,
+      "url": "https://api.github.com/users/hovocope135-tech",
+      "html_url": "https://github.com/hovocope135-tech",
+      "avatar_url": "https://avatars.githubusercontent.com/u/357714111?v=4"
+    },
+    "html_url": "https://github.com/hovocope135-tech/DSH-projects",
+    "description": "探索人与 AI 的最佳协作方式 · Exploring the best way for people and AI to work together. DSH-projects is an open-source plugin for DeepSeek Harness: state a goal in one sentence, it asks what is unclear, runs the tasks in parallel, and brings finished work back to you.",
+    "created_at": "2026-11-17T07:42:18Z",
+    "updated_at": "2026-12-17T21:18:22Z",
+    "pushed_at": "2026-12-14T13:48:17Z",
+    "git_url": "git://github.com/hovocope135-tech/DSH-projects.git",
+    "homepage": "",
+    "size": 155033,
+    "stargazers_count": 814,
+    "watchers_count": 814,
+    "language": "JavaScript",
+    "forks_count": 23,
+    "open_issues_count": 7
+  },
+  {
+    "id": 1499837662,
+    "name": "claude-arruma-pc",
+    "owner": {
+      "id": 282595859,
+      "url": "https://api.github.com/users/angelolmcorrea",
+      "html_url": "https://github.com/angelolmcorrea",
+      "avatar_url": "https://avatars.githubusercontent.com/u/282595859?v=4"
+    },
+    "html_url": "https://github.com/angelolmcorrea/claude-arruma-pc",
+    "description": null,
+    "created_at": "2026-12-16T21:41:49Z",
+    "updated_at": "2026-12-17T21:11:44Z",
+    "pushed_at": "2026-12-17T00:17:56Z",
+    "git_url": "git://github.com/angelolmcorrea/claude-arruma-pc.git",
+    "homepage": null,
+    "size": 5,
+    "stargazers_count": 71,
+    "watchers_count": 71,
+    "language": null,
+    "forks_count": 2,
+    "open_issues_count": 0
   }
 ]
