@@ -97495,5 +97495,74 @@
     "language": "Rust",
     "forks_count": 10,
     "open_issues_count": 9
+  },
+  {
+    "id": 1468649172,
+    "name": "100x-engineer-skill",
+    "owner": {
+      "id": 132347856,
+      "url": "https://api.github.com/users/DeadInternetStudios",
+      "html_url": "https://github.com/DeadInternetStudios",
+      "avatar_url": "https://avatars.githubusercontent.com/u/132347856?v=4"
+    },
+    "html_url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+    "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
+    "created_at": "2026-11-23T11:06:07Z",
+    "updated_at": "2026-12-19T11:38:44Z",
+    "pushed_at": "2026-12-19T09:13:59Z",
+    "git_url": "git://github.com/DeadInternetStudios/100x-engineer-skill.git",
+    "homepage": null,
+    "size": 15752,
+    "stargazers_count": 7961,
+    "watchers_count": 7961,
+    "language": "JavaScript",
+    "forks_count": 554,
+    "open_issues_count": 0
+  },
+  {
+    "id": 1485075067,
+    "name": "WacOS",
+    "owner": {
+      "id": 119097664,
+      "url": "https://api.github.com/users/renzyxreal",
+      "html_url": "https://github.com/renzyxreal",
+      "avatar_url": "https://avatars.githubusercontent.com/u/119097664?v=4"
+    },
+    "html_url": "https://github.com/renzyxreal/WacOS",
+    "description": null,
+    "created_at": "2026-12-05T20:12:49Z",
+    "updated_at": "2026-12-18T21:33:45Z",
+    "pushed_at": "2026-12-18T20:01:29Z",
+    "git_url": "git://github.com/renzyxreal/WacOS.git",
+    "homepage": "https://discord.gg/bDVydgSKPv",
+    "size": 291863,
+    "stargazers_count": 944,
+    "watchers_count": 944,
+    "language": "Rust",
+    "forks_count": 107,
+    "open_issues_count": 239
+  },
+  {
+    "id": 1498225483,
+    "name": "cdmx-eagle",
+    "owner": {
+      "id": 7310201,
+      "url": "https://api.github.com/users/nim442",
+      "html_url": "https://github.com/nim442",
+      "avatar_url": "https://avatars.githubusercontent.com/u/7310201?v=4"
+    },
+    "html_url": "https://github.com/nim442/cdmx-eagle",
+    "description": "Fly over Tenochtitlan in 1519. A WebGPU game with source art, flight controls, and design prompts.",
+    "created_at": "2026-12-15T18:52:59Z",
+    "updated_at": "2026-12-17T21:21:35Z",
+    "pushed_at": "2026-12-16T18:35:54Z",
+    "git_url": "git://github.com/nim442/cdmx-eagle.git",
+    "homepage": "https://nim442.github.io/cdmx-eagle/",
+    "size": 532473,
+    "stargazers_count": 71,
+    "watchers_count": 71,
+    "language": "JavaScript",
+    "forks_count": 16,
+    "open_issues_count": 0
   }
 ]
