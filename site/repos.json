@@ -97334,5 +97334,51 @@
     "language": null,
     "forks_count": 2,
     "open_issues_count": 0
+  },
+  {
+    "id": 1498891528,
+    "name": "MacOverseas",
+    "owner": {
+      "id": 362967112,
+      "url": "https://api.github.com/users/yushu-ing",
+      "html_url": "https://github.com/yushu-ing",
+      "avatar_url": "https://avatars.githubusercontent.com/u/362967112?v=4"
+    },
+    "html_url": "https://github.com/yushu-ing/MacOverseas",
+    "description": "【Mac外区伴侣 / MacOverseas】原生 macOS 跨区 Apple 生态体检与解锁启动台（Liquid Glass · 简体中文 / 日本語）",
+    "created_at": "2026-12-16T07:40:07Z",
+    "updated_at": "2026-12-18T19:14:28Z",
+    "pushed_at": "2026-12-18T19:09:57Z",
+    "git_url": "git://github.com/yushu-ing/MacOverseas.git",
+    "homepage": "",
+    "size": 13373,
+    "stargazers_count": 865,
+    "watchers_count": 865,
+    "language": "Swift",
+    "forks_count": 68,
+    "open_issues_count": 5
+  },
+  {
+    "id": 1497205122,
+    "name": "thorn",
+    "owner": {
+      "id": 66570915,
+      "url": "https://api.github.com/users/anomalyco",
+      "html_url": "https://github.com/anomalyco",
+      "avatar_url": "https://avatars.githubusercontent.com/u/66570915?v=4"
+    },
+    "html_url": "https://github.com/anomalyco/thorn",
+    "description": "a package manager and build system with JavaScript recipes, written in Blood",
+    "created_at": "2026-12-15T03:20:27Z",
+    "updated_at": "2026-12-18T19:25:39Z",
+    "pushed_at": "2026-12-18T06:57:00Z",
+    "git_url": "git://github.com/anomalyco/thorn.git",
+    "homepage": null,
+    "size": 867,
+    "stargazers_count": 84,
+    "watchers_count": 84,
+    "language": "Shell",
+    "forks_count": 1,
+    "open_issues_count": 3
   }
 ]
