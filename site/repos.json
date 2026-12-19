@@ -97564,5 +97564,51 @@
     "language": "JavaScript",
     "forks_count": 16,
     "open_issues_count": 0
+  },
+  {
+    "id": 1479105237,
+    "name": "how-to-train-your-gpt-zh",
+    "owner": {
+      "id": 91655766,
+      "url": "https://api.github.com/users/l0K1ngg",
+      "html_url": "https://github.com/l0K1ngg",
+      "avatar_url": "https://avatars.githubusercontent.com/u/91655766?v=4"
+    },
+    "html_url": "https://github.com/l0K1ngg/how-to-train-your-gpt-zh",
+    "description": "How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释",
+    "created_at": "2026-12-01T09:45:30Z",
+    "updated_at": "2026-12-19T15:01:24Z",
+    "pushed_at": "2026-12-04T08:29:01Z",
+    "git_url": "git://github.com/l0K1ngg/how-to-train-your-gpt-zh.git",
+    "homepage": "https://space.bilibili.com/20607571",
+    "size": 509,
+    "stargazers_count": 782,
+    "watchers_count": 782,
+    "language": "Jupyter Notebook",
+    "forks_count": 62,
+    "open_issues_count": 1
+  },
+  {
+    "id": 1500606331,
+    "name": "web-vuln-skills",
+    "owner": {
+      "id": 191047826,
+      "url": "https://api.github.com/users/DsokeyyV",
+      "html_url": "https://github.com/DsokeyyV",
+      "avatar_url": "https://avatars.githubusercontent.com/u/191047826?v=4"
+    },
+    "html_url": "https://github.com/DsokeyyV/web-vuln-skills",
+    "description": "Complete web exploitation reference: 21 vulnerability classes, exploit chains, WAF/filter bypass, payloads, checklists, and AI-agent skill files - zero to advanced, for authorized testing only.",
+    "created_at": "2026-12-17T12:00:00Z",
+    "updated_at": "2026-12-19T16:38:31Z",
+    "pushed_at": "2026-12-17T12:17:18Z",
+    "git_url": "git://github.com/DsokeyyV/web-vuln-skills.git",
+    "homepage": null,
+    "size": 650,
+    "stargazers_count": 66,
+    "watchers_count": 66,
+    "language": "Shell",
+    "forks_count": 17,
+    "open_issues_count": 0
   }
 ]
