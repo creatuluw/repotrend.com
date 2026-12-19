@@ -97380,5 +97380,51 @@
     "language": "Shell",
     "forks_count": 1,
     "open_issues_count": 3
+  },
+  {
+    "id": 1472959361,
+    "name": "ui-moments",
+    "owner": {
+      "id": 316967716,
+      "url": "https://api.github.com/users/guanmo-ai",
+      "html_url": "https://github.com/guanmo-ai",
+      "avatar_url": "https://avatars.githubusercontent.com/u/316967716?v=4"
+    },
+    "html_url": "https://github.com/guanmo-ai/ui-moments",
+    "description": "A hands-on gallery of interactive UI and motion",
+    "created_at": "2026-11-26T09:44:40Z",
+    "updated_at": "2026-12-18T21:41:45Z",
+    "pushed_at": "2026-12-11T15:09:34Z",
+    "git_url": "git://github.com/guanmo-ai/ui-moments.git",
+    "homepage": "https://guanmo-ai.github.io/ui-moments/",
+    "size": 1287,
+    "stargazers_count": 719,
+    "watchers_count": 719,
+    "language": "JavaScript",
+    "forks_count": 73,
+    "open_issues_count": 7
+  },
+  {
+    "id": 1497819120,
+    "name": "cf-borrowed-exit",
+    "owner": {
+      "id": 184605110,
+      "url": "https://api.github.com/users/free-dam-man",
+      "html_url": "https://github.com/free-dam-man",
+      "avatar_url": "https://avatars.githubusercontent.com/u/184605110?v=4"
+    },
+    "html_url": "https://github.com/free-dam-man/cf-borrowed-exit",
+    "description": "Muse skill: deploy a Cloudflare Pages gateway with a screened landing pool — Hong Kong residential case included",
+    "created_at": "2026-12-15T13:23:29Z",
+    "updated_at": "2026-12-17T18:24:10Z",
+    "pushed_at": "2026-12-15T13:23:36Z",
+    "git_url": "git://github.com/free-dam-man/cf-borrowed-exit.git",
+    "homepage": null,
+    "size": 14,
+    "stargazers_count": 99,
+    "watchers_count": 99,
+    "language": "Shell",
+    "forks_count": 33,
+    "open_issues_count": 0
   }
 ]
