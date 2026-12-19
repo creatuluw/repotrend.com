@@ -97426,5 +97426,74 @@
     "language": "Shell",
     "forks_count": 33,
     "open_issues_count": 0
+  },
+  {
+    "id": 1500835946,
+    "name": "rattle",
+    "owner": {
+      "id": 76263028,
+      "url": "https://api.github.com/users/anthropics",
+      "html_url": "https://github.com/anthropics",
+      "avatar_url": "https://avatars.githubusercontent.com/u/76263028?v=4"
+    },
+    "html_url": "https://github.com/anthropics/rattle",
+    "description": null,
+    "created_at": "2026-12-17T15:10:54Z",
+    "updated_at": "2026-12-19T04:28:59Z",
+    "pushed_at": "2026-12-17T18:59:46Z",
+    "git_url": "git://github.com/anthropics/rattle.git",
+    "homepage": null,
+    "size": 151161,
+    "stargazers_count": 10956,
+    "watchers_count": 10956,
+    "language": "Rust",
+    "forks_count": 582,
+    "open_issues_count": 70
+  },
+  {
+    "id": 1482713329,
+    "name": "Kerosene",
+    "owner": {
+      "id": 196281844,
+      "url": "https://api.github.com/users/ACDevkit",
+      "html_url": "https://github.com/ACDevkit",
+      "avatar_url": "https://avatars.githubusercontent.com/u/196281844?v=4"
+    },
+    "html_url": "https://github.com/ACDevkit/Kerosene",
+    "description": "Free, open-source mod menu and trainer for GTA VI story mode, built on ViceHook",
+    "created_at": "2026-12-03T21:40:03Z",
+    "updated_at": "2026-12-18T21:41:42Z",
+    "pushed_at": "2026-12-18T19:39:13Z",
+    "git_url": "git://github.com/ACDevkit/Kerosene.git",
+    "homepage": "https://kerosene.gg",
+    "size": 27153,
+    "stargazers_count": 772,
+    "watchers_count": 772,
+    "language": "C++",
+    "forks_count": 95,
+    "open_issues_count": 128
+  },
+  {
+    "id": 1501456564,
+    "name": "starcitizen-sdk",
+    "owner": {
+      "id": 370535689,
+      "url": "https://api.github.com/users/cig-oss",
+      "html_url": "https://github.com/cig-oss",
+      "avatar_url": "https://avatars.githubusercontent.com/u/370535689?v=4"
+    },
+    "html_url": "https://github.com/cig-oss/starcitizen-sdk",
+    "description": "Star Citizen SDK",
+    "created_at": "2026-12-18T02:30:32Z",
+    "updated_at": "2026-12-19T03:20:48Z",
+    "pushed_at": "2026-12-18T16:13:19Z",
+    "git_url": "git://github.com/cig-oss/starcitizen-sdk.git",
+    "homepage": null,
+    "size": 454,
+    "stargazers_count": 66,
+    "watchers_count": 66,
+    "language": "Rust",
+    "forks_count": 10,
+    "open_issues_count": 9
   }
 ]
