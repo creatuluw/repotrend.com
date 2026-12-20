@@ -97656,5 +97656,51 @@
     "language": "Swift",
     "forks_count": 8,
     "open_issues_count": 0
+  },
+  {
+    "id": 1498974460,
+    "name": "AI-IAM",
+    "owner": {
+      "id": 369330504,
+      "url": "https://api.github.com/users/huizhi-ai",
+      "html_url": "https://github.com/huizhi-ai",
+      "avatar_url": "https://avatars.githubusercontent.com/u/369330504?v=4"
+    },
+    "html_url": "https://github.com/huizhi-ai/AI-IAM",
+    "description": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
+    "created_at": "2026-12-16T08:59:17Z",
+    "updated_at": "2026-12-19T20:33:03Z",
+    "pushed_at": "2026-12-17T09:27:18Z",
+    "git_url": "git://github.com/huizhi-ai/AI-IAM.git",
+    "homepage": null,
+    "size": 2250,
+    "stargazers_count": 821,
+    "watchers_count": 821,
+    "language": "Java",
+    "forks_count": 38,
+    "open_issues_count": 13
+  },
+  {
+    "id": 1498862618,
+    "name": "bct-compliance",
+    "owner": {
+      "id": 211990549,
+      "url": "https://api.github.com/users/phannho1232",
+      "html_url": "https://github.com/phannho1232",
+      "avatar_url": "https://avatars.githubusercontent.com/u/211990549?v=4"
+    },
+    "html_url": "https://github.com/phannho1232/bct-compliance",
+    "description": "Skill AI chuẩn hóa website TMĐT Việt Nam theo NĐ 248/2026: 8 trang chính sách theo cổng online.gov.vn, footer pháp nhân, xuất PDF hồ sơ, xác minh web thật",
+    "created_at": "2026-12-16T07:11:40Z",
+    "updated_at": "2026-12-19T02:24:22Z",
+    "pushed_at": "2026-12-16T07:12:04Z",
+    "git_url": "git://github.com/phannho1232/bct-compliance.git",
+    "homepage": null,
+    "size": 90,
+    "stargazers_count": 80,
+    "watchers_count": 80,
+    "language": "JavaScript",
+    "forks_count": 62,
+    "open_issues_count": 1
   }
 ]
