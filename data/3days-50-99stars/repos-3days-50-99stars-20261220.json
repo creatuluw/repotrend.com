@@ -1,5 +1,51 @@
 [
   {
+    "id": 1500015537,
+    "name": "antigravity-byok",
+    "owner": {
+      "id": 103470491,
+      "url": "https://api.github.com/users/pddamq",
+      "html_url": "https://github.com/pddamq",
+      "avatar_url": "https://avatars.githubusercontent.com/u/103470491?v=4"
+    },
+    "html_url": "https://github.com/pddamq/antigravity-byok",
+    "description": "安眠曲 · Antigravity IDE 自定义模型控制台与流式对话插件",
+    "created_at": "2026-12-17T01:37:38Z",
+    "updated_at": "2026-12-20T21:13:47Z",
+    "pushed_at": "2026-12-17T05:52:24Z",
+    "git_url": "git://github.com/pddamq/antigravity-byok.git",
+    "homepage": null,
+    "size": 955,
+    "stargazers_count": 98,
+    "watchers_count": 98,
+    "language": "JavaScript",
+    "forks_count": 0,
+    "open_issues_count": 0
+  },
+  {
+    "id": 1501798960,
+    "name": "FlipTrack",
+    "owner": {
+      "id": 322045609,
+      "url": "https://api.github.com/users/griffotron",
+      "html_url": "https://github.com/griffotron",
+      "avatar_url": "https://avatars.githubusercontent.com/u/322045609?v=4"
+    },
+    "html_url": "https://github.com/griffotron/FlipTrack",
+    "description": null,
+    "created_at": "2026-12-18T09:10:06Z",
+    "updated_at": "2026-12-20T20:35:38Z",
+    "pushed_at": "2026-12-18T10:02:35Z",
+    "git_url": "git://github.com/griffotron/FlipTrack.git",
+    "homepage": null,
+    "size": 28520,
+    "stargazers_count": 98,
+    "watchers_count": 98,
+    "language": "C",
+    "forks_count": 18,
+    "open_issues_count": 1
+  },
+  {
     "id": 1500096522,
     "name": "project-blueprint",
     "owner": {
@@ -23,49 +69,72 @@
     "open_issues_count": 1
   },
   {
-    "id": 1502041073,
-    "name": "supergif",
+    "id": 1503826799,
+    "name": "poseidons-kiss",
     "owner": {
-      "id": 167483,
-      "url": "https://api.github.com/users/jordanful",
-      "html_url": "https://github.com/jordanful",
-      "avatar_url": "https://avatars.githubusercontent.com/u/167483?v=4"
+      "id": 337873422,
+      "url": "https://api.github.com/users/noclipepe",
+      "html_url": "https://github.com/noclipepe",
+      "avatar_url": "https://avatars.githubusercontent.com/u/337873422?v=4"
     },
-    "html_url": "https://github.com/jordanful/supergif",
-    "description": "A GIF encoder written in Rust. 26–32% smaller files at comparable image quality, using the same GIF89a format since 1989.",
-    "created_at": "2026-12-18T13:02:09Z",
-    "updated_at": "2026-12-20T17:00:02Z",
-    "pushed_at": "2026-12-20T11:34:51Z",
-    "git_url": "git://github.com/jordanful/supergif.git",
-    "homepage": "",
-    "size": 21821,
+    "html_url": "https://github.com/noclipepe/poseidons-kiss",
+    "description": "A numerical study of toilet splashback. 54 bowls, 40 toilet paper layouts, 2,568 simulated drops, one eggplant.",
+    "created_at": "2026-12-20T00:21:45Z",
+    "updated_at": "2026-12-20T20:28:25Z",
+    "pushed_at": "2026-12-20T18:08:09Z",
+    "git_url": "git://github.com/noclipepe/poseidons-kiss.git",
+    "homepage": null,
+    "size": 27548,
     "stargazers_count": 98,
     "watchers_count": 98,
-    "language": "HTML",
-    "forks_count": 1,
-    "open_issues_count": 1
+    "language": "Python",
+    "forks_count": 8,
+    "open_issues_count": 5
   },
   {
-    "id": 1502439867,
-    "name": "RobRun-Hack-Menu",
+    "id": 1501562064,
+    "name": "kimodo-qwen-adapter",
     "owner": {
-      "id": 335824385,
-      "url": "https://api.github.com/users/ConsciousnessLord",
-      "html_url": "https://github.com/ConsciousnessLord",
-      "avatar_url": "https://avatars.githubusercontent.com/u/335824385?v=4"
+      "id": 22624761,
+      "url": "https://api.github.com/users/ubaada",
+      "html_url": "https://github.com/ubaada",
+      "avatar_url": "https://avatars.githubusercontent.com/u/22624761?v=4"
     },
-    "html_url": "https://github.com/ConsciousnessLord/RobRun-Hack-Menu",
-    "description": "esp, aimbot, speedhack and other",
-    "created_at": "2026-12-18T18:55:01Z",
-    "updated_at": "2026-12-20T13:35:04Z",
-    "pushed_at": "2026-12-18T18:58:31Z",
-    "git_url": "git://github.com/ConsciousnessLord/RobRun-Hack-Menu.git",
+    "html_url": "https://github.com/ubaada/kimodo-qwen-adapter",
+    "description": "An adapter for Qwen 0.6b to use it with Nvidia's kimodo model to generate animations for 3d humanoid figures. Replaces the unnecessarily large llama 8b model. Script for inference and retargeting.",
+    "created_at": "2026-12-18T04:51:48Z",
+    "updated_at": "2026-12-20T21:11:19Z",
+    "pushed_at": "2026-12-18T15:37:42Z",
+    "git_url": "git://github.com/ubaada/kimodo-qwen-adapter.git",
+    "homepage": "",
+    "size": 336,
+    "stargazers_count": 97,
+    "watchers_count": 97,
+    "language": "Python",
+    "forks_count": 9,
+    "open_issues_count": 0
+  },
+  {
+    "id": 1501955918,
+    "name": "StarWind-V2V-Converter",
+    "owner": {
+      "id": 339961801,
+      "url": "https://api.github.com/users/nyomisellers",
+      "html_url": "https://github.com/nyomisellers",
+      "avatar_url": "https://avatars.githubusercontent.com/u/339961801?v=4"
+    },
+    "html_url": "https://github.com/nyomisellers/StarWind-V2V-Converter",
+    "description": "Unofficial Windows helper utility and PowerShell scripts to automate StarWind V2V Converter workflows, batch VM disk conversions (VMDK, VHDX, QCOW2), and P2V migrations.",
+    "created_at": "2026-12-18T11:41:37Z",
+    "updated_at": "2026-12-20T21:06:52Z",
+    "pushed_at": "2026-12-18T11:46:36Z",
+    "git_url": "git://github.com/nyomisellers/StarWind-V2V-Converter.git",
     "homepage": null,
-    "size": 3,
-    "stargazers_count": 98,
-    "watchers_count": 98,
+    "size": 224,
+    "stargazers_count": 97,
+    "watchers_count": 97,
     "language": null,
-    "forks_count": 49,
+    "forks_count": 0,
     "open_issues_count": 0
   },
   {
@@ -81,84 +150,15 @@
     "description": "Swiper JS Carousel Builder is a visual slider and carousel editor powered by Swiper.js that lets users design responsive slideshows, configure transition effects, and export clean code for web frameworks. Front-end developers, designers, and store builders use it to create interactive carousels quickly without hand-coding every parameter.",
     "created_at": "2026-12-17T21:35:46Z",
     "updated_at": "2026-12-20T14:56:34Z",
-    "pushed_at": "2026-12-20T16:50:14Z",
+    "pushed_at": "2026-12-20T20:46:21Z",
     "git_url": "git://github.com/Brookurtouch/swiper-js-carousel-builder.git",
     "homepage": null,
-    "size": 431,
+    "size": 434,
     "stargazers_count": 97,
     "watchers_count": 97,
     "language": "Rust",
     "forks_count": 0,
     "open_issues_count": 0
-  },
-  {
-    "id": 1500015537,
-    "name": "antigravity-byok",
-    "owner": {
-      "id": 103470491,
-      "url": "https://api.github.com/users/pddamq",
-      "html_url": "https://github.com/pddamq",
-      "avatar_url": "https://avatars.githubusercontent.com/u/103470491?v=4"
-    },
-    "html_url": "https://github.com/pddamq/antigravity-byok",
-    "description": "安眠曲 · Antigravity IDE 自定义模型控制台与流式对话插件",
-    "created_at": "2026-12-17T01:37:38Z",
-    "updated_at": "2026-12-20T07:34:11Z",
-    "pushed_at": "2026-12-17T05:52:24Z",
-    "git_url": "git://github.com/pddamq/antigravity-byok.git",
-    "homepage": null,
-    "size": 955,
-    "stargazers_count": 96,
-    "watchers_count": 96,
-    "language": "JavaScript",
-    "forks_count": 0,
-    "open_issues_count": 0
-  },
-  {
-    "id": 1502519581,
-    "name": "ZeroKit",
-    "owner": {
-      "id": 1417019,
-      "url": "https://api.github.com/users/OskarGroth",
-      "html_url": "https://github.com/OskarGroth",
-      "avatar_url": "https://avatars.githubusercontent.com/u/1417019?v=4"
-    },
-    "html_url": "https://github.com/OskarGroth/ZeroKit",
-    "description": "An exploration of direct-to-Metal UI for Apple platforms in the agentic era.",
-    "created_at": "2026-12-18T20:22:18Z",
-    "updated_at": "2026-12-20T16:55:51Z",
-    "pushed_at": "2026-12-20T14:49:17Z",
-    "git_url": "git://github.com/OskarGroth/ZeroKit.git",
-    "homepage": "https://oskargroth.com/blog/zerokit-metal-ui",
-    "size": 15618,
-    "stargazers_count": 95,
-    "watchers_count": 95,
-    "language": "Swift",
-    "forks_count": 3,
-    "open_issues_count": 0
-  },
-  {
-    "id": 1501798960,
-    "name": "FlipTrack",
-    "owner": {
-      "id": 322045609,
-      "url": "https://api.github.com/users/griffotron",
-      "html_url": "https://github.com/griffotron",
-      "avatar_url": "https://avatars.githubusercontent.com/u/322045609?v=4"
-    },
-    "html_url": "https://github.com/griffotron/FlipTrack",
-    "description": null,
-    "created_at": "2026-12-18T09:10:06Z",
-    "updated_at": "2026-12-20T16:19:58Z",
-    "pushed_at": "2026-12-18T10:02:35Z",
-    "git_url": "git://github.com/griffotron/FlipTrack.git",
-    "homepage": null,
-    "size": 28520,
-    "stargazers_count": 95,
-    "watchers_count": 95,
-    "language": "C",
-    "forks_count": 18,
-    "open_issues_count": 1
   },
   {
     "id": 1502041392,
@@ -172,39 +172,39 @@
     "html_url": "https://github.com/oosexgang/xnu-uefi",
     "description": null,
     "created_at": "2026-12-18T13:02:30Z",
-    "updated_at": "2026-12-20T16:34:30Z",
+    "updated_at": "2026-12-20T18:30:19Z",
     "pushed_at": "2026-12-20T13:37:50Z",
     "git_url": "git://github.com/oosexgang/xnu-uefi.git",
     "homepage": null,
     "size": 2608,
-    "stargazers_count": 95,
-    "watchers_count": 95,
+    "stargazers_count": 96,
+    "watchers_count": 96,
     "language": "C",
     "forks_count": 11,
     "open_issues_count": 7
   },
   {
-    "id": 1501591849,
-    "name": "skydive-ios",
+    "id": 1503083367,
+    "name": "unwhats",
     "owner": {
-      "id": 110294740,
-      "url": "https://api.github.com/users/JuanQuenga",
-      "html_url": "https://github.com/JuanQuenga",
-      "avatar_url": "https://avatars.githubusercontent.com/u/110294740?v=4"
+      "id": 244273660,
+      "url": "https://api.github.com/users/IbraDecode",
+      "html_url": "https://github.com/IbraDecode",
+      "avatar_url": "https://avatars.githubusercontent.com/u/244273660?v=4"
     },
-    "html_url": "https://github.com/JuanQuenga/skydive-ios",
-    "description": "Skydive for iOS · Voice control for your iPhone, built with SwiftUI, Metal and WebRTC. Unofficial personal project.",
-    "created_at": "2026-12-18T05:29:40Z",
-    "updated_at": "2026-12-20T16:58:52Z",
-    "pushed_at": "2026-12-19T04:53:12Z",
-    "git_url": "git://github.com/JuanQuenga/skydive-ios.git",
+    "html_url": "https://github.com/IbraDecode/unwhats",
+    "description": "A Rust-native, self-hosted communication infrastructure platform with unified SDKs, messaging APIs, automation, AI integration, and enterprise-grade extensibility.",
+    "created_at": "2026-12-19T09:40:18Z",
+    "updated_at": "2026-12-20T17:27:27Z",
+    "pushed_at": "2026-12-20T21:14:08Z",
+    "git_url": "git://github.com/IbraDecode/unwhats.git",
     "homepage": null,
-    "size": 2237,
-    "stargazers_count": 94,
-    "watchers_count": 94,
-    "language": "Swift",
-    "forks_count": 27,
-    "open_issues_count": 4
+    "size": 12720,
+    "stargazers_count": 95,
+    "watchers_count": 95,
+    "language": "Rust",
+    "forks_count": 0,
+    "open_issues_count": 6
   },
   {
     "id": 1500180027,
@@ -264,15 +264,84 @@
     "html_url": "https://github.com/khangvicky/Ui_Nexus_Agent",
     "description": "Let Claude Code, Codex and Antigravity chats on one Windows PC message each other by chat title — delivered instantly, even mid-task. No mouse control, one-command install.",
     "created_at": "2026-12-18T08:48:51Z",
-    "updated_at": "2026-12-20T15:41:59Z",
+    "updated_at": "2026-12-20T17:15:34Z",
     "pushed_at": "2026-12-19T05:47:22Z",
     "git_url": "git://github.com/khangvicky/Ui_Nexus_Agent.git",
     "homepage": "",
     "size": 146928,
-    "stargazers_count": 89,
-    "watchers_count": 89,
+    "stargazers_count": 90,
+    "watchers_count": 90,
     "language": "JavaScript",
     "forks_count": 12,
+    "open_issues_count": 0
+  },
+  {
+    "id": 1502598388,
+    "name": "hearth-and-levy",
+    "owner": {
+      "id": 13449963,
+      "url": "https://api.github.com/users/SamG-Coder",
+      "html_url": "https://github.com/SamG-Coder",
+      "avatar_url": "https://avatars.githubusercontent.com/u/13449963?v=4"
+    },
+    "html_url": "https://github.com/SamG-Coder/hearth-and-levy",
+    "description": "Hearth & Levy is a native multiplayer RTS about growing a town, trading with neighbours and raising a watch from the people who live there. Built in C++ with Vulkan and TreeGen.",
+    "created_at": "2026-12-18T21:57:52Z",
+    "updated_at": "2026-12-20T20:49:46Z",
+    "pushed_at": "2026-12-20T01:44:08Z",
+    "git_url": "git://github.com/SamG-Coder/hearth-and-levy.git",
+    "homepage": null,
+    "size": 256548,
+    "stargazers_count": 90,
+    "watchers_count": 90,
+    "language": "C++",
+    "forks_count": 6,
+    "open_issues_count": 3
+  },
+  {
+    "id": 1501456564,
+    "name": "starcitizen-sdk",
+    "owner": {
+      "id": 370535689,
+      "url": "https://api.github.com/users/cig-oss",
+      "html_url": "https://github.com/cig-oss",
+      "avatar_url": "https://avatars.githubusercontent.com/u/370535689?v=4"
+    },
+    "html_url": "https://github.com/cig-oss/starcitizen-sdk",
+    "description": "Star Citizen SDK",
+    "created_at": "2026-12-18T02:30:32Z",
+    "updated_at": "2026-12-20T18:52:22Z",
+    "pushed_at": "2026-12-18T16:13:19Z",
+    "git_url": "git://github.com/cig-oss/starcitizen-sdk.git",
+    "homepage": null,
+    "size": 454,
+    "stargazers_count": 89,
+    "watchers_count": 89,
+    "language": "Rust",
+    "forks_count": 11,
+    "open_issues_count": 19
+  },
+  {
+    "id": 1503775433,
+    "name": "omp-persistent-mode",
+    "owner": {
+      "id": 83042094,
+      "url": "https://api.github.com/users/MiaAI-Lab",
+      "html_url": "https://github.com/MiaAI-Lab",
+      "avatar_url": "https://avatars.githubusercontent.com/u/83042094?v=4"
+    },
+    "html_url": "https://github.com/MiaAI-Lab/omp-persistent-mode",
+    "description": "Persistent mode plugin for Oh My Pi (OMP): multi-round execution with parallel read-only specialists, independent review, interruptible waits, and budget controls.",
+    "created_at": "2026-12-19T23:01:15Z",
+    "updated_at": "2026-12-20T20:39:36Z",
+    "pushed_at": "2026-12-20T15:28:42Z",
+    "git_url": "git://github.com/MiaAI-Lab/omp-persistent-mode.git",
+    "homepage": null,
+    "size": 54,
+    "stargazers_count": 88,
+    "watchers_count": 88,
+    "language": "TypeScript",
+    "forks_count": 11,
     "open_issues_count": 0
   },
   {
@@ -299,52 +368,6 @@
     "open_issues_count": 0
   },
   {
-    "id": 1501456564,
-    "name": "starcitizen-sdk",
-    "owner": {
-      "id": 370535689,
-      "url": "https://api.github.com/users/cig-oss",
-      "html_url": "https://github.com/cig-oss",
-      "avatar_url": "https://avatars.githubusercontent.com/u/370535689?v=4"
-    },
-    "html_url": "https://github.com/cig-oss/starcitizen-sdk",
-    "description": "Star Citizen SDK",
-    "created_at": "2026-12-18T02:30:32Z",
-    "updated_at": "2026-12-20T16:26:34Z",
-    "pushed_at": "2026-12-18T16:13:19Z",
-    "git_url": "git://github.com/cig-oss/starcitizen-sdk.git",
-    "homepage": null,
-    "size": 454,
-    "stargazers_count": 87,
-    "watchers_count": 87,
-    "language": "Rust",
-    "forks_count": 11,
-    "open_issues_count": 18
-  },
-  {
-    "id": 1503826799,
-    "name": "poseidons-kiss",
-    "owner": {
-      "id": 337873422,
-      "url": "https://api.github.com/users/noclipepe",
-      "html_url": "https://github.com/noclipepe",
-      "avatar_url": "https://avatars.githubusercontent.com/u/337873422?v=4"
-    },
-    "html_url": "https://github.com/noclipepe/poseidons-kiss",
-    "description": "Can toilet bowl geometry prevent splashback? An exploratory 2D fluid simulation across 54 bowl designs and 888 simulation runs.",
-    "created_at": "2026-12-20T00:21:45Z",
-    "updated_at": "2026-12-20T16:17:29Z",
-    "pushed_at": "2026-12-20T00:21:53Z",
-    "git_url": "git://github.com/noclipepe/poseidons-kiss.git",
-    "homepage": null,
-    "size": 12584,
-    "stargazers_count": 85,
-    "watchers_count": 85,
-    "language": "Python",
-    "forks_count": 8,
-    "open_issues_count": 5
-  },
-  {
     "id": 1500346262,
     "name": "dots.scribe",
     "owner": {
@@ -368,6 +391,29 @@
     "open_issues_count": 2
   },
   {
+    "id": 1502196768,
+    "name": "ruido",
+    "owner": {
+      "id": 113212503,
+      "url": "https://api.github.com/users/AnaArsonist",
+      "html_url": "https://github.com/AnaArsonist",
+      "avatar_url": "https://avatars.githubusercontent.com/u/113212503?v=4"
+    },
+    "html_url": "https://github.com/AnaArsonist/ruido",
+    "description": "A signature sound for every site.",
+    "created_at": "2026-12-18T15:11:09Z",
+    "updated_at": "2026-12-20T17:13:27Z",
+    "pushed_at": "2026-12-19T15:35:55Z",
+    "git_url": "git://github.com/AnaArsonist/ruido.git",
+    "homepage": "https://ruido.ana.sh",
+    "size": 502,
+    "stargazers_count": 85,
+    "watchers_count": 85,
+    "language": "TypeScript",
+    "forks_count": 1,
+    "open_issues_count": 2
+  },
+  {
     "id": 1502414609,
     "name": "google-kickstart-practice-tool",
     "owner": {
@@ -380,10 +426,10 @@
     "description": "Google Kickstart Practice Tool is an algorithmic coding platform that provides archived Google Kick Start problems, automated test-case evaluation, and instant verdict feedback. Competitive programmers and students use it to practice data structures, sharpen problem-solving speed, and prepare for technical coding interviews.",
     "created_at": "2026-12-18T18:28:59Z",
     "updated_at": "2026-12-20T04:24:33Z",
-    "pushed_at": "2026-12-20T16:49:49Z",
+    "pushed_at": "2026-12-20T20:47:08Z",
     "git_url": "git://github.com/DeciCloudMatch/google-kickstart-practice-tool.git",
     "homepage": null,
-    "size": 443,
+    "size": 445,
     "stargazers_count": 84,
     "watchers_count": 84,
     "language": "Rust",
@@ -391,27 +437,27 @@
     "open_issues_count": 0
   },
   {
-    "id": 1502196768,
-    "name": "ruido",
+    "id": 1501201737,
+    "name": "iso-native",
     "owner": {
-      "id": 113212503,
-      "url": "https://api.github.com/users/AnaArsonist",
-      "html_url": "https://github.com/AnaArsonist",
-      "avatar_url": "https://avatars.githubusercontent.com/u/113212503?v=4"
+      "id": 13449963,
+      "url": "https://api.github.com/users/SamG-Coder",
+      "html_url": "https://github.com/SamG-Coder",
+      "avatar_url": "https://avatars.githubusercontent.com/u/13449963?v=4"
     },
-    "html_url": "https://github.com/AnaArsonist/ruido",
-    "description": "A signature sound for every site.",
-    "created_at": "2026-12-18T15:11:09Z",
-    "updated_at": "2026-12-20T16:41:18Z",
-    "pushed_at": "2026-12-19T15:35:55Z",
-    "git_url": "git://github.com/AnaArsonist/ruido.git",
-    "homepage": "https://ruido.ana.sh",
-    "size": 502,
+    "html_url": "https://github.com/SamG-Coder/iso-native",
+    "description": "Realistic isometric worlds, path traced in real time: a native engine on raw Vulkan behind one C header, and the game on top of it",
+    "created_at": "2026-12-17T20:43:39Z",
+    "updated_at": "2026-12-20T20:11:58Z",
+    "pushed_at": "2026-12-17T20:45:13Z",
+    "git_url": "git://github.com/SamG-Coder/iso-native.git",
+    "homepage": null,
+    "size": 6308,
     "stargazers_count": 84,
     "watchers_count": 84,
-    "language": "TypeScript",
-    "forks_count": 1,
-    "open_issues_count": 2
+    "language": "C++",
+    "forks_count": 9,
+    "open_issues_count": 0
   },
   {
     "id": 1504461273,
@@ -449,10 +495,10 @@
     "description": "Quake 4 Enhanced Engine is an open-source source port built on a modernized id Tech 4 codebase that adds Vulkan and OpenGL renderers, widescreen support, and high-refresh compatibility for Quake 4. Retro gamers and modders use it to run the shooter natively on modern operating systems and handhelds with upgraded visuals.",
     "created_at": "2026-12-17T19:47:13Z",
     "updated_at": "2026-12-20T03:19:58Z",
-    "pushed_at": "2026-12-20T16:45:55Z",
+    "pushed_at": "2026-12-20T20:35:28Z",
     "git_url": "git://github.com/PolygonBearRuminate/quake-4-enhanced-engine.git",
     "homepage": null,
-    "size": 350,
+    "size": 353,
     "stargazers_count": 83,
     "watchers_count": 83,
     "language": "Rust",
@@ -481,6 +527,29 @@
     "language": "C",
     "forks_count": 19,
     "open_issues_count": 0
+  },
+  {
+    "id": 1502755823,
+    "name": "Enter-the-Matrix-Remastered",
+    "owner": {
+      "id": 278203372,
+      "url": "https://api.github.com/users/TheRealAfsan",
+      "html_url": "https://github.com/TheRealAfsan",
+      "avatar_url": "https://avatars.githubusercontent.com/u/278203372?v=4"
+    },
+    "html_url": "https://github.com/TheRealAfsan/Enter-the-Matrix-Remastered",
+    "description": "Native PC port of Enter the Matrix (original Xbox): ultrawide, frame generation, free camera, HD textures, DualSense support. Bring your own game.",
+    "created_at": "2026-12-19T01:57:16Z",
+    "updated_at": "2026-12-20T20:57:01Z",
+    "pushed_at": "2026-12-19T11:39:44Z",
+    "git_url": "git://github.com/TheRealAfsan/Enter-the-Matrix-Remastered.git",
+    "homepage": null,
+    "size": 3989,
+    "stargazers_count": 83,
+    "watchers_count": 83,
+    "language": "C++",
+    "forks_count": 3,
+    "open_issues_count": 12
   },
   {
     "id": 1501819864,
@@ -529,26 +598,26 @@
     "open_issues_count": 0
   },
   {
-    "id": 1501962449,
-    "name": "BackupChain-Tools",
+    "id": 1504142160,
+    "name": "Algeria-Cities",
     "owner": {
-      "id": 339961801,
-      "url": "https://api.github.com/users/nyomisellers",
-      "html_url": "https://github.com/nyomisellers",
-      "avatar_url": "https://avatars.githubusercontent.com/u/339961801?v=4"
+      "id": 50163811,
+      "url": "https://api.github.com/users/alaeddine3006",
+      "html_url": "https://github.com/alaeddine3006",
+      "avatar_url": "https://avatars.githubusercontent.com/u/50163811?v=4"
     },
-    "html_url": "https://github.com/nyomisellers/BackupChain-Tools",
-    "description": "Unofficial Windows helper utility and PowerShell scripts to automate BackupChain tasks, Hyper-V/VM backup pre-checks, log monitoring, and retention cleanup.",
-    "created_at": "2026-12-18T11:48:04Z",
-    "updated_at": "2026-12-20T16:55:30Z",
-    "pushed_at": "2026-12-18T11:52:45Z",
-    "git_url": "git://github.com/nyomisellers/BackupChain-Tools.git",
+    "html_url": "https://github.com/alaeddine3006/Algeria-Cities",
+    "description": null,
+    "created_at": "2026-12-20T08:31:48Z",
+    "updated_at": "2026-12-20T20:44:55Z",
+    "pushed_at": "2026-12-20T09:10:31Z",
+    "git_url": "git://github.com/alaeddine3006/Algeria-Cities.git",
     "homepage": null,
-    "size": 224,
-    "stargazers_count": 81,
-    "watchers_count": 81,
-    "language": null,
-    "forks_count": 0,
+    "size": 235,
+    "stargazers_count": 82,
+    "watchers_count": 82,
+    "language": "PLpgSQL",
+    "forks_count": 7,
     "open_issues_count": 0
   },
   {
@@ -598,52 +667,6 @@
     "open_issues_count": 1
   },
   {
-    "id": 1501201737,
-    "name": "iso-native",
-    "owner": {
-      "id": 13449963,
-      "url": "https://api.github.com/users/SamG-Coder",
-      "html_url": "https://github.com/SamG-Coder",
-      "avatar_url": "https://avatars.githubusercontent.com/u/13449963?v=4"
-    },
-    "html_url": "https://github.com/SamG-Coder/iso-native",
-    "description": "Realistic isometric worlds, path traced in real time: a native engine on raw Vulkan behind one C header, and the game on top of it",
-    "created_at": "2026-12-17T20:43:39Z",
-    "updated_at": "2026-12-20T16:23:20Z",
-    "pushed_at": "2026-12-17T20:45:13Z",
-    "git_url": "git://github.com/SamG-Coder/iso-native.git",
-    "homepage": null,
-    "size": 6308,
-    "stargazers_count": 80,
-    "watchers_count": 80,
-    "language": "C++",
-    "forks_count": 8,
-    "open_issues_count": 0
-  },
-  {
-    "id": 1502755823,
-    "name": "Enter-the-Matrix-Remastered",
-    "owner": {
-      "id": 278203372,
-      "url": "https://api.github.com/users/TheRealAfsan",
-      "html_url": "https://github.com/TheRealAfsan",
-      "avatar_url": "https://avatars.githubusercontent.com/u/278203372?v=4"
-    },
-    "html_url": "https://github.com/TheRealAfsan/Enter-the-Matrix-Remastered",
-    "description": "Native PC port of Enter the Matrix (original Xbox): ultrawide, frame generation, free camera, HD textures, DualSense support. Bring your own game.",
-    "created_at": "2026-12-19T01:57:16Z",
-    "updated_at": "2026-12-20T15:03:35Z",
-    "pushed_at": "2026-12-19T11:39:44Z",
-    "git_url": "git://github.com/TheRealAfsan/Enter-the-Matrix-Remastered.git",
-    "homepage": null,
-    "size": 3989,
-    "stargazers_count": 80,
-    "watchers_count": 80,
-    "language": "C++",
-    "forks_count": 3,
-    "open_issues_count": 10
-  },
-  {
     "id": 1501907197,
     "name": "Engramer",
     "owner": {
@@ -656,38 +679,38 @@
     "description": null,
     "created_at": "2026-12-18T10:53:53Z",
     "updated_at": "2026-12-20T10:28:36Z",
-    "pushed_at": "2026-12-18T23:24:35Z",
+    "pushed_at": "2026-12-20T20:05:38Z",
     "git_url": "git://github.com/Summer110622/Engramer.git",
     "homepage": null,
-    "size": 1611,
+    "size": 1617,
     "stargazers_count": 80,
     "watchers_count": 80,
     "language": "Python",
     "forks_count": 10,
-    "open_issues_count": 16
+    "open_issues_count": 14
   },
   {
-    "id": 1502598388,
-    "name": "hearth-and-levy",
+    "id": 1503929857,
+    "name": "box-adb",
     "owner": {
-      "id": 13449963,
-      "url": "https://api.github.com/users/SamG-Coder",
-      "html_url": "https://github.com/SamG-Coder",
-      "avatar_url": "https://avatars.githubusercontent.com/u/13449963?v=4"
+      "id": 274489163,
+      "url": "https://api.github.com/users/bizbox-asia",
+      "html_url": "https://github.com/bizbox-asia",
+      "avatar_url": "https://avatars.githubusercontent.com/u/274489163?v=4"
     },
-    "html_url": "https://github.com/SamG-Coder/hearth-and-levy",
-    "description": "Hearth & Levy is a native multiplayer RTS about growing a town, trading with neighbours and raising a watch from the people who live there. Built in C++ with Vulkan and TreeGen.",
-    "created_at": "2026-12-18T21:57:52Z",
-    "updated_at": "2026-12-20T16:50:19Z",
-    "pushed_at": "2026-12-20T01:44:08Z",
-    "git_url": "git://github.com/SamG-Coder/hearth-and-levy.git",
-    "homepage": null,
-    "size": 256548,
-    "stargazers_count": 80,
-    "watchers_count": 80,
-    "language": "C++",
-    "forks_count": 6,
-    "open_issues_count": 3
+    "html_url": "https://github.com/bizbox-asia/box-adb",
+    "description": "ADB rewritten in Rust: Up to 823× Faster. Warm sessions, structured UI tree, direct UTF-8 input, fast screenshots, file transfer, logcat, Wi-Fi pairing, and 30 MCP tools for AI agents. Works with your existing ADB server.",
+    "created_at": "2026-12-20T03:15:28Z",
+    "updated_at": "2026-12-20T19:46:22Z",
+    "pushed_at": "2026-12-20T21:09:26Z",
+    "git_url": "git://github.com/bizbox-asia/box-adb.git",
+    "homepage": "",
+    "size": 33439,
+    "stargazers_count": 79,
+    "watchers_count": 79,
+    "language": "Shell",
+    "forks_count": 24,
+    "open_issues_count": 0
   },
   {
     "id": 1501213338,
@@ -702,10 +725,10 @@
     "description": "Gaming Ping Reducer is a network optimization utility that lowers latency, stabilizes packet routing, and minimizes jitter for online multiplayer games. Competitive gamers and streamers use it to achieve smoother gameplay, prevent disconnects, and maintain stable connections to game servers.",
     "created_at": "2026-12-17T20:56:12Z",
     "updated_at": "2026-12-19T04:15:44Z",
-    "pushed_at": "2026-12-20T16:47:23Z",
+    "pushed_at": "2026-12-20T20:43:52Z",
     "git_url": "git://github.com/Crushtiesteem/gaming-ping-reducer.git",
     "homepage": null,
-    "size": 810,
+    "size": 812,
     "stargazers_count": 78,
     "watchers_count": 78,
     "language": "JavaScript",
@@ -713,26 +736,26 @@
     "open_issues_count": 0
   },
   {
-    "id": 1500844223,
-    "name": "macOS27RunningInBackground",
+    "id": 1501117136,
+    "name": "echo-reborn-jig",
     "owner": {
-      "id": 67184,
-      "url": "https://api.github.com/users/insidegui",
-      "html_url": "https://github.com/insidegui",
-      "avatar_url": "https://avatars.githubusercontent.com/u/67184?v=4"
+      "id": 370439554,
+      "url": "https://api.github.com/users/elektrik-art",
+      "html_url": "https://github.com/elektrik-art",
+      "avatar_url": "https://avatars.githubusercontent.com/u/370439554?v=4"
     },
-    "html_url": "https://github.com/insidegui/macOS27RunningInBackground",
-    "description": "Why the Dock says “Running in Background” after Quit",
-    "created_at": "2026-12-17T15:17:30Z",
-    "updated_at": "2026-12-19T22:42:01Z",
-    "pushed_at": "2026-12-17T15:17:39Z",
-    "git_url": "git://github.com/insidegui/macOS27RunningInBackground.git",
+    "html_url": "https://github.com/elektrik-art/echo-reborn-jig",
+    "description": "3D-printable solderless USB pogo pin jig for Amazon Echo Dot 5th generation.",
+    "created_at": "2026-12-17T19:16:14Z",
+    "updated_at": "2026-12-20T21:05:33Z",
+    "pushed_at": "2026-12-17T19:30:22Z",
+    "git_url": "git://github.com/elektrik-art/echo-reborn-jig.git",
     "homepage": null,
-    "size": 89,
+    "size": 4353,
     "stargazers_count": 78,
     "watchers_count": 78,
-    "language": "Python",
-    "forks_count": 3,
+    "language": null,
+    "forks_count": 9,
     "open_issues_count": 0
   },
   {
@@ -782,6 +805,52 @@
     "open_issues_count": 0
   },
   {
+    "id": 1500844223,
+    "name": "macOS27RunningInBackground",
+    "owner": {
+      "id": 67184,
+      "url": "https://api.github.com/users/insidegui",
+      "html_url": "https://github.com/insidegui",
+      "avatar_url": "https://avatars.githubusercontent.com/u/67184?v=4"
+    },
+    "html_url": "https://github.com/insidegui/macOS27RunningInBackground",
+    "description": "Why the Dock says “Running in Background” after Quit",
+    "created_at": "2026-12-17T15:17:30Z",
+    "updated_at": "2026-12-20T19:31:10Z",
+    "pushed_at": "2026-12-17T15:17:39Z",
+    "git_url": "git://github.com/insidegui/macOS27RunningInBackground.git",
+    "homepage": null,
+    "size": 89,
+    "stargazers_count": 77,
+    "watchers_count": 77,
+    "language": "Python",
+    "forks_count": 3,
+    "open_issues_count": 0
+  },
+  {
+    "id": 1501599646,
+    "name": "hover",
+    "owner": {
+      "id": 146951247,
+      "url": "https://api.github.com/users/promptadvisers",
+      "html_url": "https://github.com/promptadvisers",
+      "avatar_url": "https://avatars.githubusercontent.com/u/146951247?v=4"
+    },
+    "html_url": "https://github.com/promptadvisers/hover",
+    "description": "Hover: floating voice and desktop controller for macOS and Windows with a native Rust safety gate",
+    "created_at": "2026-12-18T05:39:24Z",
+    "updated_at": "2026-12-20T20:19:40Z",
+    "pushed_at": "2026-12-20T21:00:37Z",
+    "git_url": "git://github.com/promptadvisers/hover.git",
+    "homepage": null,
+    "size": 5755,
+    "stargazers_count": 77,
+    "watchers_count": 77,
+    "language": "Rust",
+    "forks_count": 30,
+    "open_issues_count": 4
+  },
+  {
     "id": 1503487123,
     "name": "Paper-Wallet-Generator",
     "owner": {
@@ -803,6 +872,29 @@
     "language": "JavaScript",
     "forks_count": 52,
     "open_issues_count": 0
+  },
+  {
+    "id": 1500710536,
+    "name": "DeepSeek-V4.1-Flash-1214-One-DGX-Spark",
+    "owner": {
+      "id": 83042094,
+      "url": "https://api.github.com/users/MiaAI-Lab",
+      "html_url": "https://github.com/MiaAI-Lab",
+      "avatar_url": "https://avatars.githubusercontent.com/u/83042094?v=4"
+    },
+    "html_url": "https://github.com/MiaAI-Lab/DeepSeek-V4.1-Flash-1214-One-DGX-Spark",
+    "description": "DeepSeek-V4.1-Flash-1214 EXL3 on One DGX Spark",
+    "created_at": "2026-12-17T13:30:47Z",
+    "updated_at": "2026-12-20T20:42:24Z",
+    "pushed_at": "2026-12-17T15:42:00Z",
+    "git_url": "git://github.com/MiaAI-Lab/DeepSeek-V4.1-Flash-1214-One-DGX-Spark.git",
+    "homepage": "https://mia-ai.net",
+    "size": 2430,
+    "stargazers_count": 75,
+    "watchers_count": 75,
+    "language": "Python",
+    "forks_count": 11,
+    "open_issues_count": 12
   },
   {
     "id": 1501126388,
@@ -897,49 +989,49 @@
     "open_issues_count": 0
   },
   {
-    "id": 1500710536,
-    "name": "DeepSeek-V4.1-Flash-1214-One-DGX-Spark",
+    "id": 1504665761,
+    "name": "CS2-External",
     "owner": {
-      "id": 83042094,
-      "url": "https://api.github.com/users/MiaAI-Lab",
-      "html_url": "https://github.com/MiaAI-Lab",
-      "avatar_url": "https://avatars.githubusercontent.com/u/83042094?v=4"
+      "id": 195756875,
+      "url": "https://api.github.com/users/anywhens",
+      "html_url": "https://github.com/anywhens",
+      "avatar_url": "https://avatars.githubusercontent.com/u/195756875?v=4"
     },
-    "html_url": "https://github.com/MiaAI-Lab/DeepSeek-V4.1-Flash-1214-One-DGX-Spark",
-    "description": "DeepSeek-V4.1-Flash-1214 EXL3 on One DGX Spark",
-    "created_at": "2026-12-17T13:30:47Z",
-    "updated_at": "2026-12-20T15:11:26Z",
-    "pushed_at": "2026-12-17T15:42:00Z",
-    "git_url": "git://github.com/MiaAI-Lab/DeepSeek-V4.1-Flash-1214-One-DGX-Spark.git",
-    "homepage": "https://mia-ai.net",
-    "size": 2430,
-    "stargazers_count": 72,
-    "watchers_count": 72,
-    "language": "Python",
-    "forks_count": 11,
-    "open_issues_count": 12
+    "html_url": "https://github.com/anywhens/CS2-External",
+    "description": "CS2 Cheat 2026 — Aimbot, ESP, Bhop, Autostrafe, Stream Proof (OBS & Discord), Skin Changer. Working 20 December 2026.",
+    "created_at": "2026-12-20T17:53:03Z",
+    "updated_at": "2026-12-20T20:59:05Z",
+    "pushed_at": "2026-12-20T20:59:06Z",
+    "git_url": "git://github.com/anywhens/CS2-External.git",
+    "homepage": null,
+    "size": 4,
+    "stargazers_count": 74,
+    "watchers_count": 74,
+    "language": null,
+    "forks_count": 0,
+    "open_issues_count": 0
   },
   {
-    "id": 1503584063,
-    "name": "Claude-Code-73-agents",
+    "id": 1501979417,
+    "name": "Cash-Article-2-Video",
     "owner": {
-      "id": 335821674,
-      "url": "https://api.github.com/users/outsidejaguarhope",
-      "html_url": "https://github.com/outsidejaguarhope",
-      "avatar_url": "https://avatars.githubusercontent.com/u/335821674?v=4"
+      "id": 301806907,
+      "url": "https://api.github.com/users/bmz404",
+      "html_url": "https://github.com/bmz404",
+      "avatar_url": "https://avatars.githubusercontent.com/u/301806907?v=4"
     },
-    "html_url": "https://github.com/outsidejaguarhope/Claude-Code-73-agents",
-    "description": "73 specialized Claude Code agents that work like a full dev team — PM, architects, frontend/backend, QA, DevOps — with cross-review so one agent fixes another's mistakes. Free, for websites, apps, APIs and bots",
-    "created_at": "2026-12-19T18:44:19Z",
-    "updated_at": "2026-12-20T12:18:41Z",
-    "pushed_at": "2026-12-19T19:03:44Z",
-    "git_url": "git://github.com/outsidejaguarhope/Claude-Code-73-agents.git",
+    "html_url": "https://github.com/bmz404/Cash-Article-2-Video",
+    "description": "An open-source agent skill that turns articles into narrated tutorials with motion graphics, 15- or 20-second previews, and separate audio tracks.",
+    "created_at": "2026-12-18T12:04:18Z",
+    "updated_at": "2026-12-20T19:09:27Z",
+    "pushed_at": "2026-12-18T12:08:36Z",
+    "git_url": "git://github.com/bmz404/Cash-Article-2-Video.git",
     "homepage": null,
-    "size": 22,
+    "size": 4715,
     "stargazers_count": 72,
     "watchers_count": 72,
-    "language": null,
-    "forks_count": 26,
+    "language": "JavaScript",
+    "forks_count": 22,
     "open_issues_count": 0
   },
   {
@@ -963,29 +1055,6 @@
     "watchers_count": 72,
     "language": "JavaScript",
     "forks_count": 67,
-    "open_issues_count": 0
-  },
-  {
-    "id": 1503929857,
-    "name": "box-adb",
-    "owner": {
-      "id": 274489163,
-      "url": "https://api.github.com/users/bizbox-asia",
-      "html_url": "https://github.com/bizbox-asia",
-      "avatar_url": "https://avatars.githubusercontent.com/u/274489163?v=4"
-    },
-    "html_url": "https://github.com/bizbox-asia/box-adb",
-    "description": "ADB rewritten in Rust: up to 483× faster. Warm sessions, structured UI tree, direct UTF-8 input, fast screenshots, file transfer, logcat, Wi-Fi pairing, and 30 MCP tools for AI agents. Works with your existing ADB server.",
-    "created_at": "2026-12-20T03:15:28Z",
-    "updated_at": "2026-12-20T16:42:52Z",
-    "pushed_at": "2026-12-20T15:06:55Z",
-    "git_url": "git://github.com/bizbox-asia/box-adb.git",
-    "homepage": "",
-    "size": 27360,
-    "stargazers_count": 72,
-    "watchers_count": 72,
-    "language": null,
-    "forks_count": 24,
     "open_issues_count": 0
   },
   {
@@ -1127,6 +1196,29 @@
     "open_issues_count": 0
   },
   {
+    "id": 1503584063,
+    "name": "Claude-Code-73-agents",
+    "owner": {
+      "id": 335821674,
+      "url": "https://api.github.com/users/outsidejaguarhope",
+      "html_url": "https://github.com/outsidejaguarhope",
+      "avatar_url": "https://avatars.githubusercontent.com/u/335821674?v=4"
+    },
+    "html_url": "https://github.com/outsidejaguarhope/Claude-Code-73-agents",
+    "description": "73 specialized Claude Code agents that work like a full dev team — PM, architects, frontend/backend, QA, DevOps — with cross-review so one agent fixes another's mistakes. Free, for websites, apps, APIs and bots",
+    "created_at": "2026-12-19T18:44:19Z",
+    "updated_at": "2026-12-20T20:52:39Z",
+    "pushed_at": "2026-12-19T19:03:44Z",
+    "git_url": "git://github.com/outsidejaguarhope/Claude-Code-73-agents.git",
+    "homepage": null,
+    "size": 22,
+    "stargazers_count": 71,
+    "watchers_count": 71,
+    "language": null,
+    "forks_count": 26,
+    "open_issues_count": 0
+  },
+  {
     "id": 1502263428,
     "name": "codice-fiscale-validator-python",
     "owner": {
@@ -1219,29 +1311,6 @@
     "open_issues_count": 0
   },
   {
-    "id": 1504142160,
-    "name": "Algeria-Cities",
-    "owner": {
-      "id": 50163811,
-      "url": "https://api.github.com/users/alaeddine3006",
-      "html_url": "https://github.com/alaeddine3006",
-      "avatar_url": "https://avatars.githubusercontent.com/u/50163811?v=4"
-    },
-    "html_url": "https://github.com/alaeddine3006/Algeria-Cities",
-    "description": null,
-    "created_at": "2026-12-20T08:31:48Z",
-    "updated_at": "2026-12-20T16:44:24Z",
-    "pushed_at": "2026-12-20T09:10:31Z",
-    "git_url": "git://github.com/alaeddine3006/Algeria-Cities.git",
-    "homepage": null,
-    "size": 235,
-    "stargazers_count": 71,
-    "watchers_count": 71,
-    "language": "PLpgSQL",
-    "forks_count": 6,
-    "open_issues_count": 0
-  },
-  {
     "id": 1502178489,
     "name": "exif-metadata-viewer-forensics",
     "owner": {
@@ -1285,29 +1354,6 @@
     "watchers_count": 71,
     "language": "Python",
     "forks_count": 69,
-    "open_issues_count": 0
-  },
-  {
-    "id": 1501955918,
-    "name": "StarWind-V2V-Converter",
-    "owner": {
-      "id": 339961801,
-      "url": "https://api.github.com/users/nyomisellers",
-      "html_url": "https://github.com/nyomisellers",
-      "avatar_url": "https://avatars.githubusercontent.com/u/339961801?v=4"
-    },
-    "html_url": "https://github.com/nyomisellers/StarWind-V2V-Converter",
-    "description": "Unofficial Windows helper utility and PowerShell scripts to automate StarWind V2V Converter workflows, batch VM disk conversions (VMDK, VHDX, QCOW2), and P2V migrations.",
-    "created_at": "2026-12-18T11:41:37Z",
-    "updated_at": "2026-12-20T16:51:36Z",
-    "pushed_at": "2026-12-18T11:46:36Z",
-    "git_url": "git://github.com/nyomisellers/StarWind-V2V-Converter.git",
-    "homepage": null,
-    "size": 224,
-    "stargazers_count": 71,
-    "watchers_count": 71,
-    "language": null,
-    "forks_count": 0,
     "open_issues_count": 0
   },
   {
@@ -1449,29 +1495,6 @@
     "open_issues_count": 0
   },
   {
-    "id": 1501599646,
-    "name": "hover",
-    "owner": {
-      "id": 146951247,
-      "url": "https://api.github.com/users/promptadvisers",
-      "html_url": "https://github.com/promptadvisers",
-      "avatar_url": "https://avatars.githubusercontent.com/u/146951247?v=4"
-    },
-    "html_url": "https://github.com/promptadvisers/hover",
-    "description": "Hover: floating voice and desktop controller for macOS and Windows with a native Rust safety gate",
-    "created_at": "2026-12-18T05:39:24Z",
-    "updated_at": "2026-12-20T16:52:14Z",
-    "pushed_at": "2026-12-20T14:55:58Z",
-    "git_url": "git://github.com/promptadvisers/hover.git",
-    "homepage": null,
-    "size": 5755,
-    "stargazers_count": 71,
-    "watchers_count": 71,
-    "language": "Rust",
-    "forks_count": 26,
-    "open_issues_count": 2
-  },
-  {
     "id": 1502228080,
     "name": "mrz-ocr-error-corrector",
     "owner": {
@@ -1518,26 +1541,26 @@
     "open_issues_count": 0
   },
   {
-    "id": 1501979417,
-    "name": "Cash-Article-2-Video",
+    "id": 1502178491,
+    "name": "name-matching-id-vs-form",
     "owner": {
-      "id": 301806907,
-      "url": "https://api.github.com/users/bmz404",
-      "html_url": "https://github.com/bmz404",
-      "avatar_url": "https://avatars.githubusercontent.com/u/301806907?v=4"
+      "id": 288661252,
+      "url": "https://api.github.com/users/abderrahmandjedda-alt",
+      "html_url": "https://github.com/abderrahmandjedda-alt",
+      "avatar_url": "https://avatars.githubusercontent.com/u/288661252?v=4"
     },
-    "html_url": "https://github.com/bmz404/Cash-Article-2-Video",
-    "description": "An open-source agent skill that turns articles into narrated tutorials with motion graphics, 15- or 20-second previews, and separate audio tracks.",
-    "created_at": "2026-12-18T12:04:18Z",
-    "updated_at": "2026-12-20T17:00:43Z",
-    "pushed_at": "2026-12-18T12:08:36Z",
-    "git_url": "git://github.com/bmz404/Cash-Article-2-Video.git",
+    "html_url": "https://github.com/abderrahmandjedda-alt/name-matching-id-vs-form",
+    "description": "KYC name matching: ID document vs form. Score how well the name on an ID matches the name on the form, without failing people for an accent or a missing middle name. FaceOnLive face recognition and liveness across platforms for identity verification.",
+    "created_at": "2026-12-18T15:00:51Z",
+    "updated_at": "2026-12-20T14:57:00Z",
+    "pushed_at": "2026-12-18T15:01:05Z",
+    "git_url": "git://github.com/abderrahmandjedda-alt/name-matching-id-vs-form.git",
     "homepage": null,
-    "size": 4715,
+    "size": 5,
     "stargazers_count": 70,
     "watchers_count": 70,
     "language": "JavaScript",
-    "forks_count": 20,
+    "forks_count": 70,
     "open_issues_count": 0
   },
   {
@@ -1584,29 +1607,6 @@
     "watchers_count": 70,
     "language": "JavaScript",
     "forks_count": 69,
-    "open_issues_count": 0
-  },
-  {
-    "id": 1502178491,
-    "name": "name-matching-id-vs-form",
-    "owner": {
-      "id": 288661252,
-      "url": "https://api.github.com/users/abderrahmandjedda-alt",
-      "html_url": "https://github.com/abderrahmandjedda-alt",
-      "avatar_url": "https://avatars.githubusercontent.com/u/288661252?v=4"
-    },
-    "html_url": "https://github.com/abderrahmandjedda-alt/name-matching-id-vs-form",
-    "description": "KYC name matching: ID document vs form. Score how well the name on an ID matches the name on the form, without failing people for an accent or a missing middle name. FaceOnLive face recognition and liveness across platforms for identity verification.",
-    "created_at": "2026-12-18T15:00:51Z",
-    "updated_at": "2026-12-20T14:57:00Z",
-    "pushed_at": "2026-12-18T15:01:05Z",
-    "git_url": "git://github.com/abderrahmandjedda-alt/name-matching-id-vs-form.git",
-    "homepage": null,
-    "size": 5,
-    "stargazers_count": 70,
-    "watchers_count": 70,
-    "language": "JavaScript",
-    "forks_count": 70,
     "open_issues_count": 0
   },
   {
@@ -1676,6 +1676,29 @@
     "watchers_count": 70,
     "language": "Python",
     "forks_count": 66,
+    "open_issues_count": 0
+  },
+  {
+    "id": 1503354937,
+    "name": "awesome-free-astra-6.3",
+    "owner": {
+      "id": 71499890,
+      "url": "https://api.github.com/users/KhairallahA",
+      "html_url": "https://github.com/KhairallahA",
+      "avatar_url": "https://avatars.githubusercontent.com/u/71499890?v=4"
+    },
+    "html_url": "https://github.com/KhairallahA/awesome-free-astra-6.3",
+    "description": "Run a free, local coding AI distilled from GPT-6.3 Astra's coding traces: step-by-step setup for llama.cpp, VS Code and OpenCode. No API key",
+    "created_at": "2026-12-19T14:44:36Z",
+    "updated_at": "2026-12-20T18:49:00Z",
+    "pushed_at": "2026-12-19T14:51:11Z",
+    "git_url": "git://github.com/KhairallahA/awesome-free-astra-6.3.git",
+    "homepage": "https://x.com/eng_khairallah1",
+    "size": 179,
+    "stargazers_count": 70,
+    "watchers_count": 70,
+    "language": "Python",
+    "forks_count": 9,
     "open_issues_count": 0
   },
   {
@@ -2116,6 +2139,29 @@
     "open_issues_count": 0
   },
   {
+    "id": 1500154342,
+    "name": "open_grand",
+    "owner": {
+      "id": 51920442,
+      "url": "https://api.github.com/users/o-zhu",
+      "html_url": "https://github.com/o-zhu",
+      "avatar_url": "https://avatars.githubusercontent.com/u/51920442?v=4"
+    },
+    "html_url": "https://github.com/o-zhu/open_grand",
+    "description": "An 88-key concert grand you can play and explore in your browser, online or offline.",
+    "created_at": "2026-12-17T04:32:29Z",
+    "updated_at": "2026-12-20T20:20:42Z",
+    "pushed_at": "2026-12-20T15:52:49Z",
+    "git_url": "git://github.com/o-zhu/open_grand.git",
+    "homepage": "https://open-grand.zhuou557737.chatgpt.site/",
+    "size": 380980,
+    "stargazers_count": 70,
+    "watchers_count": 70,
+    "language": "JavaScript",
+    "forks_count": 14,
+    "open_issues_count": 0
+  },
+  {
     "id": 1502227836,
     "name": "liveness-session-token-python",
     "owner": {
@@ -2185,6 +2231,29 @@
     "open_issues_count": 0
   },
   {
+    "id": 1500183426,
+    "name": "knowledge-map-visualizer",
+    "owner": {
+      "id": 250696146,
+      "url": "https://api.github.com/users/lorrainelam",
+      "html_url": "https://github.com/lorrainelam",
+      "avatar_url": "https://avatars.githubusercontent.com/u/250696146?v=4"
+    },
+    "html_url": "https://github.com/lorrainelam/knowledge-map-visualizer",
+    "description": "将零散概念补成可探索的���识地图 · Codex Skill",
+    "created_at": "2026-12-17T05:09:02Z",
+    "updated_at": "2026-12-20T18:22:24Z",
+    "pushed_at": "2026-12-17T10:47:55Z",
+    "git_url": "git://github.com/lorrainelam/knowledge-map-visualizer.git",
+    "homepage": null,
+    "size": 22,
+    "stargazers_count": 70,
+    "watchers_count": 70,
+    "language": "Python",
+    "forks_count": 1,
+    "open_issues_count": 0
+  },
+  {
     "id": 1502178974,
     "name": "selfie-image-quality-checker",
     "owner": {
@@ -2228,75 +2297,6 @@
     "watchers_count": 69,
     "language": "JavaScript",
     "forks_count": 66,
-    "open_issues_count": 0
-  },
-  {
-    "id": 1502228674,
-    "name": "fft-spectrum-profile-js",
-    "owner": {
-      "id": 79145210,
-      "url": "https://api.github.com/users/agriesc",
-      "html_url": "https://github.com/agriesc",
-      "avatar_url": "https://avatars.githubusercontent.com/u/79145210?v=4"
-    },
-    "html_url": "https://github.com/agriesc/fft-spectrum-profile-js",
-    "description": "Image frequency spectrum profile for synthetic-image research. A readable starting point for experiments with frequency-domain artefacts in generated images, with no numerical libraries needed. FaceOnLive face recognition and liveness across platforms for identity verification.",
-    "created_at": "2026-12-18T15:38:14Z",
-    "updated_at": "2026-12-20T09:12:35Z",
-    "pushed_at": "2026-12-18T15:38:23Z",
-    "git_url": "git://github.com/agriesc/fft-spectrum-profile-js.git",
-    "homepage": null,
-    "size": 8,
-    "stargazers_count": 69,
-    "watchers_count": 69,
-    "language": "JavaScript",
-    "forks_count": 66,
-    "open_issues_count": 0
-  },
-  {
-    "id": 1502228960,
-    "name": "dutch-bsn-validator",
-    "owner": {
-      "id": 287650255,
-      "url": "https://api.github.com/users/alessiopioli8-debug",
-      "html_url": "https://github.com/alessiopioli8-debug",
-      "avatar_url": "https://avatars.githubusercontent.com/u/287650255?v=4"
-    },
-    "html_url": "https://github.com/alessiopioli8-debug/dutch-bsn-validator",
-    "description": "Dutch BSN validator (the 11-proof). The elfproef for Dutch BSN numbers, in a few lines you can drop into a form or an onboarding service. FaceOnLive face recognition and liveness across platforms for identity verification.",
-    "created_at": "2026-12-18T15:38:29Z",
-    "updated_at": "2026-12-20T14:56:58Z",
-    "pushed_at": "2026-12-18T15:38:38Z",
-    "git_url": "git://github.com/alessiopioli8-debug/dutch-bsn-validator.git",
-    "homepage": null,
-    "size": 4,
-    "stargazers_count": 69,
-    "watchers_count": 69,
-    "language": "Python",
-    "forks_count": 69,
-    "open_issues_count": 0
-  },
-  {
-    "id": 1502263429,
-    "name": "kyc-name-matching-python",
-    "owner": {
-      "id": 231884721,
-      "url": "https://api.github.com/users/4Guskin4",
-      "html_url": "https://github.com/4Guskin4",
-      "avatar_url": "https://avatars.githubusercontent.com/u/231884721?v=4"
-    },
-    "html_url": "https://github.com/4Guskin4/kyc-name-matching-python",
-    "description": "KYC name matching: ID document vs form. Score how well the name on an ID matches the name on the form, without failing people for an accent or a missing middle name. FaceOnLive face recognition and liveness across platforms for kyc.",
-    "created_at": "2026-12-18T16:08:45Z",
-    "updated_at": "2026-12-20T09:14:25Z",
-    "pushed_at": "2026-12-18T16:08:56Z",
-    "git_url": "git://github.com/4Guskin4/kyc-name-matching-python.git",
-    "homepage": null,
-    "size": 5,
-    "stargazers_count": 69,
-    "watchers_count": 69,
-    "language": "Python",
-    "forks_count": 71,
     "open_issues_count": 0
   }
 ]
