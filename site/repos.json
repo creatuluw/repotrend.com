@@ -97702,5 +97702,74 @@
     "language": "JavaScript",
     "forks_count": 62,
     "open_issues_count": 1
+  },
+  {
+    "id": 1480450111,
+    "name": "WSM",
+    "owner": {
+      "id": 100222176,
+      "url": "https://api.github.com/users/mxhm11cr",
+      "html_url": "https://github.com/mxhm11cr",
+      "avatar_url": "https://avatars.githubusercontent.com/u/100222176?v=4"
+    },
+    "html_url": "https://github.com/mxhm11cr/WSM",
+    "description": "Run Mac apps on Windows in their own windows, with Xcode, iOS Simulator and desktop integration. macOS 27 support is experimental. Download only from the official repository: https://github.com/mxhm11cr/WSM/releases",
+    "created_at": "2026-12-02T08:36:55Z",
+    "updated_at": "2026-12-19T20:49:45Z",
+    "pushed_at": "2026-12-14T17:31:07Z",
+    "git_url": "git://github.com/mxhm11cr/WSM.git",
+    "homepage": null,
+    "size": 39082,
+    "stargazers_count": 7989,
+    "watchers_count": 7989,
+    "language": "C++",
+    "forks_count": 510,
+    "open_issues_count": 103
+  },
+  {
+    "id": 1465104745,
+    "name": "IPA-Decrypt",
+    "owner": {
+      "id": 29865055,
+      "url": "https://api.github.com/users/Re13orn",
+      "html_url": "https://github.com/Re13orn",
+      "avatar_url": "https://avatars.githubusercontent.com/u/29865055?v=4"
+    },
+    "html_url": "https://github.com/Re13orn/IPA-Decrypt",
+    "description": "Download and decrypt App Store & TestFlight IPAs. Historical App Store versions, reusable FairPlay credentials, and local Mac model recovery.",
+    "created_at": "2026-11-20T07:11:18Z",
+    "updated_at": "2026-12-19T13:16:52Z",
+    "pushed_at": "2026-12-14T06:22:40Z",
+    "git_url": "git://github.com/Re13orn/IPA-Decrypt.git",
+    "homepage": null,
+    "size": 22688,
+    "stargazers_count": 763,
+    "watchers_count": 763,
+    "language": "Go",
+    "forks_count": 80,
+    "open_issues_count": 4
+  },
+  {
+    "id": 1500022561,
+    "name": "macOSOniPad",
+    "owner": {
+      "id": 186503464,
+      "url": "https://api.github.com/users/nfzerox",
+      "html_url": "https://github.com/nfzerox",
+      "avatar_url": "https://avatars.githubusercontent.com/u/186503464?v=4"
+    },
+    "html_url": "https://github.com/nfzerox/macOSOniPad",
+    "description": "Early developer preview of macOS Golden Gate 27 running natively (bare metal) on iPad Pro 11-inch (A12Z). Currently boots to macOS desktop with Metal acceleration and multi-touch. Bringup and additional driver implementation are ongoing.",
+    "created_at": "2026-12-17T01:46:29Z",
+    "updated_at": "2026-12-19T13:27:37Z",
+    "pushed_at": "2026-12-19T13:26:53Z",
+    "git_url": "git://github.com/nfzerox/macOSOniPad.git",
+    "homepage": "",
+    "size": 552,
+    "stargazers_count": 65,
+    "watchers_count": 65,
+    "language": "Python",
+    "forks_count": 2,
+    "open_issues_count": 0
   }
 ]
