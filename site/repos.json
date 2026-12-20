@@ -97771,5 +97771,74 @@
     "language": "Python",
     "forks_count": 2,
     "open_issues_count": 0
+  },
+  {
+    "id": 1491559010,
+    "name": "all-uncensored-ai",
+    "owner": {
+      "id": 360441996,
+      "url": "https://api.github.com/users/51bodila",
+      "html_url": "https://github.com/51bodila",
+      "avatar_url": "https://avatars.githubusercontent.com/u/360441996?v=4"
+    },
+    "html_url": "https://github.com/51bodila/all-uncensored-ai",
+    "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+    "created_at": "2026-12-10T16:25:28Z",
+    "updated_at": "2026-12-19T20:24:23Z",
+    "pushed_at": "2026-12-18T20:22:39Z",
+    "git_url": "git://github.com/51bodila/all-uncensored-ai.git",
+    "homepage": "https://0xcodila.com/uncensored-ai/",
+    "size": 5669,
+    "stargazers_count": 8128,
+    "watchers_count": 8128,
+    "language": "Python",
+    "forks_count": 879,
+    "open_issues_count": 68
+  },
+  {
+    "id": 1493158862,
+    "name": "ProcThreeTree",
+    "owner": {
+      "id": 13449963,
+      "url": "https://api.github.com/users/SamG-Coder",
+      "html_url": "https://github.com/SamG-Coder",
+      "avatar_url": "https://avatars.githubusercontent.com/u/13449963?v=4"
+    },
+    "html_url": "https://github.com/SamG-Coder/ProcThreeTree",
+    "description": null,
+    "created_at": "2026-12-11T20:35:36Z",
+    "updated_at": "2026-12-19T20:35:07Z",
+    "pushed_at": "2026-12-18T19:17:13Z",
+    "git_url": "git://github.com/SamG-Coder/ProcThreeTree.git",
+    "homepage": null,
+    "size": 258594,
+    "stargazers_count": 961,
+    "watchers_count": 961,
+    "language": "JavaScript",
+    "forks_count": 145,
+    "open_issues_count": 5
+  },
+  {
+    "id": 1500710536,
+    "name": "DeepSeek-V4.1-Flash-1214-One-DGX-Spark",
+    "owner": {
+      "id": 83042094,
+      "url": "https://api.github.com/users/MiaAI-Lab",
+      "html_url": "https://github.com/MiaAI-Lab",
+      "avatar_url": "https://avatars.githubusercontent.com/u/83042094?v=4"
+    },
+    "html_url": "https://github.com/MiaAI-Lab/DeepSeek-V4.1-Flash-1214-One-DGX-Spark",
+    "description": "DeepSeek-V4.1-Flash-1214 EXL3 on One DGX Spark",
+    "created_at": "2026-12-17T13:30:47Z",
+    "updated_at": "2026-12-19T07:41:16Z",
+    "pushed_at": "2026-12-17T15:42:00Z",
+    "git_url": "git://github.com/MiaAI-Lab/DeepSeek-V4.1-Flash-1214-One-DGX-Spark.git",
+    "homepage": "https://mia-ai.net",
+    "size": 2430,
+    "stargazers_count": 59,
+    "watchers_count": 59,
+    "language": "Python",
+    "forks_count": 10,
+    "open_issues_count": 11
   }
 ]
