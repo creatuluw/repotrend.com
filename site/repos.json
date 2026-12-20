@@ -97840,5 +97840,74 @@
     "language": "Python",
     "forks_count": 10,
     "open_issues_count": 11
+  },
+  {
+    "id": 1503277210,
+    "name": "mitnc",
+    "owner": {
+      "id": 15170113,
+      "url": "https://api.github.com/users/the-shop",
+      "html_url": "https://github.com/the-shop",
+      "avatar_url": "https://avatars.githubusercontent.com/u/15170113?v=4"
+    },
+    "html_url": "https://github.com/the-shop/mitnc",
+    "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+    "created_at": "2026-12-19T13:24:49Z",
+    "updated_at": "2026-12-20T17:00:35Z",
+    "pushed_at": "2026-12-19T13:25:03Z",
+    "git_url": "git://github.com/the-shop/mitnc.git",
+    "homepage": null,
+    "size": 4,
+    "stargazers_count": 10078,
+    "watchers_count": 10078,
+    "language": null,
+    "forks_count": 272,
+    "open_issues_count": 79
+  },
+  {
+    "id": 1493860624,
+    "name": "Plumb",
+    "owner": {
+      "id": 298631731,
+      "url": "https://api.github.com/users/Exploit-Garbage",
+      "html_url": "https://github.com/Exploit-Garbage",
+      "avatar_url": "https://avatars.githubusercontent.com/u/298631731?v=4"
+    },
+    "html_url": "https://github.com/Exploit-Garbage/Plumb",
+    "description": "Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software — real deployment, live RCE verification, and full reasoning traces.",
+    "created_at": "2026-12-12T12:06:44Z",
+    "updated_at": "2026-12-20T16:42:41Z",
+    "pushed_at": "2026-12-20T12:31:54Z",
+    "git_url": "git://github.com/Exploit-Garbage/Plumb.git",
+    "homepage": "https://0day-rubbish.com/blog",
+    "size": 93847,
+    "stargazers_count": 876,
+    "watchers_count": 876,
+    "language": "Python",
+    "forks_count": 294,
+    "open_issues_count": 2
+  },
+  {
+    "id": 1502229565,
+    "name": "pdf-metadata-inspector-online",
+    "owner": {
+      "id": 242491360,
+      "url": "https://api.github.com/users/arbigabsi6-max",
+      "html_url": "https://github.com/arbigabsi6-max",
+      "avatar_url": "https://avatars.githubusercontent.com/u/242491360?v=4"
+    },
+    "html_url": "https://github.com/arbigabsi6-max/pdf-metadata-inspector-online",
+    "description": "PDF metadata forensics: producer, dates and edit history (runs in your browser). FaceOnLive on-device face recognition, liveness detection and ID verification SDK example across platforms for identity verification. Source code, setup steps and integration notes.",
+    "created_at": "2026-12-18T15:38:57Z",
+    "updated_at": "2026-12-20T08:54:27Z",
+    "pushed_at": "2026-12-18T15:39:04Z",
+    "git_url": "git://github.com/arbigabsi6-max/pdf-metadata-inspector-online.git",
+    "homepage": null,
+    "size": 7,
+    "stargazers_count": 70,
+    "watchers_count": 70,
+    "language": "JavaScript",
+    "forks_count": 64,
+    "open_issues_count": 0
   }
 ]
