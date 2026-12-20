@@ -97610,5 +97610,51 @@
     "language": "Shell",
     "forks_count": 17,
     "open_issues_count": 0
+  },
+  {
+    "id": 1468836524,
+    "name": "together-cinema",
+    "owner": {
+      "id": 57737268,
+      "url": "https://api.github.com/users/liu-qingyuan",
+      "html_url": "https://github.com/liu-qingyuan",
+      "avatar_url": "https://avatars.githubusercontent.com/u/57737268?v=4"
+    },
+    "html_url": "https://github.com/liu-qingyuan/together-cinema",
+    "description": "Together Cinema · 自托管的同步放映室，支持共享片库、弹幕和语音。",
+    "created_at": "2026-11-23T13:56:56Z",
+    "updated_at": "2026-12-19T02:30:21Z",
+    "pushed_at": "2026-12-18T10:37:02Z",
+    "git_url": "git://github.com/liu-qingyuan/together-cinema.git",
+    "homepage": "https://liu-qingyuan.github.io/together-cinema/",
+    "size": 14617,
+    "stargazers_count": 958,
+    "watchers_count": 958,
+    "language": "Python",
+    "forks_count": 11,
+    "open_issues_count": 0
+  },
+  {
+    "id": 1497809524,
+    "name": "PauliBot",
+    "owner": {
+      "id": 256009218,
+      "url": "https://api.github.com/users/cybopal",
+      "html_url": "https://github.com/cybopal",
+      "avatar_url": "https://avatars.githubusercontent.com/u/256009218?v=4"
+    },
+    "html_url": "https://github.com/cybopal/PauliBot",
+    "description": "Full-duplex omni-modal AI assistant for Computer Use & Robot Use by CyboPal Lab",
+    "created_at": "2026-12-15T13:15:49Z",
+    "updated_at": "2026-12-17T20:55:11Z",
+    "pushed_at": "2026-12-17T15:54:51Z",
+    "git_url": "git://github.com/cybopal/PauliBot.git",
+    "homepage": "",
+    "size": 6484,
+    "stargazers_count": 88,
+    "watchers_count": 88,
+    "language": "Swift",
+    "forks_count": 8,
+    "open_issues_count": 0
   }
 ]
