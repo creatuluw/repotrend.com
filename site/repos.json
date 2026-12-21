@@ -97955,5 +97955,51 @@
     "language": "JavaScript",
     "forks_count": 68,
     "open_issues_count": 0
+  },
+  {
+    "id": 1489002418,
+    "name": "nano-banana-3-api",
+    "owner": {
+      "id": 366693069,
+      "url": "https://api.github.com/users/bunnymarcus",
+      "html_url": "https://github.com/bunnymarcus",
+      "avatar_url": "https://avatars.githubusercontent.com/u/366693069?v=4"
+    },
+    "html_url": "https://github.com/bunnymarcus/nano-banana-3-api",
+    "description": "🍌👉 Nano Banana 3 API — Python, Node.js & cURL client for Gemini Nano Banana 3, Nano Banana Pro and Nano Banana 2.1. Transparent PNG, layers, SVG, 8K.",
+    "created_at": "2026-12-08T20:33:54Z",
+    "updated_at": "2026-12-19T12:59:18Z",
+    "pushed_at": "2026-12-08T20:34:47Z",
+    "git_url": "git://github.com/bunnymarcus/nano-banana-3-api.git",
+    "homepage": "",
+    "size": 5403,
+    "stargazers_count": 801,
+    "watchers_count": 801,
+    "language": "Python",
+    "forks_count": 133,
+    "open_issues_count": 2
+  },
+  {
+    "id": 1498507162,
+    "name": "TokenGotchi",
+    "owner": {
+      "id": 106776550,
+      "url": "https://api.github.com/users/RosanaL",
+      "html_url": "https://github.com/RosanaL",
+      "avatar_url": "https://avatars.githubusercontent.com/u/106776550?v=4"
+    },
+    "html_url": "https://github.com/RosanaL/TokenGotchi",
+    "description": "A macOS virtual pet game for AI coding agents. Feed them tokens, talk to them, and let them collaborate in parallel Git worktrees.",
+    "created_at": "2026-12-16T00:03:35Z",
+    "updated_at": "2026-12-19T15:43:55Z",
+    "pushed_at": "2026-12-16T00:03:51Z",
+    "git_url": "git://github.com/RosanaL/TokenGotchi.git",
+    "homepage": null,
+    "size": 6195,
+    "stargazers_count": 74,
+    "watchers_count": 74,
+    "language": "JavaScript",
+    "forks_count": 1,
+    "open_issues_count": 0
   }
 ]
