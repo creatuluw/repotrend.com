@@ -98047,5 +98047,51 @@
     "language": "Perl",
     "forks_count": 14,
     "open_issues_count": 1
+  },
+  {
+    "id": 1486573463,
+    "name": "HarmoChrono",
+    "owner": {
+      "id": 64146852,
+      "url": "https://api.github.com/users/vovanphuc",
+      "html_url": "https://github.com/vovanphuc",
+      "avatar_url": "https://avatars.githubusercontent.com/u/64146852?v=4"
+    },
+    "html_url": "https://github.com/vovanphuc/HarmoChrono",
+    "description": "Reduce background noise, separate vocals from music, and use a voice sample to keep or mute one speaker in real time. Runs locally on CPU or in the browser with WebGPU or WebAssembly.",
+    "created_at": "2026-12-07T05:11:50Z",
+    "updated_at": "2026-12-20T20:11:14Z",
+    "pushed_at": "2026-12-20T05:22:58Z",
+    "git_url": "git://github.com/vovanphuc/HarmoChrono.git",
+    "homepage": "https://huggingface.co/spaces/VoVanPhuc/HarmoChrono-WebGPU",
+    "size": 55375,
+    "stargazers_count": 772,
+    "watchers_count": 772,
+    "language": "JavaScript",
+    "forks_count": 132,
+    "open_issues_count": 0
+  },
+  {
+    "id": 1500154342,
+    "name": "open_grand",
+    "owner": {
+      "id": 51920442,
+      "url": "https://api.github.com/users/o-zhu",
+      "html_url": "https://github.com/o-zhu",
+      "avatar_url": "https://avatars.githubusercontent.com/u/51920442?v=4"
+    },
+    "html_url": "https://github.com/o-zhu/open_grand",
+    "description": "An 88-key concert grand you can play and explore in your browser, online or offline.",
+    "created_at": "2026-12-17T04:32:29Z",
+    "updated_at": "2026-12-20T20:20:42Z",
+    "pushed_at": "2026-12-20T15:52:49Z",
+    "git_url": "git://github.com/o-zhu/open_grand.git",
+    "homepage": "https://open-grand.zhuou557737.chatgpt.site/",
+    "size": 380980,
+    "stargazers_count": 70,
+    "watchers_count": 70,
+    "language": "JavaScript",
+    "forks_count": 14,
+    "open_issues_count": 0
   }
 ]
