@@ -98162,5 +98162,51 @@
     "language": "JavaScript",
     "forks_count": 0,
     "open_issues_count": 0
+  },
+  {
+    "id": 1469261775,
+    "name": "v2",
+    "owner": {
+      "id": 352573320,
+      "url": "https://api.github.com/users/agentnativeinc",
+      "html_url": "https://github.com/agentnativeinc",
+      "avatar_url": "https://avatars.githubusercontent.com/u/352573320?v=4"
+    },
+    "html_url": "https://github.com/agentnativeinc/v2",
+    "description": "Version control for video projects made with coding agents",
+    "created_at": "2026-11-23T20:15:22Z",
+    "updated_at": "2026-12-21T14:30:12Z",
+    "pushed_at": "2026-12-21T13:36:44Z",
+    "git_url": "git://github.com/agentnativeinc/v2.git",
+    "homepage": "https://v2.video",
+    "size": 362,
+    "stargazers_count": 820,
+    "watchers_count": 820,
+    "language": "Go",
+    "forks_count": 96,
+    "open_issues_count": 21
+  },
+  {
+    "id": 1505589655,
+    "name": "runcomfy-cli-seedance-v2-kit",
+    "owner": {
+      "id": 362612318,
+      "url": "https://api.github.com/users/wHoover27493",
+      "html_url": "https://github.com/wHoover27493",
+      "avatar_url": "https://avatars.githubusercontent.com/u/362612318?v=4"
+    },
+    "html_url": "https://github.com/wHoover27493/runcomfy-cli-seedance-v2-kit",
+    "description": "Production Agent Skills for Runcomfy Cli & Seedance V2 Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).",
+    "created_at": "2026-12-21T12:07:06Z",
+    "updated_at": "2026-12-21T14:35:58Z",
+    "pushed_at": "2026-12-21T13:01:38Z",
+    "git_url": "git://github.com/wHoover27493/runcomfy-cli-seedance-v2-kit.git",
+    "homepage": "https://skills.sh/wHoover27493/runcomfy-cli-seedance-v2-kit",
+    "size": 56,
+    "stargazers_count": 91,
+    "watchers_count": 91,
+    "language": "JavaScript",
+    "forks_count": 0,
+    "open_issues_count": 0
   }
 ]
