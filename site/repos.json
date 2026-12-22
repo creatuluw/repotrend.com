@@ -98093,5 +98093,74 @@
     "language": "JavaScript",
     "forks_count": 14,
     "open_issues_count": 0
+  },
+  {
+    "id": 1500399727,
+    "name": "NoModem",
+    "owner": {
+      "id": 2054002,
+      "url": "https://api.github.com/users/jonathanmuller",
+      "html_url": "https://github.com/jonathanmuller",
+      "avatar_url": "https://avatars.githubusercontent.com/u/2054002?v=4"
+    },
+    "html_url": "https://github.com/jonathanmuller/NoModem",
+    "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+    "created_at": "2026-12-17T08:51:46Z",
+    "updated_at": "2026-12-22T00:12:10Z",
+    "pushed_at": "2026-12-21T20:29:29Z",
+    "git_url": "git://github.com/jonathanmuller/NoModem.git",
+    "homepage": null,
+    "size": 887,
+    "stargazers_count": 9507,
+    "watchers_count": 9507,
+    "language": "C",
+    "forks_count": 1192,
+    "open_issues_count": 10
+  },
+  {
+    "id": 1493713699,
+    "name": "agx",
+    "owner": {
+      "id": 1850771,
+      "url": "https://api.github.com/users/xsser",
+      "html_url": "https://github.com/xsser",
+      "avatar_url": "https://avatars.githubusercontent.com/u/1850771?v=4"
+    },
+    "html_url": "https://github.com/xsser/agx",
+    "description": "2x your Antigravity & Gemini quota — Bridge Gemini Web Agent (4 Carbon Deep Think) into Antigravity Subagents, Tailscale HTTPS MCP, Vertex AI SDK & Terminal TUI.",
+    "created_at": "2026-12-12T09:11:12Z",
+    "updated_at": "2026-12-21T23:58:45Z",
+    "pushed_at": "2026-12-17T06:05:49Z",
+    "git_url": "git://github.com/xsser/agx.git",
+    "homepage": null,
+    "size": 11845,
+    "stargazers_count": 793,
+    "watchers_count": 793,
+    "language": "Python",
+    "forks_count": 89,
+    "open_issues_count": 4
+  },
+  {
+    "id": 1505621705,
+    "name": "claude-pr-review-agent-claude-test-generator-agent-kit",
+    "owner": {
+      "id": 362468836,
+      "url": "https://api.github.com/users/pulsarselenium3029",
+      "html_url": "https://github.com/pulsarselenium3029",
+      "avatar_url": "https://avatars.githubusercontent.com/u/362468836?v=4"
+    },
+    "html_url": "https://github.com/pulsarselenium3029/claude-pr-review-agent-claude-test-generator-agent-kit",
+    "description": "Production Agent Skills for Claude Pr Review Agent & Claude Test Generator Agent Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).",
+    "created_at": "2026-12-21T12:35:59Z",
+    "updated_at": "2026-12-21T14:36:02Z",
+    "pushed_at": "2026-12-21T13:01:41Z",
+    "git_url": "git://github.com/pulsarselenium3029/claude-pr-review-agent-claude-test-generator-agent-kit.git",
+    "homepage": "https://skills.sh/pulsarselenium3029/claude-pr-review-agent-claude-test-generator-agent-kit",
+    "size": 55,
+    "stargazers_count": 73,
+    "watchers_count": 73,
+    "language": "JavaScript",
+    "forks_count": 0,
+    "open_issues_count": 0
   }
 ]
