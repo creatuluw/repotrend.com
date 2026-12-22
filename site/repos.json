@@ -98208,5 +98208,51 @@
     "language": "JavaScript",
     "forks_count": 0,
     "open_issues_count": 0
+  },
+  {
+    "id": 1496533865,
+    "name": "a7s-builder",
+    "owner": {
+      "id": 366924830,
+      "url": "https://api.github.com/users/A7s-AI",
+      "html_url": "https://github.com/A7s-AI",
+      "avatar_url": "https://avatars.githubusercontent.com/u/366924830?v=4"
+    },
+    "html_url": "https://github.com/A7s-AI/a7s-builder",
+    "description": "Wish-driven coding for production-grade products — Agent-native full-stack builder for Cloudflare Workers, D1, R2, payments & A7s Analytics. (MIT)",
+    "created_at": "2026-12-14T15:33:41Z",
+    "updated_at": "2026-12-21T14:18:30Z",
+    "pushed_at": "2026-12-20T11:59:37Z",
+    "git_url": "git://github.com/A7s-AI/a7s-builder.git",
+    "homepage": "https://builder.a7s.ai",
+    "size": 34575,
+    "stargazers_count": 752,
+    "watchers_count": 752,
+    "language": "TypeScript",
+    "forks_count": 344,
+    "open_issues_count": 4
+  },
+  {
+    "id": 1505603944,
+    "name": "claude-extended-thinking-claude-computer-use-kit",
+    "owner": {
+      "id": 362631938,
+      "url": "https://api.github.com/users/kettle849",
+      "html_url": "https://github.com/kettle849",
+      "avatar_url": "https://avatars.githubusercontent.com/u/362631938?v=4"
+    },
+    "html_url": "https://github.com/kettle849/claude-extended-thinking-claude-computer-use-kit",
+    "description": "Production Agent Skills for Claude Extended Thinking & Claude Computer Use Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).",
+    "created_at": "2026-12-21T12:20:02Z",
+    "updated_at": "2026-12-21T14:36:00Z",
+    "pushed_at": "2026-12-21T13:01:39Z",
+    "git_url": "git://github.com/kettle849/claude-extended-thinking-claude-computer-use-kit.git",
+    "homepage": "https://skills.sh/kettle849/claude-extended-thinking-claude-computer-use-kit",
+    "size": 56,
+    "stargazers_count": 82,
+    "watchers_count": 82,
+    "language": "JavaScript",
+    "forks_count": 0,
+    "open_issues_count": 0
   }
 ]
