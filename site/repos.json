@@ -98415,5 +98415,51 @@
     "language": "JavaScript",
     "forks_count": 27,
     "open_issues_count": 0
+  },
+  {
+    "id": 1472887718,
+    "name": "ViceTuner",
+    "owner": {
+      "id": 59364907,
+      "url": "https://api.github.com/users/HSgod",
+      "html_url": "https://github.com/HSgod",
+      "avatar_url": "https://avatars.githubusercontent.com/u/59364907?v=4"
+    },
+    "html_url": "https://github.com/HSgod/ViceTuner",
+    "description": "Unlock FPS/FrameGen/VRR LFC and explore Vice City in a different way on jailbroken PS5, better than ever before [.elf]",
+    "created_at": "2026-11-26T08:38:39Z",
+    "updated_at": "2026-12-23T13:14:19Z",
+    "pushed_at": "2026-12-22T20:19:04Z",
+    "git_url": "git://github.com/HSgod/ViceTuner.git",
+    "homepage": "",
+    "size": 2440,
+    "stargazers_count": 873,
+    "watchers_count": 873,
+    "language": "C",
+    "forks_count": 51,
+    "open_issues_count": 3
+  },
+  {
+    "id": 1508212837,
+    "name": "CVE-2026-142748-Defender",
+    "owner": {
+      "id": 339961067,
+      "url": "https://api.github.com/users/owencherry",
+      "html_url": "https://github.com/owencherry",
+      "avatar_url": "https://avatars.githubusercontent.com/u/339961067?v=4"
+    },
+    "html_url": "https://github.com/owencherry/CVE-2026-142748-Defender",
+    "description": "Active threat detection, virtual patching, and automated defense toolkit for NemesIIS (CVE-2026-142748 / CVE-2026-105519) in Microsoft IIS &  ASP.NET environments.",
+    "created_at": "2026-12-23T06:18:49Z",
+    "updated_at": "2026-12-23T13:20:56Z",
+    "pushed_at": "2026-12-23T06:25:59Z",
+    "git_url": "git://github.com/owencherry/CVE-2026-142748-Defender.git",
+    "homepage": "",
+    "size": 247,
+    "stargazers_count": 93,
+    "watchers_count": 93,
+    "language": null,
+    "forks_count": 0,
+    "open_issues_count": 0
   }
 ]
