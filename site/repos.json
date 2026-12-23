@@ -98254,5 +98254,51 @@
     "language": "JavaScript",
     "forks_count": 0,
     "open_issues_count": 0
+  },
+  {
+    "id": 1489181077,
+    "name": "maiyulao-cad",
+    "owner": {
+      "id": 206500558,
+      "url": "https://api.github.com/users/daugf2527",
+      "html_url": "https://github.com/daugf2527",
+      "avatar_url": "https://avatars.githubusercontent.com/u/206500558?v=4"
+    },
+    "html_url": "https://github.com/daugf2527/maiyulao-cad",
+    "description": "Maiyulao CAD（卖鱼佬看图王）: AI画CAD图·DeepSeek画CAD·不装AutoCAD/天正看DWG·焊点图·一句话生成户型图·DWG批量转PDF·自动算量·AI审图查假尺寸 | Let any AI read, draw & measure DWG/DXF, text to CAD, DWG MCP, quantity takeoff. Free, local, Mac/Win/Linux/Android | QQ群450053762",
+    "created_at": "2026-12-09T00:13:59Z",
+    "updated_at": "2026-12-21T14:36:16Z",
+    "pushed_at": "2026-12-21T14:13:09Z",
+    "git_url": "git://github.com/daugf2527/maiyulao-cad.git",
+    "homepage": "",
+    "size": 18807,
+    "stargazers_count": 659,
+    "watchers_count": 659,
+    "language": "Rust",
+    "forks_count": 96,
+    "open_issues_count": 36
+  },
+  {
+    "id": 1501599646,
+    "name": "hover",
+    "owner": {
+      "id": 146951247,
+      "url": "https://api.github.com/users/promptadvisers",
+      "html_url": "https://github.com/promptadvisers",
+      "avatar_url": "https://avatars.githubusercontent.com/u/146951247?v=4"
+    },
+    "html_url": "https://github.com/promptadvisers/hover",
+    "description": "Hover: floating voice and desktop controller for macOS and Windows with a native Rust safety gate",
+    "created_at": "2026-12-18T05:39:24Z",
+    "updated_at": "2026-12-21T13:35:28Z",
+    "pushed_at": "2026-12-21T14:22:12Z",
+    "git_url": "git://github.com/promptadvisers/hover.git",
+    "homepage": null,
+    "size": 4740,
+    "stargazers_count": 99,
+    "watchers_count": 99,
+    "language": "Rust",
+    "forks_count": 46,
+    "open_issues_count": 1
   }
 ]
