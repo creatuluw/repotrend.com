@@ -98369,5 +98369,51 @@
     "language": "Rust",
     "forks_count": 17,
     "open_issues_count": 0
+  },
+  {
+    "id": 1474728969,
+    "name": "lumreels",
+    "owner": {
+      "id": 129154525,
+      "url": "https://api.github.com/users/lumtekvn",
+      "html_url": "https://github.com/lumtekvn",
+      "avatar_url": "https://avatars.githubusercontent.com/u/129154525?v=4"
+    },
+    "html_url": "https://github.com/lumtekvn/lumreels",
+    "description": "Text to vertical video in 160+ styles: AI codes each scene (HTML/SVG/WebGL), renders a 9:16 MP4 with music and English/Vietnamese voice. Edit your own footage, auto b-roll, long video to reels. MCP, CLI and REST for AI agents.",
+    "created_at": "2026-11-27T17:34:40Z",
+    "updated_at": "2026-12-22T21:22:22Z",
+    "pushed_at": "2026-12-22T18:51:57Z",
+    "git_url": "git://github.com/lumtekvn/lumreels.git",
+    "homepage": "https://reels.lumtek.net",
+    "size": 20292,
+    "stargazers_count": 982,
+    "watchers_count": 982,
+    "language": "JavaScript",
+    "forks_count": 294,
+    "open_issues_count": 0
+  },
+  {
+    "id": 1507651350,
+    "name": "garimpo-de-ofertas",
+    "owner": {
+      "id": 315388270,
+      "url": "https://api.github.com/users/thallisribeiro",
+      "html_url": "https://github.com/thallisribeiro",
+      "avatar_url": "https://avatars.githubusercontent.com/u/315388270?v=4"
+    },
+    "html_url": "https://github.com/thallisribeiro/garimpo-de-ofertas",
+    "description": "Acha o que já está vendendo na Biblioteca de Anúncios da Meta, dá nota pelo que você procura e monta a sua página e os seus anúncios. Roda no seu computador, sem conta e sem chave de IA.",
+    "created_at": "2026-12-22T19:39:38Z",
+    "updated_at": "2026-12-23T04:29:05Z",
+    "pushed_at": "2026-12-22T20:29:50Z",
+    "git_url": "git://github.com/thallisribeiro/garimpo-de-ofertas.git",
+    "homepage": null,
+    "size": 1853,
+    "stargazers_count": 66,
+    "watchers_count": 66,
+    "language": "JavaScript",
+    "forks_count": 27,
+    "open_issues_count": 0
   }
 ]
