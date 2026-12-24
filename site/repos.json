@@ -98553,5 +98553,51 @@
     "language": "Swift",
     "forks_count": 8,
     "open_issues_count": 4
+  },
+  {
+    "id": 1490630298,
+    "name": "k-graph-saas",
+    "owner": {
+      "id": 145995558,
+      "url": "https://api.github.com/users/KrisWuli006",
+      "html_url": "https://github.com/KrisWuli006",
+      "avatar_url": "https://avatars.githubusercontent.com/u/145995558?v=4"
+    },
+    "html_url": "https://github.com/KrisWuli006/k-graph-saas",
+    "description": "Multi-tenant knowledge graph SaaS. Upload docs → LLM extracts entities & relations → Neo4j + Milvus → query with vector + graph retrieval. Self-hosted via Docker. 上传文档自动构建知识图谱。",
+    "created_at": "2026-12-10T00:58:14Z",
+    "updated_at": "2026-12-24T03:14:12Z",
+    "pushed_at": "2026-12-20T03:57:12Z",
+    "git_url": "git://github.com/KrisWuli006/k-graph-saas.git",
+    "homepage": null,
+    "size": 45004,
+    "stargazers_count": 950,
+    "watchers_count": 950,
+    "language": "Python",
+    "forks_count": 38,
+    "open_issues_count": 2
+  },
+  {
+    "id": 1501819864,
+    "name": "badapple-in-an-emoji",
+    "owner": {
+      "id": 44324811,
+      "url": "https://api.github.com/users/kevinlinxc",
+      "html_url": "https://github.com/kevinlinxc",
+      "avatar_url": "https://avatars.githubusercontent.com/u/44324811?v=4"
+    },
+    "html_url": "https://github.com/kevinlinxc/badapple-in-an-emoji",
+    "description": null,
+    "created_at": "2026-12-18T09:29:23Z",
+    "updated_at": "2026-12-21T08:04:34Z",
+    "pushed_at": "2026-12-18T10:05:07Z",
+    "git_url": "git://github.com/kevinlinxc/badapple-in-an-emoji.git",
+    "homepage": null,
+    "size": 1636,
+    "stargazers_count": 84,
+    "watchers_count": 84,
+    "language": "Python",
+    "forks_count": 3,
+    "open_issues_count": 0
   }
 ]
