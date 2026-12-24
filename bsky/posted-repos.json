@@ -8452,5 +8452,11 @@
     "name": "kubeez-scroll-world-video",
     "html_url": "https://github.com/KubeezMedia/kubeez-scroll-world-video",
     "posted_at": "2026-12-23T20:13:03.254Z"
+  },
+  {
+    "id": 1271479215,
+    "name": "CVE-2026-41940-PoC",
+    "html_url": "https://github.com/clsmight/CVE-2026-41940-PoC",
+    "posted_at": "2026-12-24T05:27:30.839Z"
   }
 ]
