@@ -8458,5 +8458,11 @@
     "name": "CVE-2026-41940-PoC",
     "html_url": "https://github.com/clsmight/CVE-2026-41940-PoC",
     "posted_at": "2026-12-24T05:27:30.839Z"
+  },
+  {
+    "id": 1358848972,
+    "name": "OpenWAM",
+    "html_url": "https://github.com/OpenWAM-Official/OpenWAM",
+    "posted_at": "2026-12-24T12:41:50.399Z"
   }
 ]
