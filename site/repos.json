@@ -98461,5 +98461,51 @@
     "language": null,
     "forks_count": 0,
     "open_issues_count": 0
+  },
+  {
+    "id": 1476748221,
+    "name": "ps5-fgng",
+    "owner": {
+      "id": 201261494,
+      "url": "https://api.github.com/users/Swordpdf",
+      "html_url": "https://github.com/Swordpdf",
+      "avatar_url": "https://avatars.githubusercontent.com/u/201261494?v=4"
+    },
+    "html_url": "https://github.com/Swordpdf/ps5-fgng",
+    "description": "FGNG (FrameGen NextGeneration): frame generation for PS5 and PS5 Pro. 30 → 60, 40 → 120 and 60 → 120, set from the game's own menu or your phone.",
+    "created_at": "2026-11-29T15:07:54Z",
+    "updated_at": "2026-12-23T08:45:53Z",
+    "pushed_at": "2026-12-20T01:28:16Z",
+    "git_url": "git://github.com/Swordpdf/ps5-fgng.git",
+    "homepage": null,
+    "size": 40976,
+    "stargazers_count": 924,
+    "watchers_count": 924,
+    "language": "C",
+    "forks_count": 78,
+    "open_issues_count": 42
+  },
+  {
+    "id": 1504081727,
+    "name": "AI-Word",
+    "owner": {
+      "id": 65847500,
+      "url": "https://api.github.com/users/weiyuanjiang",
+      "html_url": "https://github.com/weiyuanjiang",
+      "avatar_url": "https://avatars.githubusercontent.com/u/65847500?v=4"
+    },
+    "html_url": "https://github.com/weiyuanjiang/AI-Word",
+    "description": "像用 Cursor 写代码一样写 Word —— 实时块级修改审阅、与 Microsoft Word 接近 100% 一致、支持 18 种官方语种的纯 Rust + WebAssembly 极速桌面文档编辑器",
+    "created_at": "2026-12-20T07:09:57Z",
+    "updated_at": "2026-12-23T00:03:23Z",
+    "pushed_at": "2026-12-21T03:26:03Z",
+    "git_url": "git://github.com/weiyuanjiang/AI-Word.git",
+    "homepage": null,
+    "size": 11999,
+    "stargazers_count": 86,
+    "watchers_count": 86,
+    "language": "JavaScript",
+    "forks_count": 0,
+    "open_issues_count": 0
   }
 ]
