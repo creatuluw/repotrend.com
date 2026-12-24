@@ -98507,5 +98507,51 @@
     "language": "JavaScript",
     "forks_count": 0,
     "open_issues_count": 0
+  },
+  {
+    "id": 1488401333,
+    "name": "theta",
+    "owner": {
+      "id": 256623585,
+      "url": "https://api.github.com/users/weightspacelabs",
+      "html_url": "https://github.com/weightspacelabs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/256623585?v=4"
+    },
+    "html_url": "https://github.com/weightspacelabs/theta",
+    "description": "Theta - a foundation model of neural networks",
+    "created_at": "2026-12-08T11:59:52Z",
+    "updated_at": "2026-12-23T13:33:38Z",
+    "pushed_at": "2026-12-18T13:38:52Z",
+    "git_url": "git://github.com/weightspacelabs/theta.git",
+    "homepage": "weightspacelabs.ai/theta",
+    "size": 1686,
+    "stargazers_count": 837,
+    "watchers_count": 837,
+    "language": "Python",
+    "forks_count": 89,
+    "open_issues_count": 12
+  },
+  {
+    "id": 1504089510,
+    "name": "beanmic",
+    "owner": {
+      "id": 7857126,
+      "url": "https://api.github.com/users/forrestchang",
+      "html_url": "https://github.com/forrestchang",
+      "avatar_url": "https://avatars.githubusercontent.com/u/7857126?v=4"
+    },
+    "html_url": "https://github.com/forrestchang/beanmic",
+    "description": "Use Anker soundcore Work (D3200 / Feishu AI Recording Bean) as a real-time 48 kHz macOS external microphone via BlackHole 2ch",
+    "created_at": "2026-12-20T07:20:48Z",
+    "updated_at": "2026-12-21T12:11:01Z",
+    "pushed_at": "2026-12-21T09:23:34Z",
+    "git_url": "git://github.com/forrestchang/beanmic.git",
+    "homepage": null,
+    "size": 1250,
+    "stargazers_count": 74,
+    "watchers_count": 74,
+    "language": "Swift",
+    "forks_count": 8,
+    "open_issues_count": 4
   }
 ]
