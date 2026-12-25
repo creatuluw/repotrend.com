@@ -98645,5 +98645,51 @@
     "language": "Rust",
     "forks_count": 0,
     "open_issues_count": 0
+  },
+  {
+    "id": 1494194672,
+    "name": "cloud-lab",
+    "owner": {
+      "id": 158358668,
+      "url": "https://api.github.com/users/lovisdotio",
+      "html_url": "https://github.com/lovisdotio",
+      "avatar_url": "https://avatars.githubusercontent.com/u/158358668?v=4"
+    },
+    "html_url": "https://github.com/lovisdotio/cloud-lab",
+    "description": "Volumetric clouds in WebGL 2. Seeded formations, animated airflow and a real-time lighting pipeline.",
+    "created_at": "2026-12-12T17:49:42Z",
+    "updated_at": "2026-12-22T22:32:20Z",
+    "pushed_at": "2026-12-14T19:06:23Z",
+    "git_url": "git://github.com/lovisdotio/cloud-lab.git",
+    "homepage": "https://cloud-lab-lovis.vercel.app",
+    "size": 3556,
+    "stargazers_count": 986,
+    "watchers_count": 986,
+    "language": "JavaScript",
+    "forks_count": 100,
+    "open_issues_count": 4
+  },
+  {
+    "id": 1506488310,
+    "name": "unrefuse",
+    "owner": {
+      "id": 210916089,
+      "url": "https://api.github.com/users/day50-dev",
+      "html_url": "https://github.com/day50-dev",
+      "avatar_url": "https://avatars.githubusercontent.com/u/210916089?v=4"
+    },
+    "html_url": "https://github.com/day50-dev/unrefuse",
+    "description": "Pi, Claude Code and OpenCode plugin that automates switching when you hit refusals, with an optional confirmation. ",
+    "created_at": "2026-12-22T02:52:26Z",
+    "updated_at": "2026-12-24T08:42:16Z",
+    "pushed_at": "2026-12-23T22:53:06Z",
+    "git_url": "git://github.com/day50-dev/unrefuse.git",
+    "homepage": "",
+    "size": 1078,
+    "stargazers_count": 84,
+    "watchers_count": 84,
+    "language": "TypeScript",
+    "forks_count": 2,
+    "open_issues_count": 0
   }
 ]
