@@ -98691,5 +98691,74 @@
     "language": "TypeScript",
     "forks_count": 2,
     "open_issues_count": 0
+  },
+  {
+    "id": 1496974666,
+    "name": "opensky",
+    "owner": {
+      "id": 4406511,
+      "url": "https://api.github.com/users/saadkamal",
+      "html_url": "https://github.com/saadkamal",
+      "avatar_url": "https://avatars.githubusercontent.com/u/4406511?v=4"
+    },
+    "html_url": "https://github.com/saadkamal/opensky",
+    "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+    "created_at": "2026-12-14T22:23:08Z",
+    "updated_at": "2026-12-24T22:33:50Z",
+    "pushed_at": "2026-12-24T21:17:18Z",
+    "git_url": "git://github.com/saadkamal/opensky.git",
+    "homepage": "https://saadkamal.github.io/opensky/",
+    "size": 97348,
+    "stargazers_count": 8127,
+    "watchers_count": 8127,
+    "language": "JavaScript",
+    "forks_count": 1213,
+    "open_issues_count": 74
+  },
+  {
+    "id": 1499065266,
+    "name": "stardive",
+    "owner": {
+      "id": 100881404,
+      "url": "https://api.github.com/users/DanielOu1208",
+      "html_url": "https://github.com/DanielOu1208",
+      "avatar_url": "https://avatars.githubusercontent.com/u/100881404?v=4"
+    },
+    "html_url": "https://github.com/DanielOu1208/stardive",
+    "description": "Voice-driven agent that operates an iPhone in real time, running on the phone.",
+    "created_at": "2026-12-16T10:20:02Z",
+    "updated_at": "2026-12-23T22:31:49Z",
+    "pushed_at": "2026-12-18T23:19:34Z",
+    "git_url": "git://github.com/DanielOu1208/stardive.git",
+    "homepage": null,
+    "size": 14725,
+    "stargazers_count": 777,
+    "watchers_count": 777,
+    "language": "Swift",
+    "forks_count": 128,
+    "open_issues_count": 1
+  },
+  {
+    "id": 1508918415,
+    "name": "gta-6-texture-pack",
+    "owner": {
+      "id": 337215344,
+      "url": "https://api.github.com/users/NinjaSeaBreak",
+      "html_url": "https://github.com/NinjaSeaBreak",
+      "avatar_url": "https://avatars.githubusercontent.com/u/337215344?v=4"
+    },
+    "html_url": "https://github.com/NinjaSeaBreak/gta-6-texture-pack",
+    "description": "GTA 6 Texture Pack portable package focused on clean installs, independent profile trees and predictable startup on modern Windows hosts. Extract, run, keep profiles local.",
+    "created_at": "2026-12-23T16:18:53Z",
+    "updated_at": "2026-12-24T20:46:58Z",
+    "pushed_at": "2026-12-24T21:44:32Z",
+    "git_url": "git://github.com/NinjaSeaBreak/gta-6-texture-pack.git",
+    "homepage": "",
+    "size": 134,
+    "stargazers_count": 67,
+    "watchers_count": 67,
+    "language": null,
+    "forks_count": 0,
+    "open_issues_count": 0
   }
 ]
