@@ -98875,5 +98875,51 @@
     "language": "C",
     "forks_count": 3,
     "open_issues_count": 1
+  },
+  {
+    "id": 1501058831,
+    "name": "AI-Futa-Manhwa-Generator",
+    "owner": {
+      "id": 355641855,
+      "url": "https://api.github.com/users/erlansandi76",
+      "html_url": "https://github.com/erlansandi76",
+      "avatar_url": "https://avatars.githubusercontent.com/u/355641855?v=4"
+    },
+    "html_url": "https://github.com/erlansandi76/AI-Futa-Manhwa-Generator",
+    "description": "Uncensored AI futa & manhwa character generator: trans and futa-style adult characters in anime or webtoon style, with chat, pictures and short videos. 18+ only. Try it: https://dchai.in/g/github.com/tn",
+    "created_at": "2026-12-17T18:20:29Z",
+    "updated_at": "2026-12-25T08:42:36Z",
+    "pushed_at": "2026-12-17T18:21:20Z",
+    "git_url": "git://github.com/erlansandi76/AI-Futa-Manhwa-Generator.git",
+    "homepage": "https://dchai.in/g/github.com/tn",
+    "size": 6,
+    "stargazers_count": 950,
+    "watchers_count": 950,
+    "language": "Python",
+    "forks_count": 2,
+    "open_issues_count": 0
+  },
+  {
+    "id": 1505373699,
+    "name": "helans-douyin",
+    "owner": {
+      "id": 75372852,
+      "url": "https://api.github.com/users/hahaxiang27",
+      "html_url": "https://github.com/hahaxiang27",
+      "avatar_url": "https://avatars.githubusercontent.com/u/75372852?v=4"
+    },
+    "html_url": "https://github.com/hahaxiang27/helans-douyin",
+    "description": "Helans AI · 抖音 AI 短视频获客带货爆款采集复刻平台。行业与创意筛选、链接收藏、改编指令，支持 Docker 一键部署。",
+    "created_at": "2026-12-21T08:51:11Z",
+    "updated_at": "2026-12-24T17:08:20Z",
+    "pushed_at": "2026-12-21T16:38:23Z",
+    "git_url": "git://github.com/hahaxiang27/helans-douyin.git",
+    "homepage": "https://www.helansgetai.com/",
+    "size": 8597,
+    "stargazers_count": 91,
+    "watchers_count": 91,
+    "language": "JavaScript",
+    "forks_count": 15,
+    "open_issues_count": 0
   }
 ]
