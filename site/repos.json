@@ -98829,5 +98829,51 @@
     "language": null,
     "forks_count": 5,
     "open_issues_count": 0
+  },
+  {
+    "id": 1498552509,
+    "name": "joyride",
+    "owner": {
+      "id": 320802434,
+      "url": "https://api.github.com/users/fundotinc",
+      "html_url": "https://github.com/fundotinc",
+      "avatar_url": "https://avatars.githubusercontent.com/u/320802434?v=4"
+    },
+    "html_url": "https://github.com/fundotinc/joyride",
+    "description": "Skydive foreground prototype for stock Android",
+    "created_at": "2026-12-16T01:03:43Z",
+    "updated_at": "2026-12-25T12:41:46Z",
+    "pushed_at": "2026-12-20T16:54:44Z",
+    "git_url": "git://github.com/fundotinc/joyride.git",
+    "homepage": null,
+    "size": 9395,
+    "stargazers_count": 939,
+    "watchers_count": 939,
+    "language": "Kotlin",
+    "forks_count": 226,
+    "open_issues_count": 26
+  },
+  {
+    "id": 1509486405,
+    "name": "Calypso",
+    "owner": {
+      "id": 372948685,
+      "url": "https://api.github.com/users/TheEvilMF",
+      "html_url": "https://github.com/TheEvilMF",
+      "avatar_url": "https://avatars.githubusercontent.com/u/372948685?v=4"
+    },
+    "html_url": "https://github.com/TheEvilMF/Calypso",
+    "description": "Twisted Metal (2012) on your PC: a native port with online play, a paint shop, Evil HD and three new cars. Your own disc needed.",
+    "created_at": "2026-12-24T02:07:06Z",
+    "updated_at": "2026-12-24T22:07:02Z",
+    "pushed_at": "2026-12-24T06:42:28Z",
+    "git_url": "git://github.com/TheEvilMF/Calypso.git",
+    "homepage": null,
+    "size": 22515,
+    "stargazers_count": 79,
+    "watchers_count": 79,
+    "language": "C",
+    "forks_count": 3,
+    "open_issues_count": 1
   }
 ]
