@@ -98967,5 +98967,51 @@
     "language": "Python",
     "forks_count": 4,
     "open_issues_count": 5
+  },
+  {
+    "id": 1505398900,
+    "name": "t3os",
+    "owner": {
+      "id": 89191727,
+      "url": "https://api.github.com/users/pingdotgg",
+      "html_url": "https://github.com/pingdotgg",
+      "avatar_url": "https://avatars.githubusercontent.com/u/89191727?v=4"
+    },
+    "html_url": "https://github.com/pingdotgg/t3os",
+    "description": "An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
+    "created_at": "2026-12-21T09:14:37Z",
+    "updated_at": "2026-12-26T05:07:48Z",
+    "pushed_at": "2026-12-26T03:53:25Z",
+    "git_url": "git://github.com/pingdotgg/t3os.git",
+    "homepage": "https://t3os.dev",
+    "size": 691,
+    "stargazers_count": 838,
+    "watchers_count": 838,
+    "language": "Python",
+    "forks_count": 51,
+    "open_issues_count": 33
+  },
+  {
+    "id": 1510083506,
+    "name": "boris-bikes",
+    "owner": {
+      "id": 340226545,
+      "url": "https://api.github.com/users/terminum-labs",
+      "html_url": "https://github.com/terminum-labs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/340226545?v=4"
+    },
+    "html_url": "https://github.com/terminum-labs/boris-bikes",
+    "description": null,
+    "created_at": "2026-12-24T12:22:02Z",
+    "updated_at": "2026-12-26T02:09:08Z",
+    "pushed_at": "2026-12-26T00:38:05Z",
+    "git_url": "git://github.com/terminum-labs/boris-bikes.git",
+    "homepage": null,
+    "size": 161068,
+    "stargazers_count": 66,
+    "watchers_count": 66,
+    "language": "JavaScript",
+    "forks_count": 20,
+    "open_issues_count": 2
   }
 ]
