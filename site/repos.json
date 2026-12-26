@@ -99082,5 +99082,51 @@
     "language": "Python",
     "forks_count": 5,
     "open_issues_count": 7
+  },
+  {
+    "id": 1490907058,
+    "name": "muse-xkit",
+    "owner": {
+      "id": 349172121,
+      "url": "https://api.github.com/users/Jonnyhlkw",
+      "html_url": "https://github.com/Jonnyhlkw",
+      "avatar_url": "https://avatars.githubusercontent.com/u/349172121?v=4"
+    },
+    "html_url": "https://github.com/Jonnyhlkw/muse-xkit",
+    "description": "Free, login-free X toolkit for AI agents: read posts & comments, search X in 5 languages, track trends & hot lists. No API key, no cookies — Python stdlib only.",
+    "created_at": "2026-12-10T06:37:54Z",
+    "updated_at": "2026-12-26T09:48:25Z",
+    "pushed_at": "2026-12-18T08:02:06Z",
+    "git_url": "git://github.com/Jonnyhlkw/muse-xkit.git",
+    "homepage": "",
+    "size": 647,
+    "stargazers_count": 710,
+    "watchers_count": 710,
+    "language": "Python",
+    "forks_count": 82,
+    "open_issues_count": 2
+  },
+  {
+    "id": 1508014393,
+    "name": "blood-anything",
+    "owner": {
+      "id": 25068,
+      "url": "https://api.github.com/users/vincentkoc",
+      "html_url": "https://github.com/vincentkoc",
+      "avatar_url": "https://avatars.githubusercontent.com/u/25068?v=4"
+    },
+    "html_url": "https://github.com/vincentkoc/blood-anything",
+    "description": "🩸 Port one function at a time to Blood. Record the original, compile the port, and catch behavior changes before switching.",
+    "created_at": "2026-12-23T02:34:18Z",
+    "updated_at": "2026-12-26T12:23:53Z",
+    "pushed_at": "2026-12-26T07:55:21Z",
+    "git_url": "git://github.com/vincentkoc/blood-anything.git",
+    "homepage": null,
+    "size": 1289,
+    "stargazers_count": 66,
+    "watchers_count": 66,
+    "language": "JavaScript",
+    "forks_count": 2,
+    "open_issues_count": 0
   }
 ]
