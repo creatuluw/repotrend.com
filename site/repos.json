@@ -99174,5 +99174,51 @@
     "language": "Python",
     "forks_count": 55,
     "open_issues_count": 0
+  },
+  {
+    "id": 1469926686,
+    "name": "save-garage",
+    "owner": {
+      "id": 102256497,
+      "url": "https://api.github.com/users/NotHGM",
+      "html_url": "https://github.com/NotHGM",
+      "avatar_url": "https://avatars.githubusercontent.com/u/102256497?v=4"
+    },
+    "html_url": "https://github.com/NotHGM/save-garage",
+    "description": "Free, open-source save editor for GTA VI story mode: PS5 saves through the console's own Data Transfer, no jailbreak, and experimental support for Xbox, VIctory and Whiplash saves. In your browser or as a desktop app.",
+    "created_at": "2026-11-24T09:25:59Z",
+    "updated_at": "2026-12-24T21:38:34Z",
+    "pushed_at": "2026-12-24T17:56:46Z",
+    "git_url": "git://github.com/NotHGM/save-garage.git",
+    "homepage": "https://savegarage.dev",
+    "size": 151490,
+    "stargazers_count": 972,
+    "watchers_count": 972,
+    "language": "Python",
+    "forks_count": 133,
+    "open_issues_count": 146
+  },
+  {
+    "id": 1508932455,
+    "name": "rob-run-cheat",
+    "owner": {
+      "id": 337215408,
+      "url": "https://api.github.com/users/sonictigerspell13",
+      "html_url": "https://github.com/sonictigerspell13",
+      "avatar_url": "https://avatars.githubusercontent.com/u/337215408?v=4"
+    },
+    "html_url": "https://github.com/sonictigerspell13/rob-run-cheat",
+    "description": "Rob Run portable package focused on clean installs, independent profile trees and predictable startup on modern Windows hosts. Optional modules load from the active profile only.",
+    "created_at": "2026-12-23T16:29:56Z",
+    "updated_at": "2026-12-24T20:55:38Z",
+    "pushed_at": "2026-12-25T22:28:37Z",
+    "git_url": "git://github.com/sonictigerspell13/rob-run-cheat.git",
+    "homepage": "",
+    "size": 140,
+    "stargazers_count": 65,
+    "watchers_count": 65,
+    "language": null,
+    "forks_count": 0,
+    "open_issues_count": 0
   }
 ]
