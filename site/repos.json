@@ -99289,5 +99289,74 @@
     "language": "Python",
     "forks_count": 7,
     "open_issues_count": 1
+  },
+  {
+    "id": 1439081521,
+    "name": "liquid-glass",
+    "owner": {
+      "id": 107859927,
+      "url": "https://api.github.com/users/bilalgursen",
+      "html_url": "https://github.com/bilalgursen",
+      "avatar_url": "https://avatars.githubusercontent.com/u/107859927?v=4"
+    },
+    "html_url": "https://github.com/bilalgursen/liquid-glass",
+    "description": "Open-source glass controls for React: every button, switch and slider is a refracting WebGL lens with spring physics.",
+    "created_at": "2026-10-29T23:55:02Z",
+    "updated_at": "2026-12-27T12:39:08Z",
+    "pushed_at": "2026-12-25T16:53:59Z",
+    "git_url": "git://github.com/bilalgursen/liquid-glass.git",
+    "homepage": "https://liquidglass.onemorethink.dev",
+    "size": 2608,
+    "stargazers_count": 8216,
+    "watchers_count": 8216,
+    "language": "TypeScript",
+    "forks_count": 464,
+    "open_issues_count": 12
+  },
+  {
+    "id": 1490091736,
+    "name": "Tele2Drive",
+    "owner": {
+      "id": 108042092,
+      "url": "https://api.github.com/users/dimzfrantic",
+      "html_url": "https://github.com/dimzfrantic",
+      "avatar_url": "https://avatars.githubusercontent.com/u/108042092?v=4"
+    },
+    "html_url": "https://github.com/dimzfrantic/Tele2Drive",
+    "description": "Use Telegram as an unlimited drive on Windows - English fork of Xerife TeleDisco",
+    "created_at": "2026-12-09T15:34:10Z",
+    "updated_at": "2026-12-26T20:17:20Z",
+    "pushed_at": "2026-12-22T08:48:29Z",
+    "git_url": "git://github.com/dimzfrantic/Tele2Drive.git",
+    "homepage": null,
+    "size": 2585,
+    "stargazers_count": 720,
+    "watchers_count": 720,
+    "language": "JavaScript",
+    "forks_count": 161,
+    "open_issues_count": 27
+  },
+  {
+    "id": 1509943836,
+    "name": "MacMirroringApp",
+    "owner": {
+      "id": 373056549,
+      "url": "https://api.github.com/users/MacMirroring",
+      "html_url": "https://github.com/MacMirroring",
+      "avatar_url": "https://avatars.githubusercontent.com/u/373056549?v=4"
+    },
+    "html_url": "https://github.com/MacMirroring/MacMirroringApp",
+    "description": "Your Mac. Your Rules. Use your Mac from your iPhone, iPad or Android phone.",
+    "created_at": "2026-12-24T10:09:21Z",
+    "updated_at": "2026-12-25T21:21:32Z",
+    "pushed_at": "2026-12-25T07:13:55Z",
+    "git_url": "git://github.com/MacMirroring/MacMirroringApp.git",
+    "homepage": "https://macmirroring.com",
+    "size": 2750,
+    "stargazers_count": 70,
+    "watchers_count": 70,
+    "language": "Swift",
+    "forks_count": 2,
+    "open_issues_count": 1
   }
 ]
