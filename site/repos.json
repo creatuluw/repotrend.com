@@ -99128,5 +99128,51 @@
     "language": "JavaScript",
     "forks_count": 2,
     "open_issues_count": 0
+  },
+  {
+    "id": 1508306439,
+    "name": "homelab-os",
+    "owner": {
+      "id": 23192538,
+      "url": "https://api.github.com/users/imetn",
+      "html_url": "https://github.com/imetn",
+      "avatar_url": "https://avatars.githubusercontent.com/u/23192538?v=4"
+    },
+    "html_url": "https://github.com/imetn/homelab-os",
+    "description": "OpenWrt 家用网关控制台 / A self-hosted console for OpenWrt home gateways",
+    "created_at": "2026-12-23T07:48:23Z",
+    "updated_at": "2026-12-26T21:11:45Z",
+    "pushed_at": "2026-12-24T06:25:40Z",
+    "git_url": "git://github.com/imetn/homelab-os.git",
+    "homepage": "https://homelab-os.yizhe.me",
+    "size": 2758,
+    "stargazers_count": 802,
+    "watchers_count": 802,
+    "language": "Go",
+    "forks_count": 80,
+    "open_issues_count": 9
+  },
+  {
+    "id": 1511151496,
+    "name": "gpt-automation",
+    "owner": {
+      "id": 64687138,
+      "url": "https://api.github.com/users/awesdfr",
+      "html_url": "https://github.com/awesdfr",
+      "avatar_url": "https://avatars.githubusercontent.com/u/64687138?v=4"
+    },
+    "html_url": "https://github.com/awesdfr/gpt-automation",
+    "description": "Outlook 邮箱协议注册面板 + 协议注册引擎 + 协议支付源码（脱敏可部署版）｜项目交流/售后 QQ 群：1139072366｜商务合作：2373009083@qq.com｜IP 购买：https://jiusihaoshang.com/",
+    "created_at": "2026-12-25T08:44:09Z",
+    "updated_at": "2026-12-26T20:44:23Z",
+    "pushed_at": "2026-12-25T10:31:11Z",
+    "git_url": "git://github.com/awesdfr/gpt-automation.git",
+    "homepage": "https://jiusihaoshang.com/",
+    "size": 4113,
+    "stargazers_count": 85,
+    "watchers_count": 85,
+    "language": "Python",
+    "forks_count": 55,
+    "open_issues_count": 0
   }
 ]
