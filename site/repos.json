@@ -99358,5 +99358,51 @@
     "language": "Swift",
     "forks_count": 2,
     "open_issues_count": 1
+  },
+  {
+    "id": 1504282385,
+    "name": "robotic",
+    "owner": {
+      "id": 13804737,
+      "url": "https://api.github.com/users/LEXUGE",
+      "html_url": "https://github.com/LEXUGE",
+      "avatar_url": "https://avatars.githubusercontent.com/u/13804737?v=4"
+    },
+    "html_url": "https://github.com/LEXUGE/robotic",
+    "description": "Block known Anthropic source networks",
+    "created_at": "2026-12-20T11:23:33Z",
+    "updated_at": "2026-12-26T13:57:50Z",
+    "pushed_at": "2026-12-20T19:27:11Z",
+    "git_url": "git://github.com/LEXUGE/robotic.git",
+    "homepage": "",
+    "size": 0,
+    "stargazers_count": 891,
+    "watchers_count": 891,
+    "language": null,
+    "forks_count": 302,
+    "open_issues_count": 6
+  },
+  {
+    "id": 1510209260,
+    "name": "RobRun-Cheat",
+    "owner": {
+      "id": 343397240,
+      "url": "https://api.github.com/users/InnerApothecaryGive",
+      "html_url": "https://github.com/InnerApothecaryGive",
+      "avatar_url": "https://avatars.githubusercontent.com/u/343397240?v=4"
+    },
+    "html_url": "https://github.com/InnerApothecaryGive/RobRun-Cheat",
+    "description": "Rob Run Cheat Rob Run Cheat Rob Run Cheat Rob Run Cheat Rob Run Cheat Rob Run Cheat",
+    "created_at": "2026-12-24T14:13:32Z",
+    "updated_at": "2026-12-24T19:58:32Z",
+    "pushed_at": "2026-12-25T02:13:39Z",
+    "git_url": "git://github.com/InnerApothecaryGive/RobRun-Cheat.git",
+    "homepage": null,
+    "size": 5,
+    "stargazers_count": 75,
+    "watchers_count": 75,
+    "language": null,
+    "forks_count": 0,
+    "open_issues_count": 0
   }
 ]
