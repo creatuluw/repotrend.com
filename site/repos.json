@@ -99519,5 +99519,74 @@
     "language": "C",
     "forks_count": 4,
     "open_issues_count": 1
+  },
+  {
+    "id": 1510691550,
+    "name": "smooth",
+    "owner": {
+      "id": 47711797,
+      "url": "https://api.github.com/users/fursonek",
+      "html_url": "https://github.com/fursonek",
+      "avatar_url": "https://avatars.githubusercontent.com/u/47711797?v=4"
+    },
+    "html_url": "https://github.com/fursonek/smooth",
+    "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+    "created_at": "2026-12-24T22:29:12Z",
+    "updated_at": "2026-12-28T15:53:41Z",
+    "pushed_at": "2026-12-28T14:06:34Z",
+    "git_url": "git://github.com/fursonek/smooth.git",
+    "homepage": null,
+    "size": 5764,
+    "stargazers_count": 10219,
+    "watchers_count": 10219,
+    "language": "Rust",
+    "forks_count": 1088,
+    "open_issues_count": 1195
+  },
+  {
+    "id": 1478111800,
+    "name": "portal-2",
+    "owner": {
+      "id": 58097612,
+      "url": "https://api.github.com/users/3kh0",
+      "html_url": "https://github.com/3kh0",
+      "avatar_url": "https://avatars.githubusercontent.com/u/58097612?v=4"
+    },
+    "html_url": "https://github.com/3kh0/portal-2",
+    "description": "The full source code for Portal 2, including some leftovers from Half-Life 2: Episode Three and other games from Source engine.",
+    "created_at": "2026-11-30T16:18:53Z",
+    "updated_at": "2026-12-28T14:48:40Z",
+    "pushed_at": "2026-11-30T16:38:51Z",
+    "git_url": "git://github.com/3kh0/portal-2.git",
+    "homepage": "https://thinkwithportals.com",
+    "size": 456006,
+    "stargazers_count": 800,
+    "watchers_count": 800,
+    "language": "C++",
+    "forks_count": 336,
+    "open_issues_count": 4
+  },
+  {
+    "id": 1511098591,
+    "name": "solis",
+    "owner": {
+      "id": 65589253,
+      "url": "https://api.github.com/users/canraenn9",
+      "html_url": "https://github.com/canraenn9",
+      "avatar_url": "https://avatars.githubusercontent.com/u/65589253?v=4"
+    },
+    "html_url": "https://github.com/canraenn9/solis",
+    "description": "A customizable taskbar for Windows 11. 100+ widgets, 18 themes, 10 languages. No account, no data collection.",
+    "created_at": "2026-12-25T07:46:19Z",
+    "updated_at": "2026-12-27T21:52:50Z",
+    "pushed_at": "2026-12-27T21:42:57Z",
+    "git_url": "git://github.com/canraenn9/solis.git",
+    "homepage": "",
+    "size": 9986,
+    "stargazers_count": 68,
+    "watchers_count": 68,
+    "language": "Rust",
+    "forks_count": 6,
+    "open_issues_count": 0
   }
 ]
