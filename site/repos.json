@@ -99404,5 +99404,51 @@
     "language": null,
     "forks_count": 0,
     "open_issues_count": 0
+  },
+  {
+    "id": 1497081023,
+    "name": "car-negotiation-skill",
+    "owner": {
+      "id": 228361469,
+      "url": "https://api.github.com/users/IdentityCop",
+      "html_url": "https://github.com/IdentityCop",
+      "avatar_url": "https://avatars.githubusercontent.com/u/228361469?v=4"
+    },
+    "html_url": "https://github.com/IdentityCop/car-negotiation-skill",
+    "description": null,
+    "created_at": "2026-12-15T00:43:49Z",
+    "updated_at": "2026-12-27T20:54:55Z",
+    "pushed_at": "2026-12-15T00:58:34Z",
+    "git_url": "git://github.com/IdentityCop/car-negotiation-skill.git",
+    "homepage": null,
+    "size": 17,
+    "stargazers_count": 917,
+    "watchers_count": 917,
+    "language": null,
+    "forks_count": 146,
+    "open_issues_count": 0
+  },
+  {
+    "id": 1509256058,
+    "name": "wobble-fx",
+    "owner": {
+      "id": 718423,
+      "url": "https://api.github.com/users/dxu",
+      "html_url": "https://github.com/dxu",
+      "avatar_url": "https://avatars.githubusercontent.com/u/718423?v=4"
+    },
+    "html_url": "https://github.com/dxu/wobble-fx",
+    "description": "Interactive breakdowns of game effects in Three.js. Take each one apart, layer by layer.",
+    "created_at": "2026-12-23T21:23:37Z",
+    "updated_at": "2026-12-26T19:38:52Z",
+    "pushed_at": "2026-12-26T12:10:30Z",
+    "git_url": "git://github.com/dxu/wobble-fx.git",
+    "homepage": "https://dxu.github.io/wobble-fx/realistic-water/",
+    "size": 134862,
+    "stargazers_count": 92,
+    "watchers_count": 92,
+    "language": "JavaScript",
+    "forks_count": 8,
+    "open_issues_count": 0
   }
 ]
