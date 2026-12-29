@@ -99657,5 +99657,51 @@
     "language": "Python",
     "forks_count": 8,
     "open_issues_count": 0
+  },
+  {
+    "id": 1491458087,
+    "name": "viral-topic-distill",
+    "owner": {
+      "id": 340639614,
+      "url": "https://api.github.com/users/lonely-dance-lab",
+      "html_url": "https://github.com/lonely-dance-lab",
+      "avatar_url": "https://avatars.githubusercontent.com/u/340639614?v=4"
+    },
+    "html_url": "https://github.com/lonely-dance-lab/viral-topic-distill",
+    "description": "找爆款、出选题、复刻同款：搜集 YouTube、TikTok、Reddit、X、小红书、抖音的爆款和热评，一键出带依据的选题；看中的爆款粘贴链接就能复刻。网页版 + Agent skill。在线使用：https://topic.aigce.com",
+    "created_at": "2026-12-10T15:02:06Z",
+    "updated_at": "2026-12-28T15:10:46Z",
+    "pushed_at": "2026-12-24T15:47:56Z",
+    "git_url": "git://github.com/lonely-dance-lab/viral-topic-distill.git",
+    "homepage": "https://topic.aigce.com",
+    "size": 942,
+    "stargazers_count": 806,
+    "watchers_count": 806,
+    "language": "HTML",
+    "forks_count": 121,
+    "open_issues_count": 0
+  },
+  {
+    "id": 1514398148,
+    "name": "DeepSee-R",
+    "owner": {
+      "id": 225625720,
+      "url": "https://api.github.com/users/twangrbag",
+      "html_url": "https://github.com/twangrbag",
+      "avatar_url": "https://avatars.githubusercontent.com/u/225625720?v=4"
+    },
+    "html_url": "https://github.com/twangrbag/DeepSee-R",
+    "description": "DeepSee R（连起来读 Deep Seer）：免费开源的赛尔号对战 AI。R1-伊优 v1.5 425 万参数，R1-巴鲁斯 v1.5 2,070 万参数，附 Windows 对战小窗和自博弈训练代码",
+    "created_at": "2026-12-27T23:52:09Z",
+    "updated_at": "2026-12-28T15:42:50Z",
+    "pushed_at": "2026-12-28T15:42:49Z",
+    "git_url": "git://github.com/twangrbag/DeepSee-R.git",
+    "homepage": null,
+    "size": 37930,
+    "stargazers_count": 70,
+    "watchers_count": 70,
+    "language": "C++",
+    "forks_count": 22,
+    "open_issues_count": 10
   }
 ]
