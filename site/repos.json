@@ -99703,5 +99703,51 @@
     "language": "C++",
     "forks_count": 22,
     "open_issues_count": 10
+  },
+  {
+    "id": 1501519183,
+    "name": "FlashCUA",
+    "owner": {
+      "id": 29011146,
+      "url": "https://api.github.com/users/Pranjal2041",
+      "html_url": "https://github.com/Pranjal2041",
+      "avatar_url": "https://avatars.githubusercontent.com/u/29011146?v=4"
+    },
+    "html_url": "https://github.com/Pranjal2041/FlashCUA",
+    "description": "Real-time computer use with open-source VLMs",
+    "created_at": "2026-12-18T03:54:35Z",
+    "updated_at": "2026-12-29T14:04:33Z",
+    "pushed_at": "2026-12-29T01:21:00Z",
+    "git_url": "git://github.com/Pranjal2041/FlashCUA.git",
+    "homepage": null,
+    "size": 56114,
+    "stargazers_count": 732,
+    "watchers_count": 732,
+    "language": "Python",
+    "forks_count": 68,
+    "open_issues_count": 9
+  },
+  {
+    "id": 1513187353,
+    "name": "foundry-modo-18-standalone",
+    "owner": {
+      "id": 373981881,
+      "url": "https://api.github.com/users/Sxie7240",
+      "html_url": "https://github.com/Sxie7240",
+      "avatar_url": "https://avatars.githubusercontent.com/u/373981881?v=4"
+    },
+    "html_url": "https://github.com/Sxie7240/foundry-modo-18-standalone",
+    "description": "Foundry Modo 18 Standalone continues Foundry's 3D modeling and rendering suite for Windows artists, with direct modeling tools and a node-based shader system for asset creation.",
+    "created_at": "2026-12-27T00:56:01Z",
+    "updated_at": "2026-12-29T13:55:41Z",
+    "pushed_at": "2026-12-29T12:48:31Z",
+    "git_url": "git://github.com/Sxie7240/foundry-modo-18-standalone.git",
+    "homepage": "https://sxie7240.github.io/foundry-modo-18-standalone/",
+    "size": 1180,
+    "stargazers_count": 75,
+    "watchers_count": 75,
+    "language": "Rust",
+    "forks_count": 0,
+    "open_issues_count": 0
   }
 ]
