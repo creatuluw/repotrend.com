@@ -99588,5 +99588,74 @@
     "language": "Rust",
     "forks_count": 6,
     "open_issues_count": 0
+  },
+  {
+    "id": 1420305104,
+    "name": "earshot",
+    "owner": {
+      "id": 219127460,
+      "url": "https://api.github.com/users/Leonxlnx",
+      "html_url": "https://github.com/Leonxlnx",
+      "avatar_url": "https://avatars.githubusercontent.com/u/219127460?v=4"
+    },
+    "html_url": "https://github.com/Leonxlnx/earshot",
+    "description": "Sound effects for coding agents: ask in plain words and earshot renders the sound in code. CPU-only, no audio model, open source.",
+    "created_at": "2026-10-15T06:52:46Z",
+    "updated_at": "2026-12-29T01:16:17Z",
+    "pushed_at": "2026-12-19T21:49:33Z",
+    "git_url": "git://github.com/Leonxlnx/earshot.git",
+    "homepage": "https://leonxlnx.github.io/earshot-site/",
+    "size": 55180,
+    "stargazers_count": 8073,
+    "watchers_count": 8073,
+    "language": "Python",
+    "forks_count": 681,
+    "open_issues_count": 24
+  },
+  {
+    "id": 1489794359,
+    "name": "corpdock",
+    "owner": {
+      "id": 366940492,
+      "url": "https://api.github.com/users/corpdock-ai",
+      "html_url": "https://github.com/corpdock-ai",
+      "avatar_url": "https://avatars.githubusercontent.com/u/366940492?v=4"
+    },
+    "html_url": "https://github.com/corpdock-ai/corpdock",
+    "description": "CorpDock (企坞) — 面向中小企业的轻量开源企业级 AI Agent 工作台｜2C4G 单机 Docker 3分钟部署 · 飞书/钉钉/企微三端融合 · 多模型/Ollama · 79% KV缓存 · 10接口可插拔 · 通用HITL审批 | Self-Hosted Enterprise AI Agent",
+    "created_at": "2026-12-09T11:25:47Z",
+    "updated_at": "2026-12-29T01:23:28Z",
+    "pushed_at": "2026-12-28T10:27:31Z",
+    "git_url": "git://github.com/corpdock-ai/corpdock.git",
+    "homepage": null,
+    "size": 17307,
+    "stargazers_count": 935,
+    "watchers_count": 935,
+    "language": "TypeScript",
+    "forks_count": 124,
+    "open_issues_count": 10
+  },
+  {
+    "id": 1513256509,
+    "name": "WinkyUpscaler-2",
+    "owner": {
+      "id": 125128769,
+      "url": "https://api.github.com/users/zyromay",
+      "html_url": "https://github.com/zyromay",
+      "avatar_url": "https://avatars.githubusercontent.com/u/125128769?v=4"
+    },
+    "html_url": "https://github.com/zyromay/WinkyUpscaler-2",
+    "description": "Fast, faithful 4x image super-resolution: weights, WinkyNet and benchmarks",
+    "created_at": "2026-12-27T02:43:21Z",
+    "updated_at": "2026-12-29T01:23:30Z",
+    "pushed_at": "2026-12-28T21:23:49Z",
+    "git_url": "git://github.com/zyromay/WinkyUpscaler-2.git",
+    "homepage": "https://getwinky.me",
+    "size": 51653,
+    "stargazers_count": 93,
+    "watchers_count": 93,
+    "language": "Python",
+    "forks_count": 8,
+    "open_issues_count": 0
   }
 ]
