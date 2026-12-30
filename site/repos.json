@@ -99749,5 +99749,74 @@
     "language": "Rust",
     "forks_count": 0,
     "open_issues_count": 0
+  },
+  {
+    "id": 1445237330,
+    "name": "Winc",
+    "owner": {
+      "id": 282221413,
+      "url": "https://api.github.com/users/DEEIX-AI",
+      "html_url": "https://github.com/DEEIX-AI",
+      "avatar_url": "https://avatars.githubusercontent.com/u/282221413?v=4"
+    },
+    "html_url": "https://github.com/DEEIX-AI/Winc",
+    "description": "winc is a desktop editor built with Rust and CPUI, our own UI toolkit. It starts in about a tenth of a second, stays light with large files open, and responds to every keystroke and scroll at once.",
+    "created_at": "2026-11-04T06:14:04Z",
+    "updated_at": "2026-12-29T22:54:16Z",
+    "pushed_at": "2026-12-29T23:01:43Z",
+    "git_url": "git://github.com/DEEIX-AI/Winc.git",
+    "homepage": "https://winc.si",
+    "size": 33563,
+    "stargazers_count": 8555,
+    "watchers_count": 8555,
+    "language": "Rust",
+    "forks_count": 664,
+    "open_issues_count": 50
+  },
+  {
+    "id": 1499971585,
+    "name": "thinmatmul",
+    "owner": {
+      "id": 40573492,
+      "url": "https://api.github.com/users/izulin",
+      "html_url": "https://github.com/izulin",
+      "avatar_url": "https://avatars.githubusercontent.com/u/40573492?v=4"
+    },
+    "html_url": "https://github.com/izulin/thinmatmul",
+    "description": "Thin Matrix Multiplication in O(N²) Time — Przemysław Uznański (Pathway). Paper and Lean formalization.",
+    "created_at": "2026-12-17T00:39:33Z",
+    "updated_at": "2026-12-29T12:56:52Z",
+    "pushed_at": "2026-12-22T00:34:01Z",
+    "git_url": "git://github.com/izulin/thinmatmul.git",
+    "homepage": "https://pathway.com/research/",
+    "size": 6516,
+    "stargazers_count": 886,
+    "watchers_count": 886,
+    "language": "Lean",
+    "forks_count": 8,
+    "open_issues_count": 2
+  },
+  {
+    "id": 1512628174,
+    "name": "bloodstream",
+    "owner": {
+      "id": 174307798,
+      "url": "https://api.github.com/users/erik-kroon",
+      "html_url": "https://github.com/erik-kroon",
+      "avatar_url": "https://avatars.githubusercontent.com/u/174307798?v=4"
+    },
+    "html_url": "https://github.com/erik-kroon/bloodstream",
+    "description": "Find a film or a show, press Play, and watch it while it comes in. A native Mac app, written in Blood.",
+    "created_at": "2026-12-26T14:23:02Z",
+    "updated_at": "2026-12-28T13:30:44Z",
+    "pushed_at": "2026-12-27T23:30:43Z",
+    "git_url": "git://github.com/erik-kroon/bloodstream.git",
+    "homepage": null,
+    "size": 12474,
+    "stargazers_count": 69,
+    "watchers_count": 69,
+    "language": "Shell",
+    "forks_count": 4,
+    "open_issues_count": 6
   }
 ]
