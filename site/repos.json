@@ -99887,5 +99887,74 @@
     "language": "Rust",
     "forks_count": 0,
     "open_issues_count": 0
+  },
+  {
+    "id": 1451288212,
+    "name": "tinyasr",
+    "owner": {
+      "id": 10834227,
+      "url": "https://api.github.com/users/dkaraush",
+      "html_url": "https://github.com/dkaraush",
+      "avatar_url": "https://avatars.githubusercontent.com/u/10834227?v=4"
+    },
+    "html_url": "https://github.com/dkaraush/tinyasr",
+    "description": "Lightweight speech recognition library and collection of quantized INT4 models bringing competitive, multilingual ASR accuracy at a tiny download size (~30–38 MiB per model) for 75 languages to every device — mobile, desktop, and browser (WebAssembly).",
+    "created_at": "2026-11-09T11:36:19Z",
+    "updated_at": "2026-12-30T13:51:57Z",
+    "pushed_at": "2026-12-29T14:22:20Z",
+    "git_url": "git://github.com/dkaraush/tinyasr.git",
+    "homepage": "https://dkaraush.github.io/tinyasr/web/",
+    "size": 2023610,
+    "stargazers_count": 9802,
+    "watchers_count": 9802,
+    "language": "HTML",
+    "forks_count": 944,
+    "open_issues_count": 68
+  },
+  {
+    "id": 1497116370,
+    "name": "localdive",
+    "owner": {
+      "id": 343545633,
+      "url": "https://api.github.com/users/EschatiaLabs",
+      "html_url": "https://github.com/EschatiaLabs",
+      "avatar_url": "https://avatars.githubusercontent.com/u/343545633?v=4"
+    },
+    "html_url": "https://github.com/EschatiaLabs/localdive",
+    "description": "The #1 fully local, free and open source alternative to OpenAI Skydive. Talk to your computer and it does the task: localdive listens, answers, points and clicks with local models on macOS, Windows and Linux. Install with npm, npx, Homebrew or Scoop.",
+    "created_at": "2026-12-15T01:30:06Z",
+    "updated_at": "2026-12-29T18:41:34Z",
+    "pushed_at": "2026-12-29T14:35:13Z",
+    "git_url": "git://github.com/EschatiaLabs/localdive.git",
+    "homepage": "https://localdive.info",
+    "size": 7127,
+    "stargazers_count": 718,
+    "watchers_count": 718,
+    "language": "Python",
+    "forks_count": 186,
+    "open_issues_count": 65
+  },
+  {
+    "id": 1514506740,
+    "name": "volatility-executor",
+    "owner": {
+      "id": 334421143,
+      "url": "https://api.github.com/users/Circlesolyield",
+      "html_url": "https://github.com/Circlesolyield",
+      "avatar_url": "https://avatars.githubusercontent.com/u/334421143?v=4"
+    },
+    "html_url": "https://github.com/Circlesolyield/volatility-executor",
+    "description": "Volatility Executor — Volatility Executor is a keyless Luau executor for Roblox on Windows — fast injection, a built-in script hub and a simple installer. Page updated 28 December 2026.",
+    "created_at": "2026-12-28T02:17:53Z",
+    "updated_at": "2026-12-28T15:47:08Z",
+    "pushed_at": "2026-12-28T15:47:09Z",
+    "git_url": "git://github.com/Circlesolyield/volatility-executor.git",
+    "homepage": null,
+    "size": 202,
+    "stargazers_count": 83,
+    "watchers_count": 83,
+    "language": null,
+    "forks_count": 0,
+    "open_issues_count": 0
   }
 ]
