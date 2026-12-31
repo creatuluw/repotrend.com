@@ -100071,5 +100071,74 @@
     "language": "C",
     "forks_count": 1,
     "open_issues_count": 0
+  },
+  {
+    "id": 1420521458,
+    "name": "prism-download-manager",
+    "owner": {
+      "id": 102880056,
+      "url": "https://api.github.com/users/FortoGraphy",
+      "html_url": "https://github.com/FortoGraphy",
+      "avatar_url": "https://avatars.githubusercontent.com/u/102880056?v=4"
+    },
+    "html_url": "https://github.com/FortoGraphy/prism-download-manager",
+    "description": "Free, open-source IDM alternative for Windows, macOS and Linux — up to 32 connections, browser integration, video & MP3 downloads, torrents, crash-safe resume.",
+    "created_at": "2026-10-15T10:11:39Z",
+    "updated_at": "2026-12-30T23:21:51Z",
+    "pushed_at": "2026-12-29T18:51:48Z",
+    "git_url": "git://github.com/FortoGraphy/prism-download-manager.git",
+    "homepage": "https://prismdl.site",
+    "size": 110500,
+    "stargazers_count": 8327,
+    "watchers_count": 8327,
+    "language": "Rust",
+    "forks_count": 435,
+    "open_issues_count": 102
+  },
+  {
+    "id": 1495641094,
+    "name": "redgiant-vfx-spot-clone-tracker",
+    "owner": {
+      "id": 366885031,
+      "url": "https://api.github.com/users/Lakebirdwest8184",
+      "html_url": "https://github.com/Lakebirdwest8184",
+      "avatar_url": "https://avatars.githubusercontent.com/u/366885031?v=4"
+    },
+    "html_url": "https://github.com/Lakebirdwest8184/redgiant-vfx-spot-clone-tracker",
+    "description": "For VFX artists doing cleanup work, Redgiant Vfx Spot Clone Tracker is the Windows tool that removes spots and blemishes frame by frame with tracked clone strokes.",
+    "created_at": "2026-12-14T00:35:03Z",
+    "updated_at": "2026-12-30T21:22:51Z",
+    "pushed_at": "2026-12-29T22:12:02Z",
+    "git_url": "git://github.com/Lakebirdwest8184/redgiant-vfx-spot-clone-tracker.git",
+    "homepage": "https://lakebirdwest8184.github.io/redgiant-vfx-spot-clone-tracker/",
+    "size": 717,
+    "stargazers_count": 788,
+    "watchers_count": 788,
+    "language": "Rust",
+    "forks_count": 0,
+    "open_issues_count": 0
+  },
+  {
+    "id": 1514555336,
+    "name": "clangwerk",
+    "owner": {
+      "id": 157769808,
+      "url": "https://api.github.com/users/bonninr",
+      "html_url": "https://github.com/bonninr",
+      "avatar_url": "https://avatars.githubusercontent.com/u/157769808?v=4"
+    },
+    "html_url": "https://github.com/bonninr/clangwerk",
+    "description": "Ultrafast compiling for Clang",
+    "created_at": "2026-12-28T03:16:59Z",
+    "updated_at": "2026-12-29T23:12:59Z",
+    "pushed_at": "2026-12-29T21:06:03Z",
+    "git_url": "git://github.com/bonninr/clangwerk.git",
+    "homepage": null,
+    "size": 2386,
+    "stargazers_count": 82,
+    "watchers_count": 82,
+    "language": "C++",
+    "forks_count": 2,
+    "open_issues_count": 1
   }
 ]
