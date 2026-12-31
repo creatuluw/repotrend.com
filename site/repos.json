@@ -100002,5 +100002,74 @@
     "language": "Rust",
     "forks_count": 0,
     "open_issues_count": 0
+  },
+  {
+    "id": 1510069953,
+    "name": "alma",
+    "owner": {
+      "id": 1206493,
+      "url": "https://api.github.com/users/yetone",
+      "html_url": "https://github.com/yetone",
+      "avatar_url": "https://avatars.githubusercontent.com/u/1206493?v=4"
+    },
+    "html_url": "https://github.com/yetone/alma",
+    "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+    "created_at": "2026-12-24T12:09:19Z",
+    "updated_at": "2026-12-30T23:15:54Z",
+    "pushed_at": "2026-12-30T22:44:32Z",
+    "git_url": "git://github.com/yetone/alma.git",
+    "homepage": "https://alma.now",
+    "size": 415300,
+    "stargazers_count": 8263,
+    "watchers_count": 8263,
+    "language": "Go",
+    "forks_count": 1319,
+    "open_issues_count": 1249
+  },
+  {
+    "id": 1478016664,
+    "name": "linker",
+    "owner": {
+      "id": 4344486,
+      "url": "https://api.github.com/users/chenhg5",
+      "html_url": "https://github.com/chenhg5",
+      "avatar_url": "https://avatars.githubusercontent.com/u/4344486?v=4"
+    },
+    "html_url": "https://github.com/chenhg5/linker",
+    "description": "An agent-friendly proxy client for macOS and Windows, powered by sing-box. Per-app and per-site routing, a JSON CLI, local API, MCP support, and a browser profile launcher.",
+    "created_at": "2026-11-30T15:03:04Z",
+    "updated_at": "2026-12-29T17:59:06Z",
+    "pushed_at": "2026-12-29T14:17:46Z",
+    "git_url": "git://github.com/chenhg5/linker.git",
+    "homepage": "",
+    "size": 78919,
+    "stargazers_count": 880,
+    "watchers_count": 880,
+    "language": "Go",
+    "forks_count": 90,
+    "open_issues_count": 17
+  },
+  {
+    "id": 1512466175,
+    "name": "jolt",
+    "owner": {
+      "id": 174613155,
+      "url": "https://api.github.com/users/isthisben",
+      "html_url": "https://github.com/isthisben",
+      "avatar_url": "https://avatars.githubusercontent.com/u/174613155?v=4"
+    },
+    "html_url": "https://github.com/isthisben/jolt",
+    "description": "Zero-LLVM Apple Silicon ARM64 compiler. Compiles directly to signed Mach-O binaries in ~2ms.",
+    "created_at": "2026-12-26T11:41:32Z",
+    "updated_at": "2026-12-29T17:16:05Z",
+    "pushed_at": "2026-12-26T12:59:11Z",
+    "git_url": "git://github.com/isthisben/jolt.git",
+    "homepage": null,
+    "size": 1427,
+    "stargazers_count": 82,
+    "watchers_count": 82,
+    "language": "C",
+    "forks_count": 1,
+    "open_issues_count": 0
   }
 ]
