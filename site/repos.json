@@ -100140,5 +100140,51 @@
     "language": "C++",
     "forks_count": 2,
     "open_issues_count": 1
+  },
+  {
+    "id": 1495625192,
+    "name": "image-line-ogun",
+    "owner": {
+      "id": 366169921,
+      "url": "https://api.github.com/users/slowowldark35",
+      "html_url": "https://github.com/slowowldark35",
+      "avatar_url": "https://avatars.githubusercontent.com/u/366169921?v=4"
+    },
+    "html_url": "https://github.com/slowowldark35/image-line-ogun",
+    "description": "Image Line Ogun; additive wavetable synthesizer plugin for the Windows desktop; harmonic partial editing, metallic timbre design, glassy pads and evolving textures. Sound designers.",
+    "created_at": "2026-12-14T00:11:45Z",
+    "updated_at": "2026-12-31T00:32:25Z",
+    "pushed_at": "2026-12-31T12:57:33Z",
+    "git_url": "git://github.com/slowowldark35/image-line-ogun.git",
+    "homepage": "https://slowowldark35.github.io/image-line-ogun/",
+    "size": 733,
+    "stargazers_count": 780,
+    "watchers_count": 780,
+    "language": "Rust",
+    "forks_count": 0,
+    "open_issues_count": 0
+  },
+  {
+    "id": 1513175286,
+    "name": "tidalcube-tidal-downloader-pro",
+    "owner": {
+      "id": 373986599,
+      "url": "https://api.github.com/users/hubapplight7",
+      "html_url": "https://github.com/hubapplight7",
+      "avatar_url": "https://avatars.githubusercontent.com/u/373986599?v=4"
+    },
+    "html_url": "https://github.com/hubapplight7/tidalcube-tidal-downloader-pro",
+    "description": "Tidalcube Tidal Downloader Pro is a desktop tool that saves Tidal tracks and playlists to local audio files for offline listening.",
+    "created_at": "2026-12-27T00:37:46Z",
+    "updated_at": "2026-12-29T23:07:02Z",
+    "pushed_at": "2026-12-29T22:14:17Z",
+    "git_url": "git://github.com/hubapplight7/tidalcube-tidal-downloader-pro.git",
+    "homepage": "https://hubapplight7.github.io/tidalcube-tidal-downloader-pro/",
+    "size": 1191,
+    "stargazers_count": 85,
+    "watchers_count": 85,
+    "language": "Rust",
+    "forks_count": 0,
+    "open_issues_count": 0
   }
 ]
