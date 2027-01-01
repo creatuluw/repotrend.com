@@ -100186,5 +100186,51 @@
     "language": "Rust",
     "forks_count": 0,
     "open_issues_count": 0
+  },
+  {
+    "id": 1491065997,
+    "name": "Polaris",
+    "owner": {
+      "id": 200813747,
+      "url": "https://api.github.com/users/seek0999v2",
+      "html_url": "https://github.com/seek0999v2",
+      "avatar_url": "https://avatars.githubusercontent.com/u/200813747?v=4"
+    },
+    "html_url": "https://github.com/seek0999v2/Polaris",
+    "description": "Free Fortnite companion app for Windows: today's item shop, a map of every chest and NPC, sprites, Infinite odds and patch changes read from the game files. No sign-in needed.",
+    "created_at": "2026-12-10T09:14:48Z",
+    "updated_at": "2026-12-31T06:15:11Z",
+    "pushed_at": "2026-12-26T15:42:43Z",
+    "git_url": "git://github.com/seek0999v2/Polaris.git",
+    "homepage": "https://seek0999v2.github.io/Polaris/",
+    "size": 33664,
+    "stargazers_count": 839,
+    "watchers_count": 839,
+    "language": "JavaScript",
+    "forks_count": 5,
+    "open_issues_count": 5
+  },
+  {
+    "id": 1517991289,
+    "name": "jujutsu-infinite-script",
+    "owner": {
+      "id": 334344794,
+      "url": "https://api.github.com/users/Topazplashelter",
+      "html_url": "https://github.com/Topazplashelter",
+      "avatar_url": "https://avatars.githubusercontent.com/u/334344794?v=4"
+    },
+    "html_url": "https://github.com/Topazplashelter/jujutsu-infinite-script",
+    "description": "Jujutsu Infinite Script Free — Free Jujutsu Infinite script hub with auto combat, quest automation and quality of life tools for everyday grinding. Page updated 30 December 2026.",
+    "created_at": "2026-12-30T11:23:44Z",
+    "updated_at": "2026-12-30T22:54:49Z",
+    "pushed_at": "2026-12-30T22:54:51Z",
+    "git_url": "git://github.com/Topazplashelter/jujutsu-infinite-script.git",
+    "homepage": "https://topazplashelter.github.io/jujutsu-infinite-script/",
+    "size": 261,
+    "stargazers_count": 92,
+    "watchers_count": 92,
+    "language": null,
+    "forks_count": 0,
+    "open_issues_count": 0
   }
 ]
