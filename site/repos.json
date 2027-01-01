@@ -100232,5 +100232,74 @@
     "language": null,
     "forks_count": 0,
     "open_issues_count": 0
+  },
+  {
+    "id": 1490952445,
+    "name": "omega",
+    "owner": {
+      "id": 147392366,
+      "url": "https://api.github.com/users/future-agi",
+      "html_url": "https://github.com/future-agi",
+      "avatar_url": "https://avatars.githubusercontent.com/u/147392366?v=4"
+    },
+    "html_url": "https://github.com/future-agi/omega",
+    "description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
+    "created_at": "2026-12-10T07:24:56Z",
+    "updated_at": "2026-12-31T22:36:09Z",
+    "pushed_at": "2026-12-31T19:15:49Z",
+    "git_url": "git://github.com/future-agi/omega.git",
+    "homepage": "https://futureagi.com",
+    "size": 312588,
+    "stargazers_count": 8441,
+    "watchers_count": 8441,
+    "language": "TypeScript",
+    "forks_count": 181,
+    "open_issues_count": 141
+  },
+  {
+    "id": 1507809973,
+    "name": "slopsans",
+    "owner": {
+      "id": 168444613,
+      "url": "https://api.github.com/users/context-dot-dev",
+      "html_url": "https://github.com/context-dot-dev",
+      "avatar_url": "https://avatars.githubusercontent.com/u/168444613?v=4"
+    },
+    "html_url": "https://github.com/context-dot-dev/slopsans",
+    "description": "An OpenType font that underlines AI clichés as you type. Try it locally in your browser.",
+    "created_at": "2026-12-22T22:20:32Z",
+    "updated_at": "2026-12-30T18:50:28Z",
+    "pushed_at": "2026-12-24T14:49:39Z",
+    "git_url": "git://github.com/context-dot-dev/slopsans.git",
+    "homepage": "https://slopsans.context.dev",
+    "size": 87536,
+    "stargazers_count": 812,
+    "watchers_count": 812,
+    "language": "Python",
+    "forks_count": 28,
+    "open_issues_count": 5
+  },
+  {
+    "id": 1516299269,
+    "name": "ps3-store",
+    "owner": {
+      "id": 211801022,
+      "url": "https://api.github.com/users/DoctorXGR",
+      "html_url": "https://github.com/DoctorXGR",
+      "avatar_url": "https://avatars.githubusercontent.com/u/211801022?v=4"
+    },
+    "html_url": "https://github.com/DoctorXGR/ps3-store",
+    "description": "ActionSTORE PS3: PS3 PSN store for PS5 (PPSA99424) — one card per game with all regional versions inside, downloads packages + RAP licences into PS5SX3, self-updates from GitHub releases",
+    "created_at": "2026-12-29T08:14:01Z",
+    "updated_at": "2026-12-30T23:16:33Z",
+    "pushed_at": "2026-12-30T18:18:23Z",
+    "git_url": "git://github.com/DoctorXGR/ps3-store.git",
+    "homepage": null,
+    "size": 3723,
+    "stargazers_count": 70,
+    "watchers_count": 70,
+    "language": "C",
+    "forks_count": 1,
+    "open_issues_count": 4
   }
 ]
