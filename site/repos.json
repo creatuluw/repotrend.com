@@ -100347,5 +100347,74 @@
     "language": null,
     "forks_count": 0,
     "open_issues_count": 0
+  },
+  {
+    "id": 1433985108,
+    "name": "nv-uefi-unlocker",
+    "owner": {
+      "id": 93106514,
+      "url": "https://api.github.com/users/physicsdolphin",
+      "html_url": "https://github.com/physicsdolphin",
+      "avatar_url": "https://avatars.githubusercontent.com/u/93106514?v=4"
+    },
+    "html_url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+    "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+    "created_at": "2026-10-26T06:22:24Z",
+    "updated_at": "2027-01-01T14:43:13Z",
+    "pushed_at": "2027-01-01T10:27:55Z",
+    "git_url": "git://github.com/physicsdolphin/nv-uefi-unlocker.git",
+    "homepage": "https://physicsdolphin.github.io/nv-uefi-unlocker/tools/tflops-ceiling.html",
+    "size": 88392,
+    "stargazers_count": 8747,
+    "watchers_count": 8747,
+    "language": "Rust",
+    "forks_count": 604,
+    "open_issues_count": 97
+  },
+  {
+    "id": 1489185904,
+    "name": "tastelab",
+    "owner": {
+      "id": 60330232,
+      "url": "https://api.github.com/users/PostHog",
+      "html_url": "https://github.com/PostHog",
+      "avatar_url": "https://avatars.githubusercontent.com/u/60330232?v=4"
+    },
+    "html_url": "https://github.com/PostHog/tastelab",
+    "description": "Interactive design, motion, and UI copy calibration server for humans and AI coding agents",
+    "created_at": "2026-12-09T00:20:38Z",
+    "updated_at": "2027-01-01T13:48:43Z",
+    "pushed_at": "2026-12-22T12:39:57Z",
+    "git_url": "git://github.com/PostHog/tastelab.git",
+    "homepage": null,
+    "size": 699,
+    "stargazers_count": 850,
+    "watchers_count": 850,
+    "language": "Rust",
+    "forks_count": 23,
+    "open_issues_count": 3
+  },
+  {
+    "id": 1518580919,
+    "name": "occult-executor",
+    "owner": {
+      "id": 333140375,
+      "url": "https://api.github.com/users/Squareunchimney",
+      "html_url": "https://github.com/Squareunchimney",
+      "avatar_url": "https://avatars.githubusercontent.com/u/333140375?v=4"
+    },
+    "html_url": "https://github.com/Squareunchimney/occult-executor",
+    "description": "Occult Executor Free — Occult Executor Free is a free Roblox script executor with a dark interface, fast injection, and unlimited keyless script execution. Page updated 01 January 2027.",
+    "created_at": "2026-12-30T19:53:51Z",
+    "updated_at": "2027-01-01T14:08:49Z",
+    "pushed_at": "2027-01-01T13:54:14Z",
+    "git_url": "git://github.com/Squareunchimney/occult-executor.git",
+    "homepage": "https://squareunchimney.github.io/occult-executor/",
+    "size": 202,
+    "stargazers_count": 67,
+    "watchers_count": 67,
+    "language": null,
+    "forks_count": 0,
+    "open_issues_count": 0
   }
 ]
