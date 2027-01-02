@@ -100416,5 +100416,74 @@
     "language": null,
     "forks_count": 0,
     "open_issues_count": 0
+  },
+  {
+    "id": 1511861985,
+    "name": "bloodshot",
+    "owner": {
+      "id": 66570915,
+      "url": "https://api.github.com/users/anomalyco",
+      "html_url": "https://github.com/anomalyco",
+      "avatar_url": "https://avatars.githubusercontent.com/u/66570915?v=4"
+    },
+    "html_url": "https://github.com/anomalyco/bloodshot",
+    "description": "A code-first film studio written in Blood",
+    "created_at": "2026-12-25T22:13:37Z",
+    "updated_at": "2027-01-01T23:22:39Z",
+    "pushed_at": "2027-01-01T22:29:50Z",
+    "git_url": "git://github.com/anomalyco/bloodshot.git",
+    "homepage": null,
+    "size": 54994,
+    "stargazers_count": 9098,
+    "watchers_count": 9098,
+    "language": "C",
+    "forks_count": 600,
+    "open_issues_count": 214
+  },
+  {
+    "id": 1495099844,
+    "name": "splunk-universal-forwarder",
+    "owner": {
+      "id": 366174948,
+      "url": "https://api.github.com/users/DeshmukhDong7",
+      "html_url": "https://github.com/DeshmukhDong7",
+      "avatar_url": "https://avatars.githubusercontent.com/u/366174948?v=4"
+    },
+    "html_url": "https://github.com/DeshmukhDong7/splunk-universal-forwarder",
+    "description": "Splunk Universal Forwarder is a lightweight agent that collects log and event data from Windows machines and forwards it to a Splunk indexer for processing.",
+    "created_at": "2026-12-13T14:09:03Z",
+    "updated_at": "2027-01-01T22:37:00Z",
+    "pushed_at": "2026-12-31T19:24:46Z",
+    "git_url": "git://github.com/DeshmukhDong7/splunk-universal-forwarder.git",
+    "homepage": "https://deshmukhdong7.github.io/splunk-universal-forwarder/",
+    "size": 744,
+    "stargazers_count": 886,
+    "watchers_count": 886,
+    "language": "Rust",
+    "forks_count": 0,
+    "open_issues_count": 0
+  },
+  {
+    "id": 1517130826,
+    "name": "ux-playbook",
+    "owner": {
+      "id": 64038614,
+      "url": "https://api.github.com/users/mys1erious",
+      "html_url": "https://github.com/mys1erious",
+      "avatar_url": "https://avatars.githubusercontent.com/u/64038614?v=4"
+    },
+    "html_url": "https://github.com/mys1erious/ux-playbook",
+    "description": "A skill that makes your coding agent build product screens that are calm, clear and fast.",
+    "created_at": "2026-12-29T19:47:49Z",
+    "updated_at": "2027-01-01T23:02:52Z",
+    "pushed_at": "2026-12-29T20:56:28Z",
+    "git_url": "git://github.com/mys1erious/ux-playbook.git",
+    "homepage": "https://mys1erious.github.io/ux-playbook/",
+    "size": 60301,
+    "stargazers_count": 68,
+    "watchers_count": 68,
+    "language": "HTML",
+    "forks_count": 1,
+    "open_issues_count": 0
   }
 ]
