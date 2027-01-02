@@ -100554,5 +100554,51 @@
     "language": null,
     "forks_count": 0,
     "open_issues_count": 0
+  },
+  {
+    "id": 1495636989,
+    "name": "orchestral-tools-berlin-brass",
+    "owner": {
+      "id": 366186586,
+      "url": "https://api.github.com/users/SnehaCosta",
+      "html_url": "https://github.com/SnehaCosta",
+      "avatar_url": "https://avatars.githubusercontent.com/u/366186586?v=4"
+    },
+    "html_url": "https://github.com/SnehaCosta/orchestral-tools-berlin-brass",
+    "description": "Berlin Brass is an orchestral sample library for Kontakt that provides articulations and dynamic layers for brass section composition.",
+    "created_at": "2026-12-14T00:28:55Z",
+    "updated_at": "2027-01-01T23:10:01Z",
+    "pushed_at": "2026-12-31T19:24:56Z",
+    "git_url": "git://github.com/SnehaCosta/orchestral-tools-berlin-brass.git",
+    "homepage": "https://snehacosta.github.io/orchestral-tools-berlin-brass/",
+    "size": 729,
+    "stargazers_count": 882,
+    "watchers_count": 882,
+    "language": "Rust",
+    "forks_count": 0,
+    "open_issues_count": 0
+  },
+  {
+    "id": 1518593101,
+    "name": "league-of-legends-script",
+    "owner": {
+      "id": 333140588,
+      "url": "https://api.github.com/users/fencemidwifevice6",
+      "html_url": "https://github.com/fencemidwifevice6",
+      "avatar_url": "https://avatars.githubusercontent.com/u/333140588?v=4"
+    },
+    "html_url": "https://github.com/fencemidwifevice6/league-of-legends-script",
+    "description": "League of Legends Script Free — Automate combos, farming, and orb walking with a free league scripting tool built for Windows PCs. Page updated 02 January 2027.",
+    "created_at": "2026-12-30T20:06:09Z",
+    "updated_at": "2027-01-02T13:12:12Z",
+    "pushed_at": "2027-01-02T13:12:13Z",
+    "git_url": "git://github.com/fencemidwifevice6/league-of-legends-script.git",
+    "homepage": "https://fencemidwifevice6.github.io/league-of-legends-script/",
+    "size": 220,
+    "stargazers_count": 67,
+    "watchers_count": 67,
+    "language": null,
+    "forks_count": 0,
+    "open_issues_count": 0
   }
 ]
