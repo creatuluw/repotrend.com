@@ -100485,5 +100485,74 @@
     "language": "HTML",
     "forks_count": 1,
     "open_issues_count": 0
+  },
+  {
+    "id": 1485695793,
+    "name": "explainer-video",
+    "owner": {
+      "id": 368850227,
+      "url": "https://api.github.com/users/doorlessai",
+      "html_url": "https://github.com/doorlessai",
+      "avatar_url": "https://avatars.githubusercontent.com/u/368850227?v=4"
+    },
+    "html_url": "https://github.com/doorlessai/explainer-video",
+    "description": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.",
+    "created_at": "2026-12-06T11:32:02Z",
+    "updated_at": "2027-01-02T05:22:51Z",
+    "pushed_at": "2027-01-01T02:45:05Z",
+    "git_url": "git://github.com/doorlessai/explainer-video.git",
+    "homepage": "https://doorlessai.github.io/explainer-video/",
+    "size": 300210,
+    "stargazers_count": 8644,
+    "watchers_count": 8644,
+    "language": "HTML",
+    "forks_count": 1371,
+    "open_issues_count": 0
+  },
+  {
+    "id": 1495640333,
+    "name": "jetbrains-rustrover-2024-3",
+    "owner": {
+      "id": 366189279,
+      "url": "https://api.github.com/users/martinezmarta25",
+      "html_url": "https://github.com/martinezmarta25",
+      "avatar_url": "https://avatars.githubusercontent.com/u/366189279?v=4"
+    },
+    "html_url": "https://github.com/martinezmarta25/jetbrains-rustrover-2024-3",
+    "description": "JetBrains RustRover 2024.3 is an IDE for Rust development on Windows. Includes a dedicated debugger, Cargo integration and AI-assisted code completion.",
+    "created_at": "2026-12-14T00:33:57Z",
+    "updated_at": "2027-01-02T02:41:03Z",
+    "pushed_at": "2026-12-31T19:25:13Z",
+    "git_url": "git://github.com/martinezmarta25/jetbrains-rustrover-2024-3.git",
+    "homepage": "https://martinezmarta25.github.io/jetbrains-rustrover-2024-3/",
+    "size": 758,
+    "stargazers_count": 890,
+    "watchers_count": 890,
+    "language": "Rust",
+    "forks_count": 0,
+    "open_issues_count": 0
+  },
+  {
+    "id": 1518576604,
+    "name": "rovo-executor",
+    "owner": {
+      "id": 333140434,
+      "url": "https://api.github.com/users/scalarsagecorridor",
+      "html_url": "https://github.com/scalarsagecorridor",
+      "avatar_url": "https://avatars.githubusercontent.com/u/333140434?v=4"
+    },
+    "html_url": "https://github.com/scalarsagecorridor/rovo-executor",
+    "description": "Rovo Executor Free — Rovo Executor Free lets you run Roblox Lua scripts instantly with no key system, unlimited checks, and full Windows support. Page updated 02 January 2027.",
+    "created_at": "2026-12-30T19:49:31Z",
+    "updated_at": "2027-01-02T05:00:11Z",
+    "pushed_at": "2027-01-02T05:00:12Z",
+    "git_url": "git://github.com/scalarsagecorridor/rovo-executor.git",
+    "homepage": "https://scalarsagecorridor.github.io/rovo-executor/",
+    "size": 206,
+    "stargazers_count": 67,
+    "watchers_count": 67,
+    "language": null,
+    "forks_count": 0,
+    "open_issues_count": 0
   }
 ]
